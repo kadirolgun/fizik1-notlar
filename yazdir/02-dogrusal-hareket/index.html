@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="description" content="Karaoğlu, Bölüm 2 · Bir doğru boyunca hareket: konum, hız, ivme, sabit ivmeli hareketin dört denklemi, serbest düşme ve grafik okuma.">
+<title>Ünite 2: Doğrusal hareket · yazdır · Fizik 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="../../stil.css">
+<script defer src="../../site.js"></script>
+</head><body class="baski">
+<header class="serit"><a class="ad" href="../../">Fizik 1<small>Mekanik · çalışma notları</small></a><nav aria-label="Ana menü"><a href="../../">Dersler</a><a href="../../yazdir/" aria-current="page">Yazdır</a></nav></header>
+<div class="baski-arac"><button type="button" onclick="window.print()">Yazdır / PDF olarak kaydet</button><span>Tarayıcının yazdırma penceresinde <b>Hedef: PDF olarak kaydet</b>, kâğıt A4, <b>Arka plan grafikleri</b> açık seçin.</span></div><section class="kapak">
+<div class="ust">Fizik 1 · Mekanik · çalışma notu</div>
+<div class="kapak-no">Ünite 2</div>
+<h1>Doğrusal hareket</h1>
+<p>Karaoğlu, Bölüm 2 · Bir doğru boyunca hareket: konum, hız, ivme, sabit ivmeli hareketin dört denklemi, serbest düşme ve grafik okuma.</p>
+<ol><li>Konum, yer değiştirme, ortalama hız ve sürat</li><li>Anlık hız ve ivme</li><li>Sabit ivmeli hareket</li><li>Serbest düşme</li><li>Kitap testi (Bölüm 2)</li><li>Kitap problemleri (Bölüm 2) çözümleri</li><li>Grafiklerden hareket okuma ve ünite özeti</li></ol>
+<p class="kapak-alt">Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> Bölüm 2 esas alınarak hazırlanmış kişisel çalışma notudur; hoca onayından geçmemiştir. Kitaptaki gibi g = 10 m/s² alınmıştır.</p>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 1</div>
+<h1>Konum, yer değiştirme, ortalama hız ve sürat</h1><p class="oz">Hareketi anlatmak için gereken ilk kavramlar: konum, yer değiştirme, alınan yol, ortalama hız ve ortalama sürat.</p>
+<div class="metin"><h2 id="parcacik-modeli-ve-konum"><span class="bno">1.</span>Parçacık modeli ve konum</h2>
+<p>Bu ünitede cisimleri <strong>parçacık</strong> gibi ele alacağız: boyutu ve dönmesi önemsiz, tek bir noktada toplanmış kabul edilen bir cisim. Bir arabanın otoyolda nasıl ilerlediğini anlatırken tekerleklerinin dönmesi önemsizdir; araba tek bir nokta gibi düşünülebilir.</p>
+<p>Bir doğru boyunca hareketi anlatmak için önce bir <strong>eksen</strong> seçilir: bir başlangıç noktası (orijin) ve bir pozitif yön. Cismin <strong>konumu</strong> $x$, orijine göre eksen üzerindeki yeridir; orijinin sağındaysa pozitif, solundaysa negatiftir.</p>
+<h2 id="yer-degistirme-ve-alinan-yol"><span class="bno">2.</span>Yer değiştirme ve alınan yol</h2>
+<p><strong>Yer değiştirme</strong>, konumdaki değişimdir:</p>
+<div class="formul">\[\Delta x = x_s - x_i\]</div>
+<p>Burada $x_i$ ilk, $x_s$ son konumdur. Yer değiştirme bir vektördür; bir boyutta yönü işaretiyle belirtilir: $\Delta x &gt; 0$ pozitif yönde, $\Delta x &lt; 0$ negatif yönde hareket demektir.</p>
+<p><strong>Alınan yol</strong> ise cismin gerçekten kat ettiği toplam uzunluktur ve her zaman pozitiftir. İkisi aynı şey değildir: koşu pistinde bir tur atan bir sporcu 400 m yol almıştır ama yer değiştirmesi sıfırdır.</p>
+<h2 id="ortalama-hiz-ve-ortalama-surat"><span class="bno">3.</span>Ortalama hız ve ortalama sürat</h2>
+<p><strong>Ortalama hız</strong>, yer değiştirmenin geçen süreye oranıdır:</p>
+<div class="formul">\[v_{\text{ort}} = \frac{\Delta x}{\Delta t} = \frac{x_s - x_i}{t_s - t_i}\]</div>
+<p>Ortalama hız yer değiştirmeye bağlıdır, yani işaretlidir. Yalnızca başlangıç ve bitiş noktası önemlidir, aradaki yolculuk önemli değildir.</p>
+<p><strong>Ortalama sürat</strong> ise alınan toplam yolun süreye oranıdır:</p>
+<div class="formul">\[\text{ortalama sürat} = \frac{\text{alınan toplam yol}}{\Delta t}\]</div>
+<p>Sürat skalerdir, yönü yoktur ve hiçbir zaman negatif olmaz.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Gidip dönen yürüyüşçü</div>
+<p>Bir kişi doğuya doğru 50 s'de 100 m yürüyor, sonra geri dönüp 30 s'de 40 m batıya yürüyor. Doğu $+x$ yönü olsun. Ortalama hızını ve ortalama süratini bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yer değiştirme $\Delta x = +100 - 40 = +60$ m, toplam süre $\Delta t = 80$ s.</p>
+<div class="formul">\[v_{\text{ort}} = \frac{60\ \text{m}}{80\ \text{s}} = +0.75\ \text{m/s}\]</div>
+<p>Alınan yol $100 + 40 = 140$ m:</p>
+<div class="formul">\[\text{ortalama sürat} = \frac{140\ \text{m}}{80\ \text{s}} = 1.75\ \text{m/s}\]</div>
+<p>İkisi farklı, çünkü kişi yön değiştirdi.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Gidiş dönüşte ortalama sürat</div>
+<p>Bir araç bir şehre 60 km/sa ile gidip aynı yoldan 40 km/sa ile dönüyor. Bütün yolculuktaki ortalama sürat 50 km/sa mıdır?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Hayır. Yol uzunluğu $d$ olsun. Gidiş süresi $d/60$, dönüş süresi $d/40$ saat:</p>
+<div class="formul">\[\text{ortalama sürat} = \frac{2d}{d/60 + d/40} = \frac{2}{1/60 + 1/40} = \frac{2}{5/120} = 48\ \text{km/sa}\]</div>
+<p>Araç yavaş giderken daha uzun zaman geçirdiği için ortalama, yavaş değere yaklaşır. Ortalama hız ise sıfırdır: araç başladığı yere döndü.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir araba $x = 20$ m'den $x = -30$ m'ye 10 s'de gidiyor. Ortalama hızı nedir?</li><li>Ortalama hızın büyüklüğü ortalama sürattan büyük olabilir mi?</li><li>400 m'lik pisti 50 s'de bir kez tamamlayan sporcunun ortalama hızı ve sürati nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$v_{\text{ort}} = (-30 - 20)/10 = -5$ m/s. Negatif işaret arabanın $-x$ yönünde gittiğini gösterir.</li><li>Hayır. Yer değiştirmenin büyüklüğü alınan yoldan hiçbir zaman büyük olamaz; en fazla eşit olur (hareket tek yönde ise).</li><li>Ortalama hız 0 (başladığı yere döndü), ortalama sürat 400/50 = 8 m/s.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 2</div>
+<h1>Anlık hız ve ivme</h1><p class="oz">Bir andaki hız türev olarak tanımlanır; ivme, hızın değişim hızıdır. Grafikte eğim olarak okunur.</p>
+<div class="metin"><h2 id="anlik-hiz"><span class="bno">1.</span>Anlık hız</h2>
+<p>Ortalama hız bir zaman aralığının özetidir; hız göstergesi ise <strong>bir andaki</strong> hızı gösterir. Anlık hız, ortalama hızın zaman aralığı sıfıra giderken aldığı limittir; yani konumun zamana göre <strong>türevidir</strong>:</p>
+<div class="formul">\[v = \lim_{\Delta t\to0}\frac{\Delta x}{\Delta t} = \frac{dx}{dt}\]</div>
+<p>Grafikteki anlamı: $x$–$t$ grafiğinde bir noktadaki <strong>teğetin eğimi</strong>, o andaki hızdır. Eğri yukarı gidiyorsa hız pozitif, aşağı gidiyorsa negatif, tepe ya da çukur noktasında (teğet yatay) sıfırdır.</p>
+<p>Anlık hızın büyüklüğüne <strong>anlık sürat</strong> denir. Günlük dilde "hız" çoğu zaman sürat anlamında kullanılır; fizikte ayırt etmek gerekir.</p>
+<h2 id="i-vme"><span class="bno">2.</span>İvme</h2>
+<p>Hızın değişim hızına <strong>ivme</strong> denir. Ortalama ivme ve anlık ivme, hızla aynı biçimde tanımlanır:</p>
+<div class="formul">\[a_{\text{ort}} = \frac{\Delta v}{\Delta t}, \qquad a = \frac{dv}{dt} = \frac{d^2x}{dt^2}\]</div>
+<p>Birimi m/s²'dir: "her saniyede hız kaç m/s değişiyor". $v$–$t$ grafiğinde bir noktadaki teğetin eğimi, o andaki ivmedir.</p>
+<div class="dikkat"><div class="kutu-bas">İvmenin işareti yavaşlama demek değildir</div>
+<p>Negatif ivme "yavaşlıyor" anlamına gelmez. Cisim <strong>hız ve ivme aynı işaretliyse hızlanır</strong>, <strong>zıt işaretliyse yavaşlar</strong>. $-x$ yönünde giden ($v &lt; 0$) bir cisim negatif ivmeyle hızlanır.</p>
+</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 460 442" width="460" xmlns="http://www.w3.org/2000/svg" role="img"><title>Sabit ivmeli hareketin x–t, v–t, a–t grafikleri</title><g transform="translate(0,0.0)"><polyline points="168.6,150.0 168.6,10.0" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="48.0" y1="108.0" x2="439.5" y2="108.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="446.0,108.0 438.0,112.0 438.0,104.0" class="d9"/>
+<line x1="48.0" y1="150.0" x2="48.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="48.0,10.0 52.0,18.0 44.0,18.0" class="d9"/>
+<line x1="48.0" y1="105.0" x2="48.0" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="108.3" y1="105.0" x2="108.3" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="168.6" y1="105.0" x2="168.6" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="228.9" y1="105.0" x2="228.9" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="289.2" y1="105.0" x2="289.2" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="349.5" y1="105.0" x2="349.5" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="409.8" y1="105.0" x2="409.8" y2="111.0" class="k9" stroke-width="1.2"/>
+<line x1="45.0" y1="136.0" x2="51.0" y2="136.0" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="136.0" class="s" text-anchor="end" dominant-baseline="middle">−4</text>
+<line x1="45.0" y1="80.0" x2="51.0" y2="80.0" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="80.0" class="s" text-anchor="end" dominant-baseline="middle">4</text>
+<line x1="45.0" y1="52.0" x2="51.0" y2="52.0" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="52.0" class="s" text-anchor="end" dominant-baseline="middle">8</text>
+<line x1="45.0" y1="24.0" x2="51.0" y2="24.0" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="24.0" class="s" text-anchor="end" dominant-baseline="middle">12</text>
+<text x="446.0" y="97.0" class="t" text-anchor="end" dominant-baseline="middle">t (s)</text>
+<text x="57.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">x (m)</text>
+<polyline points="48.0,108.0 49.2,108.6 50.4,109.1 51.6,109.7 52.8,110.2 54.0,110.7 55.2,111.3 56.4,111.8 57.6,112.3 58.9,112.8 60.1,113.3 61.3,113.8 62.5,114.3 63.7,114.8 64.9,115.3 66.1,115.8 67.3,116.2 68.5,116.7 69.7,117.2 70.9,117.6 72.1,118.1 73.3,118.5 74.5,119.0 75.7,119.4 76.9,119.8 78.2,120.2 79.4,120.7 80.6,121.1 81.8,121.5 83.0,121.9 84.2,122.3 85.4,122.7 86.6,123.1 87.8,123.4 89.0,123.8 90.2,124.2 91.4,124.5 92.6,124.9 93.8,125.2 95.0,125.6 96.2,125.9 97.4,126.3 98.7,126.6 99.9,126.9 101.1,127.2 102.3,127.5 103.5,127.8 104.7,128.1 105.9,128.4 107.1,128.7 108.3,129.0 109.5,129.3 110.7,129.5 111.9,129.8 113.1,130.1 114.3,130.3 115.5,130.6 116.7,130.8 118.0,131.1 119.2,131.3 120.4,131.5 121.6,131.7 122.8,132.0 124.0,132.2 125.2,132.4 126.4,132.6 127.6,132.8 128.8,133.0 130.0,133.1 131.2,133.3 132.4,133.5 133.6,133.6 134.8,133.8 136.0,134.0 137.2,134.1 138.5,134.2 139.7,134.4 140.9,134.5 142.1,134.6 143.3,134.8 144.5,134.9 145.7,135.0 146.9,135.1 148.1,135.2 149.3,135.3 150.5,135.4 151.7,135.5 152.9,135.5 154.1,135.6 155.3,135.7 156.5,135.7 157.8,135.8 159.0,135.8 160.2,135.9 161.4,135.9 162.6,135.9 163.8,136.0 165.0,136.0 166.2,136.0 167.4,136.0 168.6,136.0 169.8,136.0 171.0,136.0 172.2,136.0 173.4,136.0 174.6,135.9 175.8,135.9 177.0,135.9 178.3,135.8 179.5,135.8 180.7,135.7 181.9,135.7 183.1,135.6 184.3,135.5 185.5,135.5 186.7,135.4 187.9,135.3 189.1,135.2 190.3,135.1 191.5,135.0 192.7,134.9 193.9,134.8 195.1,134.6 196.3,134.5 197.6,134.4 198.8,134.2 200.0,134.1 201.2,134.0 202.4,133.8 203.6,133.6 204.8,133.5 206.0,133.3 207.2,133.1 208.4,133.0 209.6,132.8 210.8,132.6 212.0,132.4 213.2,132.2 214.4,132.0 215.6,131.7 216.8,131.5 218.1,131.3 219.3,131.1 220.5,130.8 221.7,130.6 222.9,130.3 224.1,130.1 225.3,129.8 226.5,129.5 227.7,129.3 228.9,129.0 230.1,128.7 231.3,128.4 232.5,128.1 233.7,127.8 234.9,127.5 236.1,127.2 237.4,126.9 238.6,126.6 239.8,126.3 241.0,125.9 242.2,125.6 243.4,125.2 244.6,124.9 245.8,124.5 247.0,124.2 248.2,123.8 249.4,123.4 250.6,123.1 251.8,122.7 253.0,122.3 254.2,121.9 255.4,121.5 256.6,121.1 257.9,120.7 259.1,120.2 260.3,119.8 261.5,119.4 262.7,119.0 263.9,118.5 265.1,118.1 266.3,117.6 267.5,117.2 268.7,116.7 269.9,116.2 271.1,115.8 272.3,115.3 273.5,114.8 274.7,114.3 275.9,113.8 277.2,113.3 278.4,112.8 279.6,112.3 280.8,111.8 282.0,111.3 283.2,110.7 284.4,110.2 285.6,109.7 286.8,109.1 288.0,108.6 289.2,108.0 290.4,107.4 291.6,106.9 292.8,106.3 294.0,105.7 295.2,105.1 296.4,104.5 297.7,103.9 298.9,103.3 300.1,102.7 301.3,102.1 302.5,101.5 303.7,100.9 304.9,100.2 306.1,99.6 307.3,99.0 308.5,98.3 309.7,97.7 310.9,97.0 312.1,96.3 313.3,95.7 314.5,95.0 315.7,94.3 317.0,93.6 318.2,92.9 319.4,92.2 320.6,91.5 321.8,90.8 323.0,90.1 324.2,89.4 325.4,88.7 326.6,87.9 327.8,87.2 329.0,86.5 330.2,85.7 331.4,85.0 332.6,84.2 333.8,83.4 335.0,82.7 336.2,81.9 337.5,81.1 338.7,80.3 339.9,79.5 341.1,78.7 342.3,77.9 343.5,77.1 344.7,76.3 345.9,75.5 347.1,74.7 348.3,73.8 349.5,73.0 350.7,72.2 351.9,71.3 353.1,70.5 354.3,69.6 355.5,68.7 356.8,67.9 358.0,67.0 359.2,66.1 360.4,65.2 361.6,64.3 362.8,63.4 364.0,62.5 365.2,61.6 366.4,60.7 367.6,59.8 368.8,58.8 370.0,57.9 371.2,57.0 372.4,56.0 373.6,55.1 374.8,54.1 376.0,53.2 377.3,52.2 378.5,51.2 379.7,50.2 380.9,49.3 382.1,48.3 383.3,47.3 384.5,46.3 385.7,45.3 386.9,44.3 388.1,43.3 389.3,42.2 390.5,41.2 391.7,40.2 392.9,39.1 394.1,38.1 395.3,37.0 396.6,36.0 397.8,34.9 399.0,33.9 400.2,32.8 401.4,31.7 402.6,30.6 403.8,29.5 405.0,28.4 406.2,27.3 407.4,26.2 408.6,25.1 409.8,24.0" class="k1" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="168.6" cy="136.0" r="3.6" class="d1"/>
+<text x="180.7" y="138.8" class="t" text-anchor="start" dominant-baseline="middle">en küçük x: dönüş anı</text></g>
+<g transform="translate(0,176.0)"><polyline points="168.6,130.0 168.6,8.0" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="48.0" y1="84.2" x2="439.5" y2="84.2" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="446.0,84.2 438.0,88.3 438.0,80.2" class="d9"/>
+<line x1="48.0" y1="130.0" x2="48.0" y2="14.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="48.0,8.0 52.0,16.0 44.0,16.0" class="d9"/>
+<line x1="48.0" y1="81.2" x2="48.0" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="108.3" y1="81.2" x2="108.3" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="168.6" y1="81.2" x2="168.6" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="228.9" y1="81.2" x2="228.9" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="289.2" y1="81.2" x2="289.2" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="349.5" y1="81.2" x2="349.5" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="409.8" y1="81.2" x2="409.8" y2="87.2" class="k9" stroke-width="1.2"/>
+<line x1="45.0" y1="114.8" x2="51.0" y2="114.8" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="114.8" class="s" text-anchor="end" dominant-baseline="middle">−4</text>
+<line x1="45.0" y1="53.8" x2="51.0" y2="53.8" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="53.8" class="s" text-anchor="end" dominant-baseline="middle">4</text>
+<line x1="45.0" y1="23.2" x2="51.0" y2="23.2" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="23.2" class="s" text-anchor="end" dominant-baseline="middle">8</text>
+<text x="446.0" y="73.2" class="t" text-anchor="end" dominant-baseline="middle">t (s)</text>
+<text x="57.0" y="12.0" class="t" text-anchor="start" dominant-baseline="middle">v (m/s)</text>
+<polyline points="48.0,114.8 49.2,114.4 50.4,114.1 51.6,113.8 52.8,113.5 54.0,113.2 55.2,112.9 56.4,112.6 57.6,112.3 58.9,112.0 60.1,111.7 61.3,111.4 62.5,111.1 63.7,110.8 64.9,110.5 66.1,110.2 67.3,109.9 68.5,109.6 69.7,109.3 70.9,109.0 72.1,108.6 73.3,108.3 74.5,108.0 75.7,107.7 76.9,107.4 78.2,107.1 79.4,106.8 80.6,106.5 81.8,106.2 83.0,105.9 84.2,105.6 85.4,105.3 86.6,105.0 87.8,104.7 89.0,104.4 90.2,104.1 91.4,103.8 92.6,103.5 93.8,103.2 95.0,102.9 96.2,102.5 97.4,102.2 98.7,101.9 99.9,101.6 101.1,101.3 102.3,101.0 103.5,100.7 104.7,100.4 105.9,100.1 107.1,99.8 108.3,99.5 109.5,99.2 110.7,98.9 111.9,98.6 113.1,98.3 114.3,98.0 115.5,97.7 116.7,97.4 118.0,97.1 119.2,96.8 120.4,96.5 121.6,96.1 122.8,95.8 124.0,95.5 125.2,95.2 126.4,94.9 127.6,94.6 128.8,94.3 130.0,94.0 131.2,93.7 132.4,93.4 133.6,93.1 134.8,92.8 136.0,92.5 137.2,92.2 138.5,91.9 139.7,91.6 140.9,91.3 142.1,91.0 143.3,90.7 144.5,90.4 145.7,90.0 146.9,89.7 148.1,89.4 149.3,89.1 150.5,88.8 151.7,88.5 152.9,88.2 154.1,87.9 155.3,87.6 156.5,87.3 157.8,87.0 159.0,86.7 160.2,86.4 161.4,86.1 162.6,85.8 163.8,85.5 165.0,85.2 166.2,84.9 167.4,84.6 168.6,84.2 169.8,83.9 171.0,83.6 172.2,83.3 173.4,83.0 174.6,82.7 175.8,82.4 177.0,82.1 178.3,81.8 179.5,81.5 180.7,81.2 181.9,80.9 183.1,80.6 184.3,80.3 185.5,80.0 186.7,79.7 187.9,79.4 189.1,79.1 190.3,78.8 191.5,78.5 192.7,78.1 193.9,77.8 195.1,77.5 196.3,77.2 197.6,76.9 198.8,76.6 200.0,76.3 201.2,76.0 202.4,75.7 203.6,75.4 204.8,75.1 206.0,74.8 207.2,74.5 208.4,74.2 209.6,73.9 210.8,73.6 212.0,73.3 213.2,73.0 214.4,72.7 215.6,72.4 216.8,72.0 218.1,71.7 219.3,71.4 220.5,71.1 221.7,70.8 222.9,70.5 224.1,70.2 225.3,69.9 226.5,69.6 227.7,69.3 228.9,69.0 230.1,68.7 231.3,68.4 232.5,68.1 233.7,67.8 234.9,67.5 236.1,67.2 237.4,66.9 238.6,66.6 239.8,66.3 241.0,65.9 242.2,65.6 243.4,65.3 244.6,65.0 245.8,64.7 247.0,64.4 248.2,64.1 249.4,63.8 250.6,63.5 251.8,63.2 253.0,62.9 254.2,62.6 255.4,62.3 256.6,62.0 257.9,61.7 259.1,61.4 260.3,61.1 261.5,60.8 262.7,60.5 263.9,60.2 265.1,59.9 266.3,59.5 267.5,59.2 268.7,58.9 269.9,58.6 271.1,58.3 272.3,58.0 273.5,57.7 274.7,57.4 275.9,57.1 277.2,56.8 278.4,56.5 279.6,56.2 280.8,55.9 282.0,55.6 283.2,55.3 284.4,55.0 285.6,54.7 286.8,54.4 288.0,54.1 289.2,53.8 290.4,53.4 291.6,53.1 292.8,52.8 294.0,52.5 295.2,52.2 296.4,51.9 297.7,51.6 298.9,51.3 300.1,51.0 301.3,50.7 302.5,50.4 303.7,50.1 304.9,49.8 306.1,49.5 307.3,49.2 308.5,48.9 309.7,48.6 310.9,48.3 312.1,48.0 313.3,47.6 314.5,47.3 315.7,47.0 317.0,46.7 318.2,46.4 319.4,46.1 320.6,45.8 321.8,45.5 323.0,45.2 324.2,44.9 325.4,44.6 326.6,44.3 327.8,44.0 329.0,43.7 330.2,43.4 331.4,43.1 332.6,42.8 333.8,42.5 335.0,42.2 336.2,41.9 337.5,41.6 338.7,41.2 339.9,40.9 341.1,40.6 342.3,40.3 343.5,40.0 344.7,39.7 345.9,39.4 347.1,39.1 348.3,38.8 349.5,38.5 350.7,38.2 351.9,37.9 353.1,37.6 354.3,37.3 355.5,37.0 356.8,36.7 358.0,36.4 359.2,36.1 360.4,35.8 361.6,35.4 362.8,35.1 364.0,34.8 365.2,34.5 366.4,34.2 367.6,33.9 368.8,33.6 370.0,33.3 371.2,33.0 372.4,32.7 373.6,32.4 374.8,32.1 376.0,31.8 377.3,31.5 378.5,31.2 379.7,30.9 380.9,30.6 382.1,30.3 383.3,30.0 384.5,29.7 385.7,29.4 386.9,29.0 388.1,28.7 389.3,28.4 390.5,28.1 391.7,27.8 392.9,27.5 394.1,27.2 395.3,26.9 396.6,26.6 397.8,26.3 399.0,26.0 400.2,25.7 401.4,25.4 402.6,25.1 403.8,24.8 405.0,24.5 406.2,24.2 407.4,23.9 408.6,23.6 409.8,23.2" class="k3" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="168.6" cy="84.2" r="3.6" class="d3"/>
+<text x="183.7" y="74.3" class="v" text-anchor="start" dominant-baseline="middle">v = 0</text>
+<text x="313.3" y="59.9" class="t c3" text-anchor="start" dominant-baseline="middle">eğim = a</text></g>
+<g transform="translate(0,332.0)"><polyline points="168.6,82.0 168.6,8.0" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="48.0" y1="59.8" x2="439.5" y2="59.8" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="446.0,59.8 438.0,63.8 438.0,55.8" class="d9"/>
+<line x1="48.0" y1="82.0" x2="48.0" y2="14.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="48.0,8.0 52.0,16.0 44.0,16.0" class="d9"/>
+<line x1="48.0" y1="56.8" x2="48.0" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="48.0" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="108.3" y1="56.8" x2="108.3" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="108.3" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">1</text>
+<line x1="168.6" y1="56.8" x2="168.6" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="168.6" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">2</text>
+<line x1="228.9" y1="56.8" x2="228.9" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="228.9" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">3</text>
+<line x1="289.2" y1="56.8" x2="289.2" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="289.2" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">4</text>
+<line x1="349.5" y1="56.8" x2="349.5" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="349.5" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">5</text>
+<line x1="409.8" y1="56.8" x2="409.8" y2="62.8" class="k9" stroke-width="1.2"/>
+<text x="409.8" y="72.8" class="s" text-anchor="middle" dominant-baseline="middle">6</text>
+<line x1="45.0" y1="30.2" x2="51.0" y2="30.2" class="k9" stroke-width="1.2"/>
+<text x="41.0" y="30.2" class="s" text-anchor="end" dominant-baseline="middle">2</text>
+<text x="446.0" y="48.8" class="t" text-anchor="end" dominant-baseline="middle">t (s)</text>
+<text x="57.0" y="12.0" class="t" text-anchor="start" dominant-baseline="middle">a (m/s²)</text>
+<polyline points="48.0,30.2 409.8,30.2" class="k2" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g></svg><figcaption><b>Şekil 2.1</b> $x(t) = -4t + t^2$ (m) hareketinin üç grafiği. Hız $v = -4 + 2t$ m/s, ivme sabit $a = 2$ m/s². $t = 2$ s'de hız sıfır olur; cisim o ana kadar $-x$ yönünde yavaşlar, sonra $+x$ yönünde hızlanır. $x$–$t$ eğrisinin her noktadaki eğimi $v$–$t$ grafiğini, $v$–$t$ doğrusunun eğimi $a$–$t$ grafiğini verir.</figcaption></figure>
+<p>Şekildeki hareketi okuyalım: $0 &lt; t &lt; 2$ s arasında $v &lt; 0$ ve $a &gt; 0$, yani cisim negatif yönde <strong>yavaşlıyor</strong>. $t = 2$ s'de durup dönüyor ($x$ en küçük, $-4$ m). $t &gt; 2$ s'de $v$ ve $a$ ikisi de pozitif, cisim <strong>hızlanıyor</strong>.</p>
+<h2 id="turevle-hiz-ve-ivme-bulmak"><span class="bno">3.</span>Türevle hız ve ivme bulmak</h2>
+<p>Konum zamanın fonksiyonu olarak verilmişse türev almak yeter. Kullanacağımız tek kural: $\dfrac{d}{dt}(t^n) = n\,t^{n-1}$, sabitin türevi sıfır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Konum fonksiyonundan hız ve ivme</div>
+<p>Bir parçacığın konumu $x(t) = 3t^2 - 2t + 1$ (m, $t$ saniye). (a) $t = 2$ s'deki hızı ve ivmeyi, (b) $t = 1$ s ile $t = 3$ s arasındaki ortalama hızı bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) Türev alalım:</p>
+<div class="formul">\[v = \frac{dx}{dt} = 6t - 2, \qquad a = \frac{dv}{dt} = 6\ \text{m/s}^2\]</div>
+<p>$t = 2$ s'de $v = 12 - 2 = 10$ m/s, $a = 6$ m/s² (sabit).</p>
+<p>(b) $x(1) = 3 - 2 + 1 = 2$ m, $x(3) = 27 - 6 + 1 = 22$ m:</p>
+<div class="formul">\[v_{\text{ort}} = \frac{22 - 2}{3 - 1} = 10\ \text{m/s}\]</div>
+<p>İvme sabit olduğunda ortalama hız, aralığın tam ortasındaki ($t = 2$ s) anlık hıza eşittir. Bu, bir sonraki bölümdeki $v_{\text{ort}} = (v_i + v_s)/2$ bağıntısının özel bir hâlidir.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>$x$–$t$ grafiği yatay bir doğru ise cismin hızı ve ivmesi nedir?</li><li>$x(t) = 2t^3 - 6t$ için cismin anlık olarak durduğu anı bul.</li><li>Hızı $-8$ m/s, ivmesi $+3$ m/s² olan cisim hızlanıyor mu, yavaşlıyor mu?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Eğim sıfır olduğu için hız sıfırdır: cisim duruyor. Hız hep sıfır olduğundan ivme de sıfırdır.</li><li>$v = 6t^2 - 6 = 0 \Rightarrow t = 1$ s (negatif kök fiziksel değil).</li><li>Hız ve ivme zıt işaretli, cisim yavaşlıyor. Sürati her saniye 3 m/s azalır.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 3</div>
+<h1>Sabit ivmeli hareket</h1><p class="oz">İvme sabitken hareketin dört denklemi, nereden geldikleri ve hangisinin ne zaman kullanılacağı.</p>
+<div class="metin"><h2 id="sabit-ivme-neden-onemli"><span class="bno">1.</span>Sabit ivme neden önemli</h2>
+<p>Doğada birçok hareket sabit ivmeye yakındır: serbest düşen cisim, düz yolda sabit frenle duran araba, kalkış yapan uçak. İvme sabitken hareketi tamamen belirleyen kapalı formüller vardır.</p>
+<h2 id="dort-denklem"><span class="bno">2.</span>Dört denklem</h2>
+<p>$a$ sabit, $t = 0$ anında konum $x_i$ ve hız $v_i$ olsun. İvme sabit olduğu için $v$–$t$ grafiği eğimi $a$ olan bir doğrudur:</p>
+<div class="formul">\[v_s = v_i + a t\]</div>
+<p>Hız düzgün değiştiği için ortalama hız, ilk ve son hızın aritmetik ortalamasıdır. Yer değiştirme = ortalama hız × süre:</p>
+<div class="formul">\[x_s - x_i = \tfrac12 (v_i + v_s)\, t\]</div>
+<p>Bu ikisinden $v_s$ yok edilince:</p>
+<div class="formul">\[x_s = x_i + v_i t + \tfrac12 a t^2\]</div>
+<p>$t$ yok edilince zamansız denklem elde edilir:</p>
+<div class="formul">\[v_s^2 = v_i^2 + 2a\,(x_s - x_i)\]</div>
+<div class="tablo"><table><thead><tr><th>Denklem</th><th>İçermeyen değişken</th></tr></thead><tbody><tr><td>$v_s = v_i + at$</td><td>$x$</td></tr><tr><td>$\Delta x = \tfrac12(v_i + v_s)t$</td><td>$a$</td></tr><tr><td>$\Delta x = v_i t + \tfrac12 a t^2$</td><td>$v_s$</td></tr><tr><td>$v_s^2 = v_i^2 + 2a\Delta x$</td><td>$t$</td></tr></tbody></table></div>
+<p><strong>Denklem seçme yöntemi:</strong> Soruda verilmeyen ve sorulmayan değişkeni bul; o değişkeni içermeyen denklemi kullan.</p>
+<div class="not"><div class="kutu-bas">Türevle kontrol</div>
+<p>$x(t) = x_i + v_i t + \tfrac12 at^2$ ifadesinin türevi $v = v_i + at$, onun türevi de $a$'dır. Denklemler birbiriyle tutarlıdır.</p>
+</div>
+<h2 id="problem-cozme-yontemi"><span class="bno">3.</span>Problem çözme yöntemi</h2>
+<ol><li>Bir eksen ve pozitif yön seç; bütün vektör nicelikleri bu yöne göre işaretle yaz.</li><li>Bilinenleri ve sorulanı listele ($x_i, x_s, v_i, v_s, a, t$).</li><li>İvmenin gerçekten sabit olduğunu kontrol et; hareket aşamalıysa her aşamayı ayrı çöz (bir aşamanın son hızı, sonrakinin ilk hızıdır).</li><li>Denklemi seç, çöz, birimi ve işareti yorumla.</li></ol>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Fren mesafesi</div>
+<p>25 m/s (90 km/sa) ile giden bir araç 5.0 m/s² büyüklüğünde sabit ivmeyle fren yapıyor. Duruncaya kadar ne kadar yol alır, ne kadar sürede durur?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Hareket yönü $+x$; frenleme ivmesi $a = -5.0$ m/s². $v_i = 25$ m/s, $v_s = 0$. Süre bilinmiyor ve sorulan ilk şey mesafe: zamansız denklem.</p>
+<div class="formul">\[0 = 25^2 + 2(-5.0)\Delta x \ \Rightarrow\ \Delta x = \frac{625}{10} = 62.5\ \text{m}\]</div>
+<div class="formul">\[t = \frac{v_s - v_i}{a} = \frac{0 - 25}{-5.0} = 5.0\ \text{s}\]</div>
+<p>Fren mesafesi hızın <strong>karesiyle</strong> artar: 50 m/s'de aynı frenle mesafe dört katına, 250 m'ye çıkar.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Polis aracı yetişiyor</div>
+<p>Sabit 30 m/s ile giden bir araç, duran bir polis aracının yanından geçtiği anda polis 3.0 m/s² sabit ivmeyle harekete başlıyor. Polis aracı diğer araca ne zaman ve nerede yetişir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>İki aracın da başlangıç noktası orijin, $t = 0$ geçiş anı.</p>
+<div class="formul">\[x_{\text{araç}} = 30t, \qquad x_{\text{polis}} = \tfrac12(3.0)t^2 = 1.5t^2\]</div>
+<p>Yetişme anında konumlar eşittir:</p>
+<div class="formul">\[30t = 1.5t^2 \ \Rightarrow\ t(1.5t - 30) = 0 \ \Rightarrow\ t = 20\ \text{s}\]</div>
+<p>($t = 0$ çözümü başlangıç anıdır.) Yer: $x = 30 \times 20 = 600$ m. O anda polisin hızı $3.0 \times 20 = 60$ m/s, yani diğer aracın iki katıdır.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Durgun hâlden 2 m/s² ivmeyle hızlanan bir cisim 5 s'de kaç m yol alır, hızı ne olur?</li><li>20 m/s hızla giden bir araç 40 m'de duruyor. İvmesi nedir?</li><li>Sabit ivmeli bir cisim 4 s'de hızını 6 m/s'den 14 m/s'ye çıkarıyor. Bu sürede kaç m yol aldı?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\Delta x = \tfrac12(2)(25) = 25$ m, $v = 2 \times 5 = 10$ m/s.</li><li>$0 = 400 + 2a(40) \Rightarrow a = -5$ m/s².</li><li>$\Delta x = \tfrac12(6 + 14)(4) = 40$ m. İvmeyi bulmaya gerek yok.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 4</div>
+<h1>Serbest düşme</h1><p class="oz">Yerçekimi altında hareket: sabit ivme g, yukarı atış, tepe noktası, simetri ve yüksekten atış problemleri.</p>
+<div class="metin"><h2 id="serbest-dusme-nedir"><span class="bno">1.</span>Serbest düşme nedir</h2>
+<p>Hava direnci ihmal edildiğinde, yalnızca yerçekimi etkisinde hareket eden her cisim <strong>serbest düşme</strong> yapar; cisim ister bırakılmış, ister yukarı ya da aşağı atılmış olsun. Galileo'nun gösterdiği gibi, yeryüzü yakınında bütün cisimler <strong>kütlelerinden bağımsız olarak</strong> aynı ivmeyle düşer:</p>
+<div class="formul">\[g \approx 9.8\ \text{m/s}^2 \approx 10\ \text{m/s}^2 \quad \text{(aşağı yönde)}\]</div>
+<p>Kitap (Karaoğlu) hesaplarda <strong>$g = 10$ m/s²</strong> alır; bu notlardaki bütün örnekler de öyledir. Sınavda soruda başka bir değer verilmedikçe 10 kullan.</p>
+<p>Serbest düşme, sabit ivmeli hareketin özel hâlidir. Dikey eksen $y$, yukarı pozitif seçilirse $a = -g$ olur ve dört denklem şöyle yazılır:</p>
+<div class="formul">\[v = v_0 - g t, \qquad y = y_0 + v_0 t - \tfrac12 g t^2, \qquad v^2 = v_0^2 - 2g\,(y - y_0)\]</div>
+<div class="dikkat"><div class="kutu-bas">Dikkat</div>
+<p>$g$ her zaman pozitif bir sayıdır (10 m/s²); işaret seçtiğin eksenden gelir. Yukarı pozitifse ivme $-g$'dir. Cisim yukarı çıkarken de, tepe noktasında da, inerken de ivme aynıdır: $-g$.</p>
+</div>
+<h2 id="yukari-atis-ve-tepe-noktasi"><span class="bno">2.</span>Yukarı atış ve tepe noktası</h2>
+<p>$v_0$ hızıyla yukarı atılan cisim yavaşlar, <strong>tepe noktasında anlık olarak durur</strong> ($v = 0$), sonra aşağı doğru hızlanır. Tepe noktasında hız sıfırdır ama ivme sıfır değildir; ivme orada da $-g$'dir. Bu yüzden cisim tepede kalmaz.</p>
+<p>Tepeye çıkış süresi ve en büyük yükseklik:</p>
+<div class="formul">\[t_{\text{tepe}} = \frac{v_0}{g}, \qquad h_{\text{maks}} = \frac{v_0^2}{2g}\]</div>
+<p>Hava direnci yoksa hareket <strong>simetriktir</strong>: çıkış ve iniş süreleri eşittir, cisim atıldığı yüksekliğe atış hızıyla aynı büyüklükte ama ters yönlü hızla döner. Her yükseklikten yukarı çıkarken ve inerken aynı süratle geçer.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 598 230" width="598" xmlns="http://www.w3.org/2000/svg" role="img"><title>Yukarı atılan cismin y–t ve v–t grafiği</title><g transform="translate(0.0,0)"><line x1="42.0" y1="204.0" x2="271.5" y2="204.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="278.0,204.0 270.0,208.0 270.0,200.0" class="d9"/>
+<line x1="42.0" y1="204.0" x2="42.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="42.0,10.0 46.0,18.0 38.0,18.0" class="d9"/>
+<line x1="93.3" y1="201.0" x2="93.3" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="93.3" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">1</text>
+<line x1="144.6" y1="201.0" x2="144.6" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="144.6" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">2</text>
+<line x1="195.9" y1="201.0" x2="195.9" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="195.9" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">3</text>
+<line x1="247.2" y1="201.0" x2="247.2" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="247.2" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">4</text>
+<line x1="39.0" y1="163.6" x2="45.0" y2="163.6" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="163.6" class="s" text-anchor="end" dominant-baseline="middle">5</text>
+<line x1="39.0" y1="123.2" x2="45.0" y2="123.2" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="123.2" class="s" text-anchor="end" dominant-baseline="middle">10</text>
+<line x1="39.0" y1="82.8" x2="45.0" y2="82.8" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="82.8" class="s" text-anchor="end" dominant-baseline="middle">15</text>
+<line x1="39.0" y1="42.3" x2="45.0" y2="42.3" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="42.3" class="s" text-anchor="end" dominant-baseline="middle">20</text>
+<text x="278.0" y="193.0" class="t" text-anchor="end" dominant-baseline="middle">t (s)</text>
+<text x="51.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">y (m)</text>
+<polyline points="42.0,204.0 42.7,201.9 43.4,199.7 44.1,197.6 44.7,195.5 45.4,193.4 46.1,191.3 46.8,189.3 47.5,187.2 48.2,185.2 48.8,183.2 49.5,181.2 50.2,179.2 50.9,177.2 51.6,175.2 52.3,173.3 52.9,171.4 53.6,169.4 54.3,167.5 55.0,165.6 55.7,163.8 56.4,161.9 57.0,160.1 57.7,158.2 58.4,156.4 59.1,154.6 59.8,152.8 60.5,151.0 61.2,149.3 61.8,147.5 62.5,145.8 63.2,144.1 63.9,142.4 64.6,140.7 65.3,139.0 65.9,137.4 66.6,135.7 67.3,134.1 68.0,132.5 68.7,130.9 69.4,129.3 70.0,127.7 70.7,126.1 71.4,124.6 72.1,123.1 72.8,121.6 73.5,120.0 74.2,118.6 74.8,117.1 75.5,115.6 76.2,114.2 76.9,112.8 77.6,111.3 78.3,109.9 78.9,108.6 79.6,107.2 80.3,105.8 81.0,104.5 81.7,103.1 82.4,101.8 83.0,100.5 83.7,99.2 84.4,98.0 85.1,96.7 85.8,95.5 86.5,94.2 87.1,93.0 87.8,91.8 88.5,90.6 89.2,89.5 89.9,88.3 90.6,87.2 91.3,86.0 91.9,84.9 92.6,83.8 93.3,82.8 94.0,81.7 94.7,80.6 95.4,79.6 96.0,78.6 96.7,77.5 97.4,76.5 98.1,75.6 98.8,74.6 99.5,73.6 100.1,72.7 100.8,71.8 101.5,70.9 102.2,70.0 102.9,69.1 103.6,68.2 104.2,67.3 104.9,66.5 105.6,65.7 106.3,64.9 107.0,64.1 107.7,63.3 108.4,62.5 109.0,61.8 109.7,61.0 110.4,60.3 111.1,59.6 111.8,58.9 112.5,58.2 113.1,57.5 113.8,56.9 114.5,56.2 115.2,55.6 115.9,55.0 116.6,54.4 117.2,53.8 117.9,53.3 118.6,52.7 119.3,52.2 120.0,51.6 120.7,51.1 121.4,50.6 122.0,50.2 122.7,49.7 123.4,49.2 124.1,48.8 124.8,48.4 125.5,48.0 126.1,47.6 126.8,47.2 127.5,46.8 128.2,46.5 128.9,46.1 129.6,45.8 130.2,45.5 130.9,45.2 131.6,44.9 132.3,44.7 133.0,44.4 133.7,44.2 134.3,43.9 135.0,43.7 135.7,43.5 136.4,43.4 137.1,43.2 137.8,43.1 138.5,42.9 139.1,42.8 139.8,42.7 140.5,42.6 141.2,42.5 141.9,42.4 142.6,42.4 143.2,42.4 143.9,42.3 144.6,42.3 145.3,42.3 146.0,42.4 146.7,42.4 147.3,42.4 148.0,42.5 148.7,42.6 149.4,42.7 150.1,42.8 150.8,42.9 151.4,43.1 152.1,43.2 152.8,43.4 153.5,43.5 154.2,43.7 154.9,44.0 155.6,44.2 156.2,44.4 156.9,44.7 157.6,44.9 158.3,45.2 159.0,45.5 159.7,45.8 160.3,46.1 161.0,46.5 161.7,46.8 162.4,47.2 163.1,47.6 163.8,48.0 164.4,48.4 165.1,48.8 165.8,49.2 166.5,49.7 167.2,50.2 167.9,50.6 168.6,51.1 169.2,51.6 169.9,52.2 170.6,52.7 171.3,53.3 172.0,53.8 172.7,54.4 173.3,55.0 174.0,55.6 174.7,56.2 175.4,56.9 176.1,57.5 176.8,58.2 177.4,58.9 178.1,59.6 178.8,60.3 179.5,61.0 180.2,61.8 180.9,62.5 181.5,63.3 182.2,64.1 182.9,64.9 183.6,65.7 184.3,66.5 185.0,67.3 185.7,68.2 186.3,69.1 187.0,70.0 187.7,70.9 188.4,71.8 189.1,72.7 189.8,73.6 190.4,74.6 191.1,75.6 191.8,76.5 192.5,77.5 193.2,78.6 193.9,79.6 194.5,80.6 195.2,81.7 195.9,82.8 196.6,83.8 197.3,84.9 198.0,86.0 198.6,87.2 199.3,88.3 200.0,89.5 200.7,90.6 201.4,91.8 202.1,93.0 202.8,94.2 203.4,95.5 204.1,96.7 204.8,98.0 205.5,99.2 206.2,100.5 206.9,101.8 207.5,103.1 208.2,104.5 208.9,105.8 209.6,107.2 210.3,108.6 211.0,109.9 211.6,111.3 212.3,112.8 213.0,114.2 213.7,115.6 214.4,117.1 215.1,118.6 215.8,120.0 216.4,121.5 217.1,123.1 217.8,124.6 218.5,126.1 219.2,127.7 219.9,129.3 220.5,130.9 221.2,132.5 221.9,134.1 222.6,135.7 223.3,137.4 224.0,139.0 224.6,140.7 225.3,142.4 226.0,144.1 226.7,145.8 227.4,147.5 228.1,149.3 228.7,151.0 229.4,152.8 230.1,154.6 230.8,156.4 231.5,158.2 232.2,160.1 232.9,161.9 233.5,163.8 234.2,165.6 234.9,167.5 235.6,169.4 236.3,171.4 237.0,173.3 237.6,175.2 238.3,177.2 239.0,179.2 239.7,181.2 240.4,183.2 241.1,185.2 241.7,187.2 242.4,189.3 243.1,191.3 243.8,193.4 244.5,195.5 245.2,197.6 245.8,199.7 246.5,201.9 247.2,204.0" class="k1" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="144.6" cy="42.3" r="3.6" class="d1"/>
+<text x="144.6" y="27.8" class="t" text-anchor="middle" dominant-baseline="middle">tepe: v = 0</text></g>
+<g transform="translate(308.0,0)"><line x1="42.0" y1="107.0" x2="271.5" y2="107.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="278.0,107.0 270.0,111.0 270.0,103.0" class="d9"/>
+<line x1="42.0" y1="204.0" x2="42.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="42.0,10.0 46.0,18.0 38.0,18.0" class="d9"/>
+<line x1="93.3" y1="104.0" x2="93.3" y2="110.0" class="k9" stroke-width="1.2"/>
+<text x="93.3" y="120.0" class="s" text-anchor="middle" dominant-baseline="middle">1</text>
+<line x1="144.6" y1="104.0" x2="144.6" y2="110.0" class="k9" stroke-width="1.2"/>
+<text x="144.6" y="120.0" class="s" text-anchor="middle" dominant-baseline="middle">2</text>
+<line x1="195.9" y1="104.0" x2="195.9" y2="110.0" class="k9" stroke-width="1.2"/>
+<text x="195.9" y="120.0" class="s" text-anchor="middle" dominant-baseline="middle">3</text>
+<line x1="247.2" y1="104.0" x2="247.2" y2="110.0" class="k9" stroke-width="1.2"/>
+<text x="247.2" y="120.0" class="s" text-anchor="middle" dominant-baseline="middle">4</text>
+<line x1="39.0" y1="187.8" x2="45.0" y2="187.8" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="187.8" class="s" text-anchor="end" dominant-baseline="middle">−20</text>
+<line x1="39.0" y1="147.4" x2="45.0" y2="147.4" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="147.4" class="s" text-anchor="end" dominant-baseline="middle">−10</text>
+<line x1="39.0" y1="66.6" x2="45.0" y2="66.6" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="66.6" class="s" text-anchor="end" dominant-baseline="middle">10</text>
+<line x1="39.0" y1="26.2" x2="45.0" y2="26.2" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="26.2" class="s" text-anchor="end" dominant-baseline="middle">20</text>
+<text x="278.0" y="96.0" class="t" text-anchor="end" dominant-baseline="middle">t (s)</text>
+<text x="51.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">v (m/s)</text>
+<polyline points="42.0,26.2 42.7,26.7 43.4,27.2 44.1,27.8 44.7,28.3 45.4,28.9 46.1,29.4 46.8,29.9 47.5,30.5 48.2,31.0 48.8,31.6 49.5,32.1 50.2,32.6 50.9,33.2 51.6,33.7 52.3,34.2 52.9,34.8 53.6,35.3 54.3,35.9 55.0,36.4 55.7,36.9 56.4,37.5 57.0,38.0 57.7,38.6 58.4,39.1 59.1,39.6 59.8,40.2 60.5,40.7 61.2,41.3 61.8,41.8 62.5,42.3 63.2,42.9 63.9,43.4 64.6,44.0 65.3,44.5 65.9,45.0 66.6,45.6 67.3,46.1 68.0,46.6 68.7,47.2 69.4,47.7 70.0,48.3 70.7,48.8 71.4,49.3 72.1,49.9 72.8,50.4 73.5,51.0 74.2,51.5 74.8,52.0 75.5,52.6 76.2,53.1 76.9,53.7 77.6,54.2 78.3,54.7 78.9,55.3 79.6,55.8 80.3,56.3 81.0,56.9 81.7,57.4 82.4,58.0 83.0,58.5 83.7,59.0 84.4,59.6 85.1,60.1 85.8,60.7 86.5,61.2 87.1,61.7 87.8,62.3 88.5,62.8 89.2,63.4 89.9,63.9 90.6,64.4 91.3,65.0 91.9,65.5 92.6,66.0 93.3,66.6 94.0,67.1 94.7,67.7 95.4,68.2 96.0,68.7 96.7,69.3 97.4,69.8 98.1,70.4 98.8,70.9 99.5,71.4 100.1,72.0 100.8,72.5 101.5,73.1 102.2,73.6 102.9,74.1 103.6,74.7 104.2,75.2 104.9,75.7 105.6,76.3 106.3,76.8 107.0,77.4 107.7,77.9 108.4,78.4 109.0,79.0 109.7,79.5 110.4,80.1 111.1,80.6 111.8,81.1 112.5,81.7 113.1,82.2 113.8,82.8 114.5,83.3 115.2,83.8 115.9,84.4 116.6,84.9 117.2,85.4 117.9,86.0 118.6,86.5 119.3,87.1 120.0,87.6 120.7,88.1 121.4,88.7 122.0,89.2 122.7,89.8 123.4,90.3 124.1,90.8 124.8,91.4 125.5,91.9 126.1,92.5 126.8,93.0 127.5,93.5 128.2,94.1 128.9,94.6 129.6,95.1 130.2,95.7 130.9,96.2 131.6,96.8 132.3,97.3 133.0,97.8 133.7,98.4 134.3,98.9 135.0,99.5 135.7,100.0 136.4,100.5 137.1,101.1 137.8,101.6 138.5,102.1 139.1,102.7 139.8,103.2 140.5,103.8 141.2,104.3 141.9,104.8 142.6,105.4 143.2,105.9 143.9,106.5 144.6,107.0 145.3,107.5 146.0,108.1 146.7,108.6 147.3,109.2 148.0,109.7 148.7,110.2 149.4,110.8 150.1,111.3 150.8,111.9 151.4,112.4 152.1,112.9 152.8,113.5 153.5,114.0 154.2,114.5 154.9,115.1 155.6,115.6 156.2,116.2 156.9,116.7 157.6,117.2 158.3,117.8 159.0,118.3 159.7,118.9 160.3,119.4 161.0,119.9 161.7,120.5 162.4,121.0 163.1,121.5 163.8,122.1 164.4,122.6 165.1,123.2 165.8,123.7 166.5,124.2 167.2,124.8 167.9,125.3 168.6,125.9 169.2,126.4 169.9,126.9 170.6,127.5 171.3,128.0 172.0,128.6 172.7,129.1 173.3,129.6 174.0,130.2 174.7,130.7 175.4,131.2 176.1,131.8 176.8,132.3 177.4,132.9 178.1,133.4 178.8,133.9 179.5,134.5 180.2,135.0 180.9,135.6 181.5,136.1 182.2,136.6 182.9,137.2 183.6,137.7 184.3,138.3 185.0,138.8 185.7,139.3 186.3,139.9 187.0,140.4 187.7,141.0 188.4,141.5 189.1,142.0 189.8,142.6 190.4,143.1 191.1,143.6 191.8,144.2 192.5,144.7 193.2,145.3 193.9,145.8 194.5,146.3 195.2,146.9 195.9,147.4 196.6,148.0 197.3,148.5 198.0,149.0 198.6,149.6 199.3,150.1 200.0,150.7 200.7,151.2 201.4,151.7 202.1,152.3 202.8,152.8 203.4,153.3 204.1,153.9 204.8,154.4 205.5,155.0 206.2,155.5 206.9,156.0 207.5,156.6 208.2,157.1 208.9,157.7 209.6,158.2 210.3,158.7 211.0,159.3 211.6,159.8 212.3,160.3 213.0,160.9 213.7,161.4 214.4,162.0 215.1,162.5 215.8,163.0 216.4,163.6 217.1,164.1 217.8,164.7 218.5,165.2 219.2,165.7 219.9,166.3 220.5,166.8 221.2,167.4 221.9,167.9 222.6,168.4 223.3,169.0 224.0,169.5 224.6,170.1 225.3,170.6 226.0,171.1 226.7,171.7 227.4,172.2 228.1,172.7 228.7,173.3 229.4,173.8 230.1,174.4 230.8,174.9 231.5,175.4 232.2,176.0 232.9,176.5 233.5,177.1 234.2,177.6 234.9,178.1 235.6,178.7 236.3,179.2 237.0,179.8 237.6,180.3 238.3,180.8 239.0,181.4 239.7,181.9 240.4,182.4 241.1,183.0 241.7,183.5 242.4,184.1 243.1,184.6 243.8,185.1 244.5,185.7 245.2,186.2 245.8,186.8 246.5,187.3 247.2,187.8" class="k3" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="144.6" cy="107.0" r="3.6" class="d3"/>
+<text x="160.0" y="82.8" class="t c3" text-anchor="start" dominant-baseline="middle">eğim = −g</text></g></svg><figcaption><b>Şekil 2.2</b> 20 m/s ile yukarı atılan cismin yüksekliği ve hızı. Tepeye 2 s'de çıkar ($h = 20$ m), 4 s'de atıldığı yere $-20$ m/s ile döner. $v$–$t$ doğrusunun eğimi her yerde $-g$'dir; tepe noktası dahil.</figcaption></figure>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Köprüden bırakılan taş</div>
+<p>Yüksekliği 45 m olan bir köprüden bir taş serbest bırakılıyor. Suya ne kadar sürede düşer, suya hangi hızla çarpar?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Bırakılma noktası $y_0 = 0$, yukarı pozitif; su $y = -45$ m. $v_0 = 0$.</p>
+<div class="formul">\[-45 = -\tfrac12(10)t^2 \ \Rightarrow\ t = \sqrt{\frac{90}{10}} = 3\ \text{s}\]</div>
+<div class="formul">\[v = -g t = -10 \times 3 = -30\ \text{m/s}\]</div>
+<p>Taş suya 30 m/s ile (aşağı doğru) çarpar. Kontrol: $v^2 = 2gh = 2(10)(45) = 900$, $v = 30$ m/s. ✓</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Çatıdan yukarı atış</div>
+<p>50 m yüksekliğindeki bir binanın çatısından bir top 20 m/s ile düşey yukarı atılıyor. (a) Top ne kadar sürede yere düşer? (b) Yere hangi hızla çarpar?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Çatı $y_0 = 0$, yer $y = -50$ m, $v_0 = +20$ m/s, $a = -10$ m/s².</p>
+<p>(a)</p>
+<div class="formul">\[-50 = 20t - 5t^2 \ \Rightarrow\ t^2 - 4t - 10 = 0\]</div>
+<div class="formul">\[t = \frac{4 + \sqrt{16 + 40}}{2} = 2 + \sqrt{14} = 5.74\ \text{s}\]</div>
+<p>Negatif kök ($t = -1.74$ s) atıştan önceki bir ana karşılık gelir, atılır.</p>
+<p>(b)</p>
+<div class="formul">\[v = 20 - 10(5.74) = -37.4\ \text{m/s}\]</div>
+<p>Kontrol (zamansız denklem): $v^2 = 20^2 + 2(10)(50) = 1400$, $|v| = 37.4$ m/s. ✓</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>15 m/s ile yukarı atılan bir top en fazla kaç m yükselir?</li><li>Tepe noktasında cismin hızı ve ivmesi nedir?</li><li>Aynı yükseklikten biri bırakılan, diğeri yatay atılan iki top yere aynı anda mı düşer?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$h = v_0^2/2g = 225/20 = 11.25$ m.</li><li>Hız sıfır, ivme $g = 10$ m/s² aşağı yönde.</li><li>Evet. Düşey hareketleri aynıdır ($v_{0y} = 0$, ivme $g$); yatay hız düşme süresini etkilemez. Bu konu Ünite 3'te ayrıntılı işlenir.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 5</div>
+<h1>Kitap testi (Bölüm 2)</h1><p class="oz">Karaoğlu, Bölüm 2 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler. Kitap g = 10 m/s² alır.</p>
+<div class="metin"><h2 id="nasil-kullanilir"><span class="bno">1.</span>Nasıl kullanılır</h2>
+<p>Numaralar kitaptakiyle aynıdır. <strong>Kitap serbest düşme sorularında $g = 10$ m/s² kullanır</strong>; cevaplar buna göredir.</p></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li><strong>1.</strong> $a = +2$ m/s² olan cisim için hangisi yanlıştır? (a) Pozitif yönde gidiyorsa hızı artar (b) Negatif yönde gidiyorsa yavaşlar (c) Hızı daima sıfırdan farklıdır (d) Hızı eşit zaman aralıklarında eşit miktarda artar</li><li><strong>2.</strong> Pozitif yönde giden cismin ivmesi negatif ise? (a) Hızı artar (b) Bir yerde durup geri döner (c) Hızı sabit kalır</li><li><strong>3.</strong> İvmeli hareket için hangisi doğrudur? (a) Hız sıfırsa ivme de sıfırdır (b) Hız pozitifse ivme de pozitiftir (c) Sabit ivmeli cisim durabilir (d) Sabit ivmeli cisim durgun kalamaz</li><li><strong>4.</strong> 20 m yükseklikten bırakılan cisim kaç saniyede düşer? (a) 1 (b) 2 (c) 3 (d) 4</li><li><strong>5.</strong> Bırakılan cisim 5 s'de kaç m yol alır? (a) 50 (b) 75 (c) 100 (d) 125</li><li><strong>6.</strong> Bırakılan cismin hızı 4 s sonra 40 m/s. Ortalama hızı? (a) 0 (b) 10 (c) 20 (d) 40 m/s</li><li><strong>7.</strong> Yukarı atılan taş, $+y$ yukarı. Hangisi doğru? (a) Çıkarken ivme $+g$ (b) Tepede ivme sıfır (c) İnerken ivme $+g$ (d) İnerken ivme $-g$</li><li><strong>8.</strong> Bırakılan taş 5 s'de yere düşüyor. Ortalama ivmesi? (a) 0 (b) 2 (c) 5 (d) 10 m/s²</li><li><strong>9.</strong> Yukarı atılan taşın tepe noktasında? (a) Hız ve ivme sıfır (b) Hız sıfır, ivme maksimum (c) Hız maksimum, ivme sıfır (d) Hız sıfır, ivme yerçekimi ivmesi</li><li><strong>10.</strong> $v$ hızıyla giden araba frende $d$'de duruyor. $2v$'de aynı frenle? (a) $d/2$ (b) $d$ (c) $2d$ (d) $d^2$</li><li><strong>11.</strong> Hız 5 s'de 8 m/s artıyor. İvme? (a) 1.0 (b) 1.2 (c) 1.4 (d) 1.6</li><li><strong>12.</strong> $x = t^3$; $t = 1$ s'de ivme? (a) 2 (b) 4 (c) 6 (d) 8</li><li><strong>13.</strong> Ay'da bırakılan taş için? (a) Dünya'dakinden çabuk düşer (b) Daha yavaş düşer (c) Aynı zamanda düşer</li><li><strong>14.</strong> 10 m/s ile giden bisikletli 5 s'de duruyor. Yol? (a) 10 (b) 15 (c) 20 (d) 25 m</li><li><strong>15.</strong> $t = 1, 2, 3, 4$ s'de $x = 2, 7, 9, 15$ m. $[2, 4]$ s'de ortalama hız? (a) 1 (b) 2 (c) 3 (d) 4</li><li><strong>16.</strong> Hangisi doğrudur? (a) Sabit hızlı cismin ivmesi sıfırdır (b) Negatif yönde yavaşlayan cismin ivmesi pozitiftir (c) Negatif yönde hızlanan cismin ivmesi negatiftir (d) Hepsi</li><li><strong>17.</strong> Durgun hâlden sabit ivmeyle hızlanan cismin ilk 1, 2, 3 saniyede aldığı yolların oranı? (a) 1:2:3 (b) 1:3:5 (c) 1:4:8 (d) 1:4:9</li><li><strong>18.</strong> Durgun hâlden hızlanan cismin 3. ve 4. saniyede aldığı yolların oranı? (a) 3/4 (b) 5/7 (c) 7/9 (d) 9/16</li><li><strong>19.</strong> $v_0$ ve $2v_0$ ile yukarı atılan taşların maksimum yükseklik oranı (hızlı/yavaş)? (a) 2 (b) 4 (c) $\sqrt2$ (d) $1/\sqrt3$</li><li><strong>20.</strong> A sabit 10 m/s, B durgun hâlden 4 m/s² ile, aynı yerden ve anda başlıyor. Kaç s sonra yan yana gelirler? (a) 2 (b) 3 (c) 4 (d) 5</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li><strong>(c).</strong> Örneğin negatif yönde giderken yavaşlayıp anlık olarak durur ($v = 0$), sonra pozitif yönde hızlanır.</li><li><strong>(b).</strong> Hız ve ivme zıt işaretli: cisim yavaşlar, ivme sürerse durup geri döner.</li><li><strong>(c) ve (d) ikisi de doğrudur.</strong> Sabit ivmeli cisim anlık olarak durabilir (yukarı atılan taşın tepe noktası) ama durgun kalamaz, çünkü ivme hızı hemen değiştirir. (a) ve (b) kesin yanlıştır. Sınavda böyle bir soruda gerekçeni yazmak işe yarar.</li><li><strong>(b) 2 s.</strong> $20 = \tfrac12(10)t^2 \Rightarrow t = 2$ s.</li><li><strong>(d) 125 m.</strong> $\tfrac12(10)(5)^2 = 125$ m.</li><li><strong>(c) 20 m/s.</strong> Sabit ivmede $v_{\text{ort}} = (0 + 40)/2$.</li><li><strong>(d).</strong> İvme her zaman aşağı, yani $-g$'dir; çıkarken de, tepede de, inerken de.</li><li><strong>(d) 10 m/s².</strong> İvme sabit $g$'dir; ortalaması da $g$'dir.</li><li><strong>(d).</strong></li><li><strong>Doğru cevap $4d$.</strong> $d = v^2/2a$, hız iki katına çıkınca yol 4 katına çıkar. Seçeneklerde $4d$ yok; (d) seçeneği büyük olasılıkla "$4d$" olacakken "$d^2$" diye basılmış.</li><li><strong>(d) 1.6 m/s².</strong> $8/5$.</li><li><strong>(c) 6 m/s².</strong> $v = 3t^2$, $a = 6t = 6$.</li><li><strong>(b).</strong> $g_{\text{Ay}}$ küçük olduğundan ivme küçüktür, düşme süresi uzar.</li><li><strong>(d) 25 m.</strong> $\Delta x = \tfrac12(10 + 0)(5)$.</li><li><strong>(d) 4 m/s.</strong> $(15 - 7)/(4 - 2)$.</li><li><strong>(d) Hepsi.</strong> Yavaşlamada ivme hızla zıt, hızlanmada aynı işaretlidir.</li><li><strong>(d) 1:4:9.</strong> $x \propto t^2$. (Ardışık birer saniyede alınan yollar ise 1:3:5'tir.)</li><li><strong>(b) 5/7.</strong> $n$. saniyedeki yol $(2n - 1)$ ile orantılı: 3. saniye 5, 4. saniye 7.</li><li><strong>(b) 4.</strong> $h = v_0^2/2g$.</li><li><strong>(d) 5 s.</strong> $10t = 2t^2 \Rightarrow t = 5$ s.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 6</div>
+<h1>Kitap problemleri (Bölüm 2) çözümleri</h1><p class="oz">Karaoğlu, Bölüm 2 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitap cevabı köşeli parantezde; verisiyle uyuşmayan cevaplar belirtildi.</p>
+<div class="metin"><h2 id="2-1-konum-yerdegistirme-hiz-ve-ivme"><span class="bno">1.</span>2.1 Konum, yerdeğiştirme, hız ve ivme</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Problem 2.1 · Yerdeğiştirme ve ortalama hız</div>
+<p>Şekilde: $t_1 = 1$ s'de $x_1 = 2$ m, $t_2 = 2$ s'de $x_2 = 6$ m, $t_3 = 5$ s'de $x_3 = 4$ m. $[t_1, t_2]$ ve $[t_2, t_3]$'te yerdeğiştirme ve ortalama hız? [Kitap: 4 m, −2 m; 4 m/s, −0.67 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\Delta x_{12} = 6 - 2 = 4$ m, $v_{\text{ort}} = 4/1 = 4$ m/s. $\Delta x_{23} = 4 - 6 = -2$ m, $v_{\text{ort}} = -2/3 = -0.67$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Problem 2.2</div>
+<p>$x = 5t^2$ (m). (a) $t = 1$ ve 3 s'de konum (b) $[1, 3]$ s'de ortalama hız (c) $t = 1$ ve 3 s'de anlık hız. [Kitap: 5 ve 45 m; 20 m/s; 10, 30 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $x(1) = 5$ m, $x(3) = 45$ m (kitapta ilk değer "1" diye basılmış; doğrusu 5 m).</p>
+<p>(b) $(45 - 5)/2 = 20$ m/s. (c) $v = dx/dt = 10t$: 10 m/s ve 30 m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Problem 2.3 · Ortalama ivme</div>
+<p>Şekilde: $t_1 = 1$ s'de $v_1 = 2$ m/s, $t_2 = 2$ s'de $v_2 = 4$ m/s, $t_3 = 5$ s'de $v_3 = -6$ m/s. Ortalama ivmeler? [Kitap: 2 m/s², −3.3 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$a_{12} = (4 - 2)/1 = 2$ m/s². $a_{23} = (-6 - 4)/3 = -3.3$ m/s².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Problem 2.4</div>
+<p>$v = 20 - 3t^2$. (a) $[1, 2]$ s'de ortalama ivme (b) $t = 1$ ve 2 s'de anlık ivme. [Kitap: −9; −6, −12 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $v(1) = 17$, $v(2) = 8$: $a_{\text{ort}} = -9$ m/s². (b) $a = dv/dt = -6t$: $-6$ ve $-12$ m/s².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Problem 2.5 · Duvardan sekme</div>
+<p>24 m/s ile duvara dik çarpan top aynı süratle geri yansıyor; temas 0.03 s. (a) Hız değişimi (b) ortalama ivme? [Kitap: 48 m/s; 1600 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Duvara doğru yön pozitif: $\Delta v = -24 - 24 = -48$ m/s, büyüklüğü 48 m/s. $a = 48/0.03 = 1600$ m/s², duvardan dışarı yönde. Hız yön değiştirdiği için değişim 0 değil 48 m/s'dir.</p>
+</div>
+</div>
+<h2 id="2-2-sabit-ivmeli-hareket"><span class="bno">2.</span>2.2 Sabit ivmeli hareket</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 6 · Problem 2.6 · Uçağın inişi</div>
+<p>Uçak piste 100 m/s ile değip 5 m/s² ile yavaşlıyor. (a) Durma süresi (b) en kısa pist? [Kitap: 24 s; 1440 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$t = 100/5 = 20$ s, $d = 100^2/(2 \cdot 5) = 1000$ m. <strong>Kitabın cevapları iniş hızı 120 m/s için doğrudur</strong> ($120/5 = 24$ s, $120^2/10 = 1440$ m). Verilen 100 m/s ile doğru sonuç 20 s ve 1000 m'dir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 7 · Problem 2.7</div>
+<p>25 m arayla iki noktadan 10 m/s ile girip 15 m/s ile çıkıyor. (a) İvme (b) süre? [Kitap: 2.5 m/s²; 2 s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$15^2 = 10^2 + 2a(25) \Rightarrow a = 125/50 = 2.5$ m/s². $t = (15 - 10)/2.5 = 2$ s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 8 · Problem 2.8</div>
+<p>10 m'lik mesafeyi 2 s'de geçiyor; ikinci noktada hızı 8 m/s. İvme ve ilk hız? [Kitap: 3 m/s²; 2 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\Delta x = \tfrac12(v_0 + v)t$: $10 = \tfrac12(v_0 + 8)(2) \Rightarrow v_0 = 2$ m/s. $a = (8 - 2)/2 = 3$ m/s².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 9 · Problem 2.9 · İki istasyon</div>
+<p>12 s boyunca 2 m/s² ile hızlanıyor, 50 s sabit hızla gidiyor, sonra 4 m/s² ile yavaşlayıp duruyor. İstasyonlar arası? [Kitap: 1416 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<ol><li>aşama: $v = 24$ m/s, $x_1 = \tfrac12(2)(144) = 144$ m. 2. aşama: $x_2 = 24 \times 50 = 1200$ m. 3. aşama: $x_3 = 24^2/(2 \cdot 4) = 72$ m. Toplam <strong>1416 m</strong>.</li></ol>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 10 · Problem 2.10 · Jetin pisti</div>
+<p>Jet 4 m/s² ile 80 m/s'ye ulaşıyor; pilot o anda vazgeçip 5 m/s² ile duruyor. En kısa pist? [Kitap: 1440 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Hızlanma: $80^2/(2 \cdot 4) = 800$ m. Durma: $80^2/(2 \cdot 5) = 640$ m. Toplam <strong>1440 m</strong>.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 11 · Problem 2.11 · En kısa sürede istasyon</div>
+<p>En büyük ivme 8 m/s²; istasyonlar 1800 m; yolun ilk yarısında hızlanıp ikinci yarısında yavaşlıyor. En yüksek hız ve süre? [Kitap: 60 m/s; 15 s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yarı yol 900 m: $v^2 = 2(8)(900) \Rightarrow v = 120$ m/s; yarı süre $120/8 = 15$ s, toplam 30 s. <strong>Kitabın cevabı (60 m/s, 15 s) 450 m'lik mesafeye karşılık gelir</strong>: yarı yol 225 m → $v = 60$ m/s, toplam süre 15 s. Verilen 1800 m ile doğru sonuç 120 m/s ve 30 s'dir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 12 · Problem 2.12 · Sollama</div>
+<p>Araba ve 20 m'lik TIR 15 m/s ile gidiyor. Araba sola geçip 5 m/s² ile hızlanıyor ve TIR'ın önüne geçince sollama bitiyor (araba boyu ihmal). (a) Süre (b) gereken boş şerit? [Kitap: 8 s; 140 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>TIR'a göre düşün: araba TIR'a göre durgun hâlden 5 m/s² ile hızlanıp 20 m gitmeli.</p>
+<div class="formul">\[20 = \tfrac12(5)t^2 \ \Rightarrow\ t = 2.83\ \text{s}\]</div>
+<p>Boş şerit, arabanın yere göre aldığı yoldur: $15(2.83) + 20 = 62$ m.</p>
+<p><strong>Kitabın cevabı ($t = 8$ s, 140 m) farklı bir ivmeye karşılık gelir</strong>: $20 = \tfrac12 a(64) \Rightarrow a = 0.625$ m/s²; o zaman yol $15 \times 8 + 20 = 140$ m. Yöntem aynıdır.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 13 · Problem 2.13 · Kamyona çarpar mı?</div>
+<p>Otomobil 34 m/s, 30 m önündeki kamyon aynı yönde 4 m/s. Otomobil 6 m/s² ile yavaşlıyor. [Kitap: Çarpar]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kritik an: otomobilin hızı kamyonunkine (4 m/s) düştüğü an. Süre $t = (34 - 4)/6 = 5$ s. Otomobilin yolu $\tfrac12(34 + 4)(5) = 95$ m. Kamyonun konumu $30 + 4(5) = 50$ m. $95 &gt; 50$: <strong>çarpar</strong>. (Çarpışma 5 s'den önce olur.)</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 14 · Problem 2.14 · Motosiklet ve kamyon</div>
+<p>Motosiklet yeşil ışıkta 5 m/s² ile kalkıyor; aynı anda yanından 8 m/s ile kamyon geçiyor. (a) Ne zaman yetişir (b) kaç m gitmiştir? [Kitap: 3.2 s; 25.6 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\tfrac12(5)t^2 = 8t \Rightarrow t = 3.2$ s. $x = 8(3.2) = 25.6$ m.</p>
+</div>
+</div>
+<h2 id="2-3-serbest-dusme"><span class="bno">3.</span>2.3 Serbest düşme</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 15 · Problem 2.15</div>
+<p>105 m'lik binadan taş aşağı 20 m/s ile atılıyor. (a) Süre (b) çarpma hızı? [Kitap: 3 s; 50 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Aşağı pozitif: $105 = 20t + 5t^2 \Rightarrow t^2 + 4t - 21 = 0 \Rightarrow (t + 7)(t - 3) = 0$, $t = 3$ s. $v = 20 + 10(3) = 50$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 16 · Problem 2.16 · Kuyu ve ses</div>
+<p>Bırakılan taşın suya çarpma sesi 4.5 s sonra duyuluyor; ses 340 m/s. Derinlik? [Kitap: 90 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Düşme süresi $t_1$, sesin süresi $4.5 - t_1$: $h = 5t_1^2 = 340(4.5 - t_1)$.</p>
+<div class="formul">\[5t_1^2 + 340t_1 - 1530 = 0 \ \Rightarrow\ t_1^2 + 68t_1 - 306 = 0 \ \Rightarrow\ t_1 = \frac{-68 + \sqrt{68^2 + 4(306)}}{2} = 4.24\ \text{s}\]</div>
+<p>$h = 5(4.24)^2 = 90$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 17 · Problem 2.17 · Pencere</div>
+<p>Çatıdan bırakılan top 1.80 m'lik pencereyi 0.2 s'de geçiyor. Çatı pencerenin üst kenarından ne kadar yukarıda? [Kitap: 3.2 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Üst kenardaki hız $v$: $1.8 = v(0.2) + 5(0.2)^2 \Rightarrow v = 8$ m/s. Çatıdan oraya: $h = v^2/2g = 64/20 = 3.2$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 18 · Problem 2.18 · Maymun ve kamyonet</div>
+<p>6 m'lik daldaki maymun 20 m/s ile gelen kamyonetin kasasına düşmek istiyor. Kamyonet ne kadar uzaktayken bırakmalı? [Kitap: 22 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Düşme süresi $t = \sqrt{2(6)/10} = 1.10$ s (kasa yüksekliği ihmal). $d = 20 \times 1.10 = 22$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 19 · Problem 2.19 · Hokkabaz</div>
+<p>Topu attıktan sonra 9 m ötedeki kapıya 5 m/s ile gidip dönüyor ve topu yakalıyor. Atış hızı? [Kitap: 18 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Gidiş-dönüş $18/5 = 3.6$ s. Top bu sürede çıkıp inmeli: çıkış 1.8 s, $v_0 = gt = 10(1.8) = 18$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 20 · Problem 2.20 · Tavana ulaşan top</div>
+<p>Top 5 m'lik tavana ancak erişiyor. (a) İlk hız? (b) Top tavandayken ikinci top aynı hızla atılıyor; ne zaman, nerede karşılaşırlar? [Kitap: 10 m/s; 0.5 s, 3.75 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $v_0 = \sqrt{2gh} = \sqrt{100} = 10$ m/s.</p>
+<p>(b) İkinci atış anı $t = 0$: 1. top $y_1 = 5 - 5t^2$, 2. top $y_2 = 10t - 5t^2$. Eşitlenince $5 = 10t \Rightarrow t = 0.5$ s, $y = 5 - 1.25 = 3.75$ m.</p>
+</div>
+</div></div>
+
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 2 · Bölüm 7</div>
+<h1>Grafiklerden hareket okuma ve ünite özeti</h1><p class="oz">Eğim ve alan: x–t, v–t ve a–t grafikleri arasında geçiş; değişken ivmede integral; formül özeti ve sınav tipi sorular.</p>
+<div class="metin"><h2 id="egim-ve-alan"><span class="bno">1.</span>Eğim ve alan</h2>
+<p>Hareket grafikleri arasında iki işlemle geçilir:</p>
+<ul><li><strong>Eğim</strong> (türev) bir üst grafikten bir alttakine götürür: $x$–$t$ eğimi $v$, $v$–$t$ eğimi $a$.</li><li><strong>Alan</strong> (integral) bir alt grafikten bir üsttekine götürür: $v$–$t$ altındaki alan $\Delta x$, $a$–$t$ altındaki alan $\Delta v$.</li></ul>
+<div class="formul">\[\Delta x = \int_{t_i}^{t_s} v\,dt, \qquad \Delta v = \int_{t_i}^{t_s} a\,dt\]</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 400 230" width="400" xmlns="http://www.w3.org/2000/svg" role="img"><title>v–t grafiğinin altındaki alan yer değiştirmedir</title><polygon points="42.0,204.0 42.0,165.2 48.9,162.3 55.8,159.4 62.8,156.5 69.7,153.6 76.6,150.6 83.5,147.7 90.4,144.8 97.4,141.9 104.3,139.0 111.2,136.1 118.1,133.2 125.0,130.3 132.0,127.4 138.9,124.5 145.8,121.5 152.7,118.6 159.6,115.7 166.6,112.8 173.5,109.9 180.4,107.0 187.3,104.1 194.2,101.2 201.2,98.3 208.1,95.4 215.0,92.4 221.9,89.5 228.8,86.6 235.8,83.7 242.7,80.8 249.6,77.9 256.5,75.0 263.4,72.1 270.4,69.2 277.3,66.3 284.2,63.3 291.1,60.4 298.0,57.5 305.0,54.6 311.9,51.7 318.8,48.8 318.8,204.0" class="a3" stroke="none"/>
+<line x1="42.0" y1="204.0" x2="381.5" y2="204.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="388.0,204.0 380.0,208.0 380.0,200.0" class="d9"/>
+<line x1="42.0" y1="204.0" x2="42.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="42.0,10.0 46.0,18.0 38.0,18.0" class="d9"/>
+<line x1="111.2" y1="201.0" x2="111.2" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="111.2" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">1</text>
+<line x1="180.4" y1="201.0" x2="180.4" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="180.4" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">2</text>
+<line x1="249.6" y1="201.0" x2="249.6" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="249.6" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">3</text>
+<line x1="318.8" y1="201.0" x2="318.8" y2="207.0" class="k9" stroke-width="1.2"/>
+<text x="318.8" y="217.0" class="s" text-anchor="middle" dominant-baseline="middle">4</text>
+<line x1="39.0" y1="165.2" x2="45.0" y2="165.2" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="165.2" class="s" text-anchor="end" dominant-baseline="middle">2</text>
+<line x1="39.0" y1="126.4" x2="45.0" y2="126.4" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="126.4" class="s" text-anchor="end" dominant-baseline="middle">4</text>
+<line x1="39.0" y1="87.6" x2="45.0" y2="87.6" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="87.6" class="s" text-anchor="end" dominant-baseline="middle">6</text>
+<line x1="39.0" y1="48.8" x2="45.0" y2="48.8" class="k9" stroke-width="1.2"/>
+<text x="35.0" y="48.8" class="s" text-anchor="end" dominant-baseline="middle">8</text>
+<text x="388.0" y="193.0" class="t" text-anchor="end" dominant-baseline="middle">t (s)</text>
+<text x="51.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">v (m/s)</text>
+<polyline points="42.0,165.2 43.1,164.8 44.1,164.3 45.2,163.9 46.2,163.4 47.3,163.0 48.4,162.5 49.4,162.1 50.5,161.6 51.5,161.2 52.6,160.7 53.7,160.3 54.7,159.8 55.8,159.4 56.9,159.0 57.9,158.5 59.0,158.1 60.0,157.6 61.1,157.2 62.2,156.7 63.2,156.3 64.3,155.8 65.3,155.4 66.4,154.9 67.5,154.5 68.5,154.0 69.6,153.6 70.6,153.2 71.7,152.7 72.8,152.3 73.8,151.8 74.9,151.4 76.0,150.9 77.0,150.5 78.1,150.0 79.1,149.6 80.2,149.1 81.3,148.7 82.3,148.2 83.4,147.8 84.4,147.4 85.5,146.9 86.6,146.5 87.6,146.0 88.7,145.6 89.7,145.1 90.8,144.7 91.9,144.2 92.9,143.8 94.0,143.3 95.1,142.9 96.1,142.4 97.2,142.0 98.2,141.6 99.3,141.1 100.4,140.7 101.4,140.2 102.5,139.8 103.5,139.3 104.6,138.9 105.7,138.4 106.7,138.0 107.8,137.5 108.8,137.1 109.9,136.6 111.0,136.2 112.0,135.8 113.1,135.3 114.2,134.9 115.2,134.4 116.3,134.0 117.3,133.5 118.4,133.1 119.5,132.6 120.5,132.2 121.6,131.7 122.6,131.3 123.7,130.8 124.8,130.4 125.8,130.0 126.9,129.5 127.9,129.1 129.0,128.6 130.1,128.2 131.1,127.7 132.2,127.3 133.3,126.8 134.3,126.4 135.4,125.9 136.4,125.5 137.5,125.0 138.6,124.6 139.6,124.1 140.7,123.7 141.7,123.3 142.8,122.8 143.9,122.4 144.9,121.9 146.0,121.5 147.0,121.0 148.1,120.6 149.2,120.1 150.2,119.7 151.3,119.2 152.4,118.8 153.4,118.3 154.5,117.9 155.5,117.5 156.6,117.0 157.7,116.6 158.7,116.1 159.8,115.7 160.8,115.2 161.9,114.8 163.0,114.3 164.0,113.9 165.1,113.4 166.1,113.0 167.2,112.5 168.3,112.1 169.3,111.7 170.4,111.2 171.5,110.8 172.5,110.3 173.6,109.9 174.6,109.4 175.7,109.0 176.8,108.5 177.8,108.1 178.9,107.6 179.9,107.2 181.0,106.7 182.1,106.3 183.1,105.9 184.2,105.4 185.2,105.0 186.3,104.5 187.4,104.1 188.4,103.6 189.5,103.2 190.5,102.7 191.6,102.3 192.7,101.8 193.7,101.4 194.8,100.9 195.9,100.5 196.9,100.1 198.0,99.6 199.0,99.2 200.1,98.7 201.2,98.3 202.2,97.8 203.3,97.4 204.3,96.9 205.4,96.5 206.5,96.0 207.5,95.6 208.6,95.1 209.6,94.7 210.7,94.3 211.8,93.8 212.8,93.4 213.9,92.9 215.0,92.5 216.0,92.0 217.1,91.6 218.1,91.1 219.2,90.7 220.3,90.2 221.3,89.8 222.4,89.3 223.4,88.9 224.5,88.5 225.6,88.0 226.6,87.6 227.7,87.1 228.7,86.7 229.8,86.2 230.9,85.8 231.9,85.3 233.0,84.9 234.1,84.4 235.1,84.0 236.2,83.5 237.2,83.1 238.3,82.7 239.4,82.2 240.4,81.8 241.5,81.3 242.5,80.9 243.6,80.4 244.7,80.0 245.7,79.5 246.8,79.1 247.8,78.6 248.9,78.2 250.0,77.7 251.0,77.3 252.1,76.9 253.2,76.4 254.2,76.0 255.3,75.5 256.3,75.1 257.4,74.6 258.5,74.2 259.5,73.7 260.6,73.3 261.6,72.8 262.7,72.4 263.8,71.9 264.8,71.5 265.9,71.1 266.9,70.6 268.0,70.2 269.1,69.7 270.1,69.3 271.2,68.8 272.3,68.4 273.3,67.9 274.4,67.5 275.4,67.0 276.5,66.6 277.6,66.1 278.6,65.7 279.7,65.3 280.7,64.8 281.8,64.4 282.9,63.9 283.9,63.5 285.0,63.0 286.0,62.6 287.1,62.1 288.2,61.7 289.2,61.2 290.3,60.8 291.4,60.3 292.4,59.9 293.5,59.5 294.5,59.0 295.6,58.6 296.7,58.1 297.7,57.7 298.8,57.2 299.8,56.8 300.9,56.3 302.0,55.9 303.0,55.4 304.1,55.0 305.1,54.5 306.2,54.1 307.3,53.6 308.3,53.2 309.4,52.8 310.4,52.3 311.5,51.9 312.6,51.4 313.6,51.0 314.7,50.5 315.8,50.1 316.8,49.6 317.9,49.2 318.9,48.7 320.0,48.3 321.1,47.8 322.1,47.4 323.2,47.0 324.2,46.5 325.3,46.1 326.4,45.6 327.4,45.2 328.5,44.7 329.5,44.3 330.6,43.8 331.7,43.4 332.7,42.9 333.8,42.5 334.9,42.0 335.9,41.6 337.0,41.2 338.0,40.7 339.1,40.3 340.2,39.8 341.2,39.4 342.3,38.9 343.3,38.5 344.4,38.0 345.5,37.6 346.5,37.1 347.6,36.7 348.6,36.2 349.7,35.8 350.8,35.4 351.8,34.9 352.9,34.5 354.0,34.0 355.0,33.6 356.1,33.1 357.1,32.7 358.2,32.2 359.3,31.8 360.3,31.3" class="k3" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="318.8,204.0 318.8,48.8" class="k3" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="180.4" y="157.4" class="t" text-anchor="middle" dominant-baseline="middle">alan = Δx = 20 m</text>
+<text x="59.3" y="72.1" class="v c3" text-anchor="start" dominant-baseline="middle">v = 2 + 1.5t</text></svg><figcaption><b>Şekil 2.3</b> $v = 2 + 1.5t$ hareketinde ilk 4 s'deki yer değiştirme, yamuğun alanıdır: $\tfrac12(2 + 8)(4) = 20$ m.</figcaption></figure>
+<div class="dikkat"><div class="kutu-bas">Dikkat</div>
+<p>Zaman ekseninin altındaki alan <strong>negatif</strong> sayılır (cisim $-x$ yönünde gidiyor). Yer değiştirme için alanlar işaretleriyle toplanır; alınan yol için büyüklükleri toplanır.</p>
+</div>
+<h2 id="degisken-ivme"><span class="bno">2.</span>Değişken ivme</h2>
+<p>İvme sabit değilse dört denklem <strong>kullanılamaz</strong>; integral almak gerekir. Kural: $\int t^n\,dt = \dfrac{t^{n+1}}{n+1}$.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Zamanla artan ivme</div>
+<p>Durgun hâlden başlayan bir aracın ivmesi $a(t) = 2t$ (m/s²). $t = 3$ s'de hızı ve aldığı yol nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[v(t) = \int_0^t 2t'\,dt' = t^2 \ \Rightarrow\ v(3) = 9\ \text{m/s}\]</div>
+<div class="formul">\[x(t) = \int_0^t t'^2\,dt' = \frac{t^3}{3} \ \Rightarrow\ x(3) = 9\ \text{m}\]</div>
+<p>Sabit ivme formülü kullanılsaydı, örneğin ortalama ivmeyle, sonuç yanlış çıkardı.</p>
+</div>
+</div>
+<h2 id="formul-ozeti"><span class="bno">3.</span>Formül özeti</h2>
+<div class="tablo"><table><thead><tr><th>Kavram</th><th>Bağıntı</th></tr></thead><tbody><tr><td>Yer değiştirme</td><td>$\Delta x = x_s - x_i$</td></tr><tr><td>Ortalama hız</td><td>$v_{\text{ort}} = \Delta x / \Delta t$</td></tr><tr><td>Anlık hız ve ivme</td><td>$v = dx/dt$, $a = dv/dt$</td></tr><tr><td>Sabit ivme 1</td><td>$v_s = v_i + at$</td></tr><tr><td>Sabit ivme 2</td><td>$\Delta x = v_i t + \tfrac12 at^2$</td></tr><tr><td>Sabit ivme 3</td><td>$v_s^2 = v_i^2 + 2a\Delta x$</td></tr><tr><td>Sabit ivme 4</td><td>$\Delta x = \tfrac12(v_i + v_s)t$</td></tr><tr><td>Serbest düşme</td><td>$a = -g$, $h_{\text{maks}} = v_0^2/2g$, $t_{\text{tepe}} = v_0/g$</td></tr></tbody></table></div>
+<h2 id="sinav-tipi-sorular"><span class="bno">4.</span>Sınav tipi sorular</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · İki aşamalı hareket</div>
+<p>Bir roket durgun hâlden 4.0 m/s² ivmeyle 10 s boyunca düşey yukarı çıkıyor, sonra yakıtı bitiyor. Roket en fazla kaç m yükselir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p><strong>1. aşama</strong> (motorlu): $v_1 = 4.0 \times 10 = 40$ m/s, $y_1 = \tfrac12(4.0)(10)^2 = 200$ m.</p>
+<p><strong>2. aşama</strong> (serbest düşme, ilk hız 40 m/s): tepede $v = 0$.</p>
+<div class="formul">\[\Delta y = \frac{v_1^2}{2g} = \frac{1600}{20} = 80\ \text{m}\]</div>
+<p>En büyük yükseklik $200 + 80 = 280$ m. Yakıt bitince roket hemen düşmeye başlamaz; önce yavaşlayarak yükselmeye devam eder.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Grafikten yol ve yer değiştirme</div>
+<p>Bir cismin hızı 0–4 s arasında $+6$ m/s, 4–6 s arasında düzgün olarak $+6$ m/s'den $-2$ m/s'ye iniyor ($v = 0$ anı $t = 5.5$ s). 0–6 s arasında yer değiştirmesi ve aldığı yol nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Alanlar: 0–4 s dikdörtgen $6 \times 4 = 24$ m. 4–5.5 s üçgen $\tfrac12(1.5)(6) = 4.5$ m. 5.5–6 s üçgen (eksenin altında) $\tfrac12(0.5)(2) = 0.5$ m.</p>
+<p>Yer değiştirme: $24 + 4.5 - 0.5 = 28$ m. Alınan yol: $24 + 4.5 + 0.5 = 29$ m.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Durgun hâlden düzgün hızlanan bir araba ilk 2 s'de 8 m yol alıyor. Sonraki 2 s'de kaç m yol alır?</li><li>Bir taş kuyuya bırakılıyor, 2.5 s sonra suya çarpma sesi duyuluyor. Sesin yolculuk süresini ihmal ederek kuyunun derinliğini bul.</li><li>$a$–$t$ grafiğinde 0–3 s arasında $a = 2$ m/s², 3–5 s arasında $a = -1$ m/s². İlk hız 0 ise $t = 5$ s'deki hız nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\tfrac12 a (2)^2 = 8 \Rightarrow a = 4$ m/s². 4 s'de toplam $\tfrac12(4)(16) = 32$ m; sonraki 2 s'de $32 - 8 = 24$ m. (Ardışık eşit sürelerde alınan yollar 1 : 3 : 5 : … oranındadır.)</li><li>$h = \tfrac12 g t^2 = 5 \times 6.25 = 31.25$ m.</li><li>Alan: $2 \times 3 - 1 \times 2 = 4$ m/s. $v(5) = 0 + 4 = 4$ m/s.</li></ol></div></section>
+</section>
+<footer class="alt">Kişisel çalışma notu · Akdeniz Üniversitesi Kimya Bölümü Fizik 1 dersi için · Bölüm sırası ve sorular Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> (Bölüm 1–9) esas alınarak hazırlandı · g = 10 m/s² · Hoca onayından geçmemiştir.</footer>
+</body></html>

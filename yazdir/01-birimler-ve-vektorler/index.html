@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="description" content="Karaoğlu, Bölüm 1 · Ölçme, SI birimleri, boyut analizi, anlamlı rakamlar ve vektör cebiri: fiziğin geri kalanının dili.">
+<title>Ünite 1: Birimler ve vektörler · yazdır · Fizik 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="../../stil.css">
+<script defer src="../../site.js"></script>
+</head><body class="baski">
+<header class="serit"><a class="ad" href="../../">Fizik 1<small>Mekanik · çalışma notları</small></a><nav aria-label="Ana menü"><a href="../../">Dersler</a><a href="../../yazdir/" aria-current="page">Yazdır</a></nav></header>
+<div class="baski-arac"><button type="button" onclick="window.print()">Yazdır / PDF olarak kaydet</button><span>Tarayıcının yazdırma penceresinde <b>Hedef: PDF olarak kaydet</b>, kâğıt A4, <b>Arka plan grafikleri</b> açık seçin.</span></div><section class="kapak">
+<div class="ust">Fizik 1 · Mekanik · çalışma notu</div>
+<div class="kapak-no">Ünite 1</div>
+<h1>Birimler ve vektörler</h1>
+<p>Karaoğlu, Bölüm 1 · Ölçme, SI birimleri, boyut analizi, anlamlı rakamlar ve vektör cebiri: fiziğin geri kalanının dili.</p>
+<ol><li>Fiziksel nicelikler ve SI birim sistemi</li><li>Boyut analizi, hata payı ve anlamlı hane sayısı</li><li>Vektörler: toplama, bileşenler ve birim vektörler</li><li>Skaler ve vektörel çarpım</li><li>Kitap testi (Bölüm 1)</li><li>Kitap problemleri (Bölüm 1) çözümleri</li><li>Ünite özeti ve sınav tipi sorular</li></ol>
+<p class="kapak-alt">Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> Bölüm 1 esas alınarak hazırlanmış kişisel çalışma notudur; hoca onayından geçmemiştir. Kitaptaki gibi g = 10 m/s² alınmıştır.</p>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 1</div>
+<h1>Fiziksel nicelikler ve SI birim sistemi</h1><p class="oz">Temel ve türetilmiş nicelikler, SI'nin yedi temel birimi, ön ekler ve büyüklük mertebesi.</p>
+<div class="metin"><h2 id="fizik-neden-olcmeyle-baslar"><span class="bno">1.</span>Fizik neden ölçmeyle başlar</h2>
+<p>Fizik, doğadaki olayları <strong>ölçülebilir niceliklerle</strong> anlatır. "Araba hızlı gidiyor" bir gözlemdir; "araba 25 m/s ile gidiyor" fiziktir. Bir niceliği ölçmek, onu seçilmiş bir <strong>birimle</strong> karşılaştırmak demektir: 25 m/s, aracın her saniyede bir metrenin 25 katı yol aldığını söyler.</p>
+<p>Her fiziksel nicelik iki parçadan oluşur: <strong>sayı</strong> ve <strong>birim</strong>. Birimi yazılmamış bir sonuç ("hız = 25") fizikte yanlış sayılır, çünkü 25 m/s ile 25 km/sa arasında yaklaşık yedi kat fark vardır.</p>
+<h2 id="temel-ve-turetilmis-nicelikler"><span class="bno">2.</span>Temel ve türetilmiş nicelikler</h2>
+<p>Bütün nicelikleri birbirinden bağımsız tanımlamaya gerek yoktur. Az sayıda <strong>temel nicelik</strong> seçilir, geri kalanlar bunlardan <strong>türetilir</strong>. Mekanikte üç temel nicelik yeter: <strong>uzunluk</strong>, <strong>kütle</strong> ve <strong>zaman</strong>. Hız (uzunluk/zaman), ivme (uzunluk/zaman²), kuvvet (kütle × uzunluk/zaman²) bu üçünden türer.</p>
+<p>Uluslararası Birim Sistemi (SI) yedi temel birim kullanır:</p>
+<div class="tablo"><table><thead><tr><th>Nicelik</th><th>Birim</th><th>Sembol</th></tr></thead><tbody><tr><td>Uzunluk</td><td>metre</td><td>m</td></tr><tr><td>Kütle</td><td>kilogram</td><td>kg</td></tr><tr><td>Zaman</td><td>saniye</td><td>s</td></tr><tr><td>Elektrik akımı</td><td>amper</td><td>A</td></tr><tr><td>Sıcaklık</td><td>kelvin</td><td>K</td></tr><tr><td>Madde miktarı</td><td>mol</td><td>mol</td></tr><tr><td>Işık şiddeti</td><td>kandela</td><td>cd</td></tr></tbody></table></div>
+<p>Fizik 1'de ilk üçüyle çalışacağız. 2019'dan beri bu birimlerin hepsi doğa sabitlerine bağlanarak tanımlanır: örneğin metre, ışığın boşlukta $1/299\,792\,458$ saniyede aldığı yoldur; kilogram ise Planck sabitinin değeri sabitlenerek tanımlanır.</p>
+<h2 id="turetilmis-birimler"><span class="bno">3.</span>Türetilmiş birimler</h2>
+<p>Türetilmiş birimler temel birimlerin çarpım ve bölümleridir. Sık kullanılanların bir kısmına özel ad verilmiştir:</p>
+<div class="tablo"><table><thead><tr><th>Nicelik</th><th>Birim</th><th>Temel birimlerle</th></tr></thead><tbody><tr><td>Kuvvet</td><td>newton (N)</td><td>$\mathrm{kg\cdot m/s^2}$</td></tr><tr><td>Enerji, iş</td><td>joule (J)</td><td>$\mathrm{N\cdot m = kg\cdot m^2/s^2}$</td></tr><tr><td>Güç</td><td>watt (W)</td><td>$\mathrm{J/s = kg\cdot m^2/s^3}$</td></tr><tr><td>Basınç</td><td>pascal (Pa)</td><td>$\mathrm{N/m^2 = kg/(m\cdot s^2)}$</td></tr><tr><td>Frekans</td><td>hertz (Hz)</td><td>$\mathrm{1/s}$</td></tr></tbody></table></div>
+<p>Bir birimin temel birimlerle karşılığını bilmek işe yarar: bir formülün doğru olup olmadığını çoğu zaman yalnızca birimlerine bakarak anlayabilirsin (2. bölüm).</p>
+<h2 id="on-ekler-ve-bilimsel-gosterim"><span class="bno">4.</span>Ön ekler ve bilimsel gösterim</h2>
+<p>Fizikte çok büyük ve çok küçük sayılar sık çıkar: Dünya'nın kütlesi yaklaşık $5.97\times10^{24}$ kg, bir elektronun kütlesi $9.11\times10^{-31}$ kg. Bu yüzden sayılar <strong>bilimsel gösterimle</strong> ($a\times10^n$, $1\le a&lt;10$) yazılır ve onluk kuvvetler için <strong>ön ekler</strong> kullanılır:</p>
+<div class="tablo"><table><thead><tr><th>Ön ek</th><th>Sembol</th><th>Çarpan</th><th>Ön ek</th><th>Sembol</th><th>Çarpan</th></tr></thead><tbody><tr><td>giga</td><td>G</td><td>$10^{9}$</td><td>mili</td><td>m</td><td>$10^{-3}$</td></tr><tr><td>mega</td><td>M</td><td>$10^{6}$</td><td>mikro</td><td>μ</td><td>$10^{-6}$</td></tr><tr><td>kilo</td><td>k</td><td>$10^{3}$</td><td>nano</td><td>n</td><td>$10^{-9}$</td></tr><tr><td>santi</td><td>c</td><td>$10^{-2}$</td><td>piko</td><td>p</td><td>$10^{-12}$</td></tr></tbody></table></div>
+<div class="dikkat"><div class="kutu-bas">Dikkat</div>
+<p>"m" hem metre hem de mili ön ekidir; "mm" milimetre, "ms" milisaniyedir. Büyük M (mega) ile küçük m (mili) arasında $10^9$ kat fark vardır.</p>
+</div>
+<h2 id="buyukluk-mertebesi"><span class="bno">5.</span>Büyüklük mertebesi</h2>
+<p>Bir niceliğin <strong>büyüklük mertebesi</strong>, ona en yakın onluk kuvvettir. Mertebe tahmini, uzun bir hesaba girmeden sonucun makul olup olmadığını kontrol etmeyi sağlar. Örneğin 70 kg'lık bir insanın kütlesinin mertebesi $10^2$ kg'dır (70, 10'dan çok 100'e yakındır). Bir sınıftaki havanın kütlesi de şaşırtıcı biçimde aynı mertebededir: 10 m × 8 m × 3 m = 240 m³ hava, yoğunluk yaklaşık 1.2 kg/m³, toplam yaklaşık 290 kg.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Mertebe tahmini</div>
+<p>Bir insan kalbi ömrü boyunca kaç kez atar? Mertebesini bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Dakikada yaklaşık 70 atım, ömür yaklaşık 75 yıl alalım.</p>
+<div class="formul">\[N \approx 70\,\frac{\text{atım}}{\text{dk}} \times 60\,\frac{\text{dk}}{\text{sa}} \times 24\,\frac{\text{sa}}{\text{gün}} \times 365\,\frac{\text{gün}}{\text{yıl}} \times 75\ \text{yıl} \approx 2.8\times10^{9}\]</div>
+<p>Büyüklük mertebesi $10^9$: bir insan kalbi ömrü boyunca birkaç milyar kez atar.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Kuvvetin SI birimi olan newton'u temel birimlerle yaz.</li><li>3.2 GHz frekansı hertz cinsinden bilimsel gösterimle yaz.</li><li>0.000 045 m uzunluğunu uygun bir ön ekle yaz.</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$1\ \mathrm{N} = 1\ \mathrm{kg\cdot m/s^2}$. Newton'un ikinci yasasından ($F = ma$) gelir: kütle (kg) × ivme (m/s²).</li><li>Giga $10^9$ demek: $3.2\ \text{GHz} = 3.2\times10^{9}\ \text{Hz}$.</li><li>$4.5\times10^{-5}\ \text{m} = 45\times10^{-6}\ \text{m} = 45\ \mu\text{m}$.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 2</div>
+<h1>Boyut analizi, hata payı ve anlamlı hane sayısı</h1><p class="oz">Kitapta 1.1–1.2: bir formülün boyutça tutarlılığı, birim dönüşümü, anlamlı hane sayısı ve hata payının hesaplanması.</p>
+<div class="metin"><h2 id="boyut-nedir"><span class="bno">1.</span>Boyut nedir</h2>
+<p>Bir niceliğin <strong>boyutu</strong>, onun hangi temel niceliklerden oluştuğunu gösterir; hangi birimle ölçüldüğünden bağımsızdır. Mekanikte üç boyut sembolü kullanılır: uzunluk <strong>L</strong>, kütle <strong>M</strong>, zaman <strong>T</strong>. Köşeli parantez "boyutu" anlamına gelir:</p>
+<div class="tablo"><table><thead><tr><th>Nicelik</th><th>Boyut</th></tr></thead><tbody><tr><td>Alan</td><td>$[A] = \mathrm{L^2}$</td></tr><tr><td>Hız</td><td>$[v] = \mathrm{L/T}$</td></tr><tr><td>İvme</td><td>$[a] = \mathrm{L/T^2}$</td></tr><tr><td>Kuvvet</td><td>$[F] = \mathrm{ML/T^2}$</td></tr><tr><td>Enerji</td><td>$[E] = \mathrm{ML^2/T^2}$</td></tr></tbody></table></div>
+<h2 id="boyut-analizi-formul-denetimi"><span class="bno">2.</span>Boyut analizi: formül denetimi</h2>
+<p>Temel kural: <strong>yalnızca aynı boyuttaki nicelikler toplanabilir, çıkarılabilir ve eşitlenebilir.</strong> Elmayla armut toplanmaz; metreyle saniye de toplanmaz. Bu kural bir denklemin her teriminin aynı boyutta olmasını gerektirir.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Bir formülü denetlemek</div>
+<p>Sabit ivmeli harekette $x = v_0 t + \tfrac12 a t^2$ bağıntısının boyutça tutarlı olduğunu göster.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Her terimin boyutunu ayrı yaz:</p>
+<div class="formul">\[[x] = \mathrm{L}, \qquad [v_0 t] = \frac{\mathrm{L}}{\mathrm{T}}\cdot \mathrm{T} = \mathrm{L}, \qquad [a t^2] = \frac{\mathrm{L}}{\mathrm{T^2}}\cdot\mathrm{T^2} = \mathrm{L}\]</div>
+<p>Üç terim de uzunluk boyutunda, denklem tutarlı. ($\tfrac12$ boyutsuz bir sayıdır; boyut analizi bu tür sabitleri bulamaz.)</p>
+</div>
+</div>
+<p>Boyut analizi <strong>bir formülün yanlış olduğunu kesin olarak gösterebilir</strong> ama doğru olduğunu kanıtlayamaz: $x = v_0 t + a t^2$ de boyutça tutarlıdır ama $\tfrac12$ eksik olduğu için yanlıştır.</p>
+<h2 id="boyut-analiziyle-baginti-bulmak"><span class="bno">3.</span>Boyut analiziyle bağıntı bulmak</h2>
+<p>Bir niceliğin hangi değişkenlere bağlı olduğunu biliyorsak, üsleri boyut analiziyle bulabiliriz.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Sarkacın periyodu</div>
+<p>Basit bir sarkacın periyodu $T$'nin ip uzunluğu $L$, kütle $m$ ve yerçekimi ivmesi $g$'ye bağlı olduğu düşünülüyor: $T = C\, L^a m^b g^c$ ($C$ boyutsuz). Üsleri bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Boyutları eşitle:</p>
+<div class="formul">\[\mathrm{T}^1 = \mathrm{L}^a\,\mathrm{M}^b\,\left(\frac{\mathrm{L}}{\mathrm{T}^2}\right)^c = \mathrm{L}^{a+c}\,\mathrm{M}^b\,\mathrm{T}^{-2c}\]</div>
+<p>Her temel boyutun üssü iki tarafta eşit olmalı:</p>
+<ul><li>M: $b = 0$ (periyot kütleye bağlı değil),</li><li>T: $-2c = 1 \Rightarrow c = -\tfrac12$,</li><li>L: $a + c = 0 \Rightarrow a = \tfrac12$.</li></ul>
+<p>Sonuç $T = C\sqrt{L/g}$. Tam çözüm (Ünite 9) $C = 2\pi$ verir.</p>
+</div>
+</div>
+<h2 id="birim-donusumu"><span class="bno">4.</span>Birim dönüşümü</h2>
+<p>Birimler cebirsel nicelikler gibi çarpılıp sadeleştirilir. Dönüşüm için değeri 1 olan bir kesirle çarparız; örneğin $\dfrac{1000\ \text{m}}{1\ \text{km}} = 1$.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · km/sa'den m/s'ye</div>
+<p>Otoyolda hız sınırı 120 km/sa. Bunu m/s cinsinden yaz.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[120\ \frac{\text{km}}{\text{sa}} \times \frac{1000\ \text{m}}{1\ \text{km}} \times \frac{1\ \text{sa}}{3600\ \text{s}} = 33.3\ \text{m/s}\]</div>
+<p>Pratik kural: km/sa'den m/s'ye geçmek için 3.6'ya böl; tersine 3.6 ile çarp.</p>
+</div>
+</div>
+<div class="dikkat"><div class="kutu-bas">Dikkat</div>
+<p>Alan ve hacimde dönüşüm çarpanının da karesi ya da küpü alınır: $1\ \text{m}^2 = (100\ \text{cm})^2 = 10^4\ \text{cm}^2$, $1\ \text{m}^3 = 10^6\ \text{cm}^3 = 1000\ \text{L}$.</p>
+</div>
+<h2 id="anlamli-rakamlar"><span class="bno">5.</span>Anlamlı rakamlar</h2>
+<p>Her ölçümün bir belirsizliği vardır. Bir sonucu yazarken kullandığımız basamak sayısı bu belirsizliği yansıtmalıdır. <strong>Anlamlı rakamlar</strong>, güvenilir bilinen rakamlar ile ilk belirsiz rakamdır.</p>
+<p>Sayma kuralları:</p>
+<ul><li>Sıfır olmayan rakamların hepsi anlamlıdır: 3.14 → 3 anlamlı rakam.</li><li>Baştaki sıfırlar anlamlı değildir: 0.0052 → 2 anlamlı rakam.</li><li>Ondalık virgülden sonraki sondaki sıfırlar anlamlıdır: 2.50 → 3 anlamlı rakam.</li><li>Virgülsüz sayının sonundaki sıfırlar belirsizdir; bilimsel gösterim belirsizliği kaldırır: 1500 m, $1.5\times10^3$ m (2 anlamlı) ya da $1.500\times10^3$ m (4 anlamlı) olabilir.</li></ul>
+<p>İşlem kuralları:</p>
+<ul><li><strong>Çarpma ve bölmede</strong> sonuç, en az anlamlı rakamlı sayı kadar anlamlı rakamla yazılır.</li><li><strong>Toplama ve çıkarmada</strong> sonuç, en az ondalık basamaklı sayı kadar ondalık basamakla yazılır.</li></ul>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Dikdörtgenin alanı</div>
+<p>Bir dikdörtgenin kenarları 16.3 cm ve 4.5 cm ölçülüyor. Alanı ve çevreyi doğru basamakla yaz.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Alan: $16.3 \times 4.5 = 73.35\ \text{cm}^2$. Çarpmada en az anlamlı rakam 2 (4.5), sonuç $73\ \text{cm}^2$.</p>
+<p>Çevre: $2(16.3 + 4.5) = 41.6\ \text{cm}$. Toplamada en az ondalık basamak 1, sonuç $41.6\ \text{cm}$. (2 tam sayıdır, belirsizliği yoktur.)</p>
+</div>
+</div>
+<h2 id="hata-payi-ve-bagil-hata"><span class="bno">6.</span>Hata payı ve bağıl hata</h2>
+<p>Kitabın 1.2 bölümü ölçüm sonuçlarını <strong>hata payıyla</strong> yazmayı ister: $x = \bar x \pm \Delta x$. Burada $\Delta x$ mutlak hata (hata payı), $\Delta x/\bar x$ ise <strong>bağıl hatadır</strong> (yüzde olarak da yazılır). Hesaplanan bir niceliğin hatası şu kurallarla bulunur:</p>
+<div class="tablo"><table><thead><tr><th>İşlem</th><th>Sonucun hatası</th></tr></thead><tbody><tr><td>Toplama, çıkarma: $z = x \pm y$</td><td><strong>mutlak hatalar toplanır</strong>: $\Delta z = \Delta x + \Delta y$</td></tr><tr><td>Çarpma, bölme: $z = xy$ ya da $x/y$</td><td><strong>bağıl hatalar toplanır</strong>: $\dfrac{\Delta z}{z} = \dfrac{\Delta x}{x} + \dfrac{\Delta y}{y}$</td></tr><tr><td>Kuvvet: $z = x^n$</td><td>bağıl hata $n$ ile çarpılır: $\dfrac{\Delta z}{z} = n\dfrac{\Delta x}{x}$</td></tr><tr><td>Sabitle çarpma: $z = cx$</td><td>bağıl hata değişmez, $\Delta z = c\,\Delta x$</td></tr></tbody></table></div>
+<p>Hata payı genellikle <strong>tek anlamlı rakamla</strong> yazılır ve sonuç da o basamağa yuvarlanır: $(531 \pm 33)$ yerine $(530 \pm 30)$.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Küpün hacmi</div>
+<p>Bir küpün kenarı $(2.00 \pm 0.02)$ cm ölçülüyor. Hacmi hata payıyla yaz.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kenarın bağıl hatası $0.02/2.00 = 0.01$ (%1). Hacim $V = a^3$ olduğundan bağıl hata $3 \times 0.01 = 0.03$ (%3).</p>
+<div class="formul">\[V = 8.00\ \text{cm}^3, \qquad \Delta V = 0.03 \times 8.00 = 0.24\ \text{cm}^3 \ \Rightarrow\ V = (8.0 \pm 0.2)\ \text{cm}^3\]</div>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>$E = mc^2$ bağıntısının iki tarafının aynı boyutta olduğunu göster.</li><li>$v^2 = v_0^2 + 2ax$ ve $v = v_0 + ax^2$ bağıntılarından hangisi boyutça tutarsızdır?</li><li>2.0 m³ kaç litredir, kaç cm³'tür?</li><li>3.0 s'de 12.45 m yol alan bir cismin ortalama sürati doğru basamakla nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$[mc^2] = \mathrm{M}\cdot(\mathrm{L/T})^2 = \mathrm{ML^2/T^2}$, enerjinin boyutuyla aynı.</li><li>İkincisi. $[ax^2] = (\mathrm{L/T^2})\cdot\mathrm{L^2} = \mathrm{L^3/T^2}$, hızın boyutu $\mathrm{L/T}$ ile aynı değil.</li><li>$1\ \text{m}^3 = 1000\ \text{L} = 10^6\ \text{cm}^3$; dolayısıyla 2.0 m³ = 2000 L = $2.0\times10^6$ cm³.</li><li>$12.45/3.0 = 4.15$; 3.0 iki anlamlı rakamlı olduğu için sonuç 4.2 m/s.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 3</div>
+<h1>Vektörler: toplama, bileşenler ve birim vektörler</h1><p class="oz">Skaler ve vektör nicelikler, grafik ve bileşenlerle toplama, birim vektör gösterimi.</p>
+<div class="metin"><h2 id="skaler-ve-vektor"><span class="bno">1.</span>Skaler ve vektör</h2>
+<p><strong>Skaler</strong> nicelik yalnızca büyüklükle (sayı + birim) tam olarak belirtilir: kütle, sıcaklık, zaman, enerji. <strong>Vektör</strong> nicelik büyüklük ve <strong>yön</strong> ister: yer değiştirme, hız, ivme, kuvvet. "5 km yürüdüm" yerinizi söylemez; "kuzeye 5 km yürüdüm" söyler.</p>
+<p>Vektörler kalın harfle ($\mathbf{A}$) ya da üstü oklu harfle ($\vec A$) gösterilir. Büyüklüğü $|\vec A|$ ya da kısaca $A$ ile yazılır; büyüklük her zaman pozitiftir.</p>
+<p>Vektörlerin temel özellikleri:</p>
+<ul><li>Aynı büyüklükte ve aynı yönde iki vektör <strong>eşittir</strong>; nerede çizildikleri önemli değildir. Vektörü kendine paralel kaydırmak onu değiştirmez.</li><li>$-\vec A$, $\vec A$ ile aynı büyüklükte, ters yönde vektördür.</li><li>Bir vektörü pozitif bir sayıyla çarpmak yönünü korur, büyüklüğünü o sayıyla çarpar; negatif sayı yönü ters çevirir.</li></ul>
+<h2 id="grafik-yontemle-toplama"><span class="bno">2.</span>Grafik yöntemle toplama</h2>
+<p>İki vektörü toplamak için <strong>uç uca ekleme</strong> yapılır: $\vec B$'nin kuyruğu $\vec A$'nın ucuna konur; bileşke $\vec R = \vec A + \vec B$, $\vec A$'nın kuyruğundan $\vec B$'nin ucuna çizilen vektördür. Aynı sonucu <strong>paralelkenar yöntemi</strong> de verir: iki vektör aynı noktadan çizilir, kurulan paralelkenarın köşegeni bileşkedir.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 584 264" width="584" xmlns="http://www.w3.org/2000/svg" role="img"><title>Vektör toplama</title><g transform="translate(0.0,0)"><line x1="27.4" y1="215.0" x2="180.2" y2="164.1" class="k1" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="188.2,161.4 180.5,169.9 177.0,159.3" class="d1"/>
+<line x1="188.2" y1="161.4" x2="238.7" y2="35.3" class="k2" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="241.8,27.4 243.3,38.8 232.9,34.6" class="d2"/>
+<line x1="27.4" y1="215.0" x2="235.4" y2="33.0" class="k3" stroke-width="3.0" stroke-linecap="round"/>
+<polygon points="241.8,27.4 238.1,38.3 230.6,29.7" class="d3"/>
+<text x="113.2" y="204.3" class="v c1" text-anchor="middle" dominant-baseline="middle">A</text>
+<text x="233.8" y="102.5" class="v c2" text-anchor="middle" dominant-baseline="middle">B</text>
+<text x="113.2" y="107.8" class="v c3" text-anchor="end" dominant-baseline="middle">R = A + B</text>
+<text x="140.0" y="244.5" class="t" text-anchor="middle" dominant-baseline="middle">(a) uç uca ekleme</text></g>
+<g transform="translate(304.0,0)"><polyline points="188.2,161.4 241.8,27.4" class="k2" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="81.0,81.0 241.8,27.4" class="k1" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="27.4" y1="215.0" x2="180.2" y2="164.1" class="k1" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="188.2,161.4 180.5,169.9 177.0,159.3" class="d1"/>
+<line x1="27.4" y1="215.0" x2="77.9" y2="88.9" class="k2" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="81.0,81.0 82.5,92.4 72.1,88.2" class="d2"/>
+<line x1="27.4" y1="215.0" x2="235.4" y2="33.0" class="k3" stroke-width="3.0" stroke-linecap="round"/>
+<polygon points="241.8,27.4 238.1,38.3 230.6,29.7" class="d3"/>
+<text x="113.2" y="204.3" class="v c1" text-anchor="middle" dominant-baseline="middle">A</text>
+<text x="40.8" y="140.0" class="v c2" text-anchor="middle" dominant-baseline="middle">B</text>
+<text x="174.8" y="67.6" class="v c3" text-anchor="middle" dominant-baseline="middle">R</text>
+<text x="140.0" y="244.5" class="t" text-anchor="middle" dominant-baseline="middle">(b) paralelkenar</text></g></svg><figcaption><b>Şekil 1.1</b> $\vec A = (3, 1)$ ve $\vec B = (1;\,2.5)$ birimlik iki vektörün toplamı. Uç uca ekleme (a) ve paralelkenar (b) aynı $\vec R = (4;\,3.5)$ bileşkesini verir.</figcaption></figure>
+<p>Vektör toplamı <strong>değişmeli</strong> ($\vec A + \vec B = \vec B + \vec A$) ve <strong>birleşmelidir</strong> ($(\vec A+\vec B)+\vec C = \vec A+(\vec B+\vec C)$). Çıkarma, tersini eklemektir: $\vec A - \vec B = \vec A + (-\vec B)$.</p>
+<h2 id="bilesenler"><span class="bno">3.</span>Bileşenler</h2>
+<p>Grafik yöntem fikir verir ama hesap için <strong>bileşenler</strong> kullanılır. $x$ ekseniyle $\theta$ açısı yapan $\vec A$ vektörünün $x$ ve $y$ eksenleri üzerindeki izdüşümleri:</p>
+<div class="formul">\[A_x = A\cos\theta, \qquad A_y = A\sin\theta\]</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 440 290" width="440" xmlns="http://www.w3.org/2000/svg" role="img"><title>Vektör ve bileşenleri</title><line x1="14.2" y1="238.7" x2="413.0" y2="238.7" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="419.5,238.7 411.5,242.7 411.5,234.7" class="d9"/>
+<line x1="45.4" y1="276.1" x2="45.4" y2="20.7" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="45.4,14.2 49.4,22.2 41.4,22.2" class="d9"/>
+<text x="419.5" y="252.7" class="v s" text-anchor="middle" dominant-baseline="middle">x</text>
+<text x="33.4" y="17.4" class="v s" text-anchor="middle" dominant-baseline="middle">y</text>
+<polyline points="45.4,51.6 294.8,51.6" class="k9" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="45.4" y1="238.7" x2="286.3" y2="238.7" class="k2" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="294.8,238.7 284.8,244.2 284.8,233.2" class="d2"/>
+<line x1="294.8" y1="238.7" x2="294.8" y2="60.1" class="k3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="294.8,51.6 300.3,61.6 289.3,61.6" class="d3"/>
+<line x1="45.4" y1="238.7" x2="286.4" y2="57.9" class="k1" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="294.8,51.6 289.2,64.2 281.2,53.5" class="d1"/>
+<polyline points="101.5,238.7 101.5,238.1 101.5,237.5 101.5,236.9 101.5,236.3 101.4,235.7 101.4,235.1 101.4,234.5 101.3,233.9 101.3,233.3 101.2,232.7 101.1,232.1 101.1,231.5 101.0,230.9 100.9,230.3 100.8,229.7 100.7,229.1 100.6,228.5 100.5,227.9 100.4,227.3 100.2,226.8 100.1,226.2 100.0,225.6 99.8,225.0 99.7,224.4 99.5,223.8 99.4,223.3 99.2,222.7 99.0,222.1 98.8,221.5 98.6,221.0 98.5,220.4 98.3,219.8 98.1,219.3 97.8,218.7 97.6,218.1 97.4,217.6 97.2,217.0 96.9,216.5 96.7,215.9 96.4,215.4 96.2,214.8 95.9,214.3 95.7,213.7 95.4,213.2 95.1,212.7 94.8,212.1 94.5,211.6 94.3,211.1 94.0,210.6 93.7,210.0 93.3,209.5 93.0,209.0 92.7,208.5 92.4,208.0 92.0,207.5 91.7,207.0 91.4,206.5 91.0,206.0 90.7,205.5 90.3,205.0" class="k0" fill="none" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="117.1" y="216.3" class="v" text-anchor="middle" dominant-baseline="middle">θ</text>
+<text x="160.8" y="131.5" class="v c1" text-anchor="middle" dominant-baseline="middle">A</text>
+<text x="170.1" y="262.4" class="v c2" text-anchor="middle" dominant-baseline="middle">A<tspan baseline-shift="sub" font-size="72%">x</tspan> = A cos θ</text>
+<text x="304.2" y="145.2" class="v c3" text-anchor="start" dominant-baseline="middle">A<tspan baseline-shift="sub" font-size="72%">y</tspan> = A sin θ</text></svg><figcaption><b>Şekil 1.2</b> Büyüklüğü 5 birim, $x$ ekseniyle $\theta = 36.9°$ açı yapan vektör: $A_x = 4$, $A_y = 3$. Bileşenler uç uca eklenince yine $\vec A$'yı verir.</figcaption></figure>
+<p>Ters yönde, bileşenlerden büyüklük ve yön bulunur:</p>
+<div class="formul">\[A = \sqrt{A_x^2 + A_y^2}, \qquad \tan\theta = \frac{A_y}{A_x}\]</div>
+<div class="dikkat"><div class="kutu-bas">Açının hangi bölgede olduğu</div>
+<p>$\tan^{-1}$ hesap makinesinde yalnızca $-90°$ ile $+90°$ arasında sonuç verir. $A_x$ negatifse (vektör 2. ya da 3. bölgedeyse) bulduğun açıya $180°$ ekle. Örneğin $\vec A = (-3, 4)$ için $\tan^{-1}(4/-3) = -53.1°$ çıkar, doğru açı $-53.1° + 180° = 126.9°$'dir.</p>
+</div>
+<h2 id="birim-vektorler"><span class="bno">4.</span>Birim vektörler</h2>
+<p><strong>Birim vektör</strong>, büyüklüğü tam olarak 1 olan ve yalnızca yön gösteren boyutsuz vektördür. Kartezyen eksenler için $\hat\imath$, $\hat\jmath$, $\hat k$ sırasıyla $x$, $y$, $z$ yönlerini gösterir. Her vektör bunlarla yazılabilir:</p>
+<div class="formul">\[\vec A = A_x\,\hat\imath + A_y\,\hat\jmath + A_z\,\hat k\]</div>
+<p>Bileşenlerle toplama çok kolaydır: aynı yöndeki bileşenler toplanır.</p>
+<div class="formul">\[\vec R = \vec A + \vec B = (A_x + B_x)\,\hat\imath + (A_y + B_y)\,\hat\jmath + (A_z + B_z)\,\hat k\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Yürüyüş</div>
+<p>Bir yürüyüşçü önce doğuya 25.0 km, sonra kuzeydoğuya (doğudan 60° kuzeye) 40.0 km yürüyor. Toplam yer değiştirmesinin büyüklüğü ve yönü nedir? Doğu $+x$, kuzey $+y$ olsun.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Birinci yer değiştirme: $\vec A = 25.0\,\hat\imath$ km.</p>
+<p>İkinci: $B_x = 40.0\cos60° = 20.0$ km, $B_y = 40.0\sin60° = 34.6$ km.</p>
+<p>Bileşke: $R_x = 25.0 + 20.0 = 45.0$ km, $R_y = 34.6$ km.</p>
+<div class="formul">\[R = \sqrt{45.0^2 + 34.6^2} = 56.8\ \text{km}, \qquad \theta = \tan^{-1}\frac{34.6}{45.0} = 37.6°\]</div>
+<p>Yürüyüşçü başlangıç noktasından doğunun 37.6° kuzeyinde, 56.8 km uzaktadır. Yürünen toplam yol 65 km olsa da yer değiştirme 56.8 km'dir.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Büyüklükleri 3 ve 4 birim olan iki vektörün toplamının büyüklüğü en az ve en çok kaç olabilir?</li><li>$\vec A = 2\hat\imath - 3\hat\jmath$ ve $\vec B = -\hat\imath + 5\hat\jmath$ için $\vec A - 2\vec B$ nedir?</li><li>$\vec C = -4\hat\imath - 4\hat\jmath$ vektörünün büyüklüğü ve $+x$ ekseniyle yaptığı açı nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Aynı yöndeyse 7 (en çok), zıt yöndeyse 1 (en az). Aradaki her değer, aradaki açıya göre mümkündür; dik olduklarında 5 olur.</li><li>$\vec A - 2\vec B = (2 + 2)\hat\imath + (-3 - 10)\hat\jmath = 4\hat\imath - 13\hat\jmath$.</li><li>$C = \sqrt{16+16} = 5.66$. $\tan^{-1}(-4/-4) = 45°$ verir, ama vektör 3. bölgede: $\theta = 45° + 180° = 225°$.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 4</div>
+<h1>Skaler ve vektörel çarpım</h1><p class="oz">İki vektörün skaler (nokta) çarpımı, vektörel (çapraz) çarpımı ve sağ el kuralı.</p>
+<div class="metin"><h2 id="i-ki-tur-carpim"><span class="bno">1.</span>İki tür çarpım</h2>
+<p>İki vektörü çarpmanın iki yolu vardır. <strong>Skaler çarpım</strong> ($\vec A\cdot\vec B$) bir sayı verir ve iş (Ünite 5) gibi niceliklerde çıkar. <strong>Vektörel çarpım</strong> ($\vec A\times\vec B$) bir vektör verir ve tork, açısal momentum (Ünite 7) gibi niceliklerde çıkar.</p>
+<h2 id="skaler-carpim"><span class="bno">2.</span>Skaler çarpım</h2>
+<div class="formul">\[\vec A\cdot\vec B = AB\cos\theta\]</div>
+<p>Burada $\theta$, iki vektör aynı noktadan çizildiğinde aralarındaki açıdır ($0 \le \theta \le 180°$). Geometrik anlamı: $B\cos\theta$, $\vec B$'nin $\vec A$ doğrultusundaki <strong>izdüşümüdür</strong>; skaler çarpım bu izdüşümle $A$'nın çarpımıdır.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 420 322" width="420" xmlns="http://www.w3.org/2000/svg" role="img"><title>Skaler çarpım ve izdüşüm</title><polyline points="174.9,49.7 204.6,218.1" class="k9" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="36.2" y1="247.8" x2="362.7" y2="190.2" class="k1" stroke-width="3.0" stroke-linecap="round"/>
+<polygon points="371.1,188.7 362.2,196.1 360.2,184.9" class="d1"/>
+<line x1="36.2" y1="247.8" x2="170.0" y2="56.7" class="k2" stroke-width="3.0" stroke-linecap="round"/>
+<polygon points="174.9,49.7 173.8,61.2 164.5,54.6" class="d2"/>
+<polyline points="38.3,259.7 206.7,230.0" class="k3" fill="none" stroke-width="4.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95.7,237.3 95.6,236.5 95.5,235.7 95.3,235.0 95.1,234.2 94.9,233.4 94.7,232.6 94.5,231.9 94.3,231.1 94.1,230.4 93.9,229.6 93.6,228.8 93.4,228.1 93.1,227.4 92.8,226.6 92.6,225.9 92.3,225.1 92.0,224.4 91.7,223.7 91.3,223.0 91.0,222.2 90.7,221.5 90.3,220.8 90.0,220.1 89.6,219.4 89.2,218.7 88.8,218.0 88.4,217.3 88.0,216.6 87.6,216.0 87.2,215.3 86.8,214.6 86.3,214.0 85.9,213.3 85.4,212.7 85.0,212.0 84.5,211.4 84.0,210.8 83.5,210.2 83.0,209.5 82.5,208.9 82.0,208.3 81.5,207.7 81.0,207.1 80.4,206.6 79.9,206.0 79.3,205.4 78.8,204.9 78.2,204.3 77.6,203.8 77.1,203.2 76.5,202.7 75.9,202.2 75.3,201.6 74.7,201.1 74.1,200.6 73.4,200.1 72.8,199.7 72.2,199.2 71.5,198.7 70.9,198.3" class="k0" fill="none" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="97.1" y="209.7" class="v" text-anchor="middle" dominant-baseline="middle">θ</text>
+<text x="382.4" y="185.0" class="v c1" text-anchor="start" dominant-baseline="middle">A</text>
+<text x="165.8" y="40.7" class="v c2" text-anchor="end" dominant-baseline="middle">B</text>
+<text x="139.3" y="270.7" class="v c3" text-anchor="middle" dominant-baseline="middle">B cos θ</text></svg><figcaption><b>Şekil 1.3</b> $\vec B$'nin $\vec A$ üzerindeki izdüşümü $B\cos\theta$ (yeşil). Skaler çarpım, $A$ ile bu izdüşümün çarpımıdır.</figcaption></figure>
+<p>İşaretine bakarak açı hakkında bilgi edinilir:</p>
+<ul><li>$\theta &lt; 90°$ ise $\vec A\cdot\vec B &gt; 0$,</li><li>$\theta = 90°$ ise $\vec A\cdot\vec B = 0$ (<strong>dik vektörlerin skaler çarpımı sıfırdır</strong>),</li><li>$\theta &gt; 90°$ ise $\vec A\cdot\vec B &lt; 0$.</li></ul>
+<p>Birim vektörler birbirine dik, kendileriyle paraleldir: $\hat\imath\cdot\hat\imath = \hat\jmath\cdot\hat\jmath = \hat k\cdot\hat k = 1$ ve $\hat\imath\cdot\hat\jmath = \hat\jmath\cdot\hat k = \hat k\cdot\hat\imath = 0$. Bu yüzden bileşenlerle:</p>
+<div class="formul">\[\vec A\cdot\vec B = A_xB_x + A_yB_y + A_zB_z\]</div>
+<p>İki formül birlikte kullanılınca iki vektör arasındaki açı bulunur: $\cos\theta = \dfrac{\vec A\cdot\vec B}{AB}$.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · İki vektör arasındaki açı</div>
+<p>$\vec A = 2\hat\imath + 3\hat\jmath$ ve $\vec B = -\hat\imath + 2\hat\jmath$ arasındaki açıyı bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[\vec A\cdot\vec B = (2)(-1) + (3)(2) = 4\]</div>
+<div class="formul">\[A = \sqrt{4+9} = \sqrt{13}, \qquad B = \sqrt{1+4} = \sqrt5\]</div>
+<div class="formul">\[\cos\theta = \frac{4}{\sqrt{13}\sqrt5} = \frac{4}{\sqrt{65}} = 0.496 \ \Rightarrow\ \theta = 60.3°\]</div>
+</div>
+</div>
+<h2 id="vektorel-carpim"><span class="bno">3.</span>Vektörel çarpım</h2>
+<p>$\vec C = \vec A\times\vec B$ bir vektördür:</p>
+<ul><li><strong>Büyüklüğü</strong> $C = AB\sin\theta$; bu, $\vec A$ ve $\vec B$'nin kurduğu paralelkenarın alanıdır.</li><li><strong>Doğrultusu</strong>, $\vec A$ ve $\vec B$'nin bulunduğu düzleme diktir.</li><li><strong>Yönü sağ el kuralıyla</strong> bulunur: sağ elin parmakları $\vec A$ yönünü gösterecek şekilde tutulup $\vec B$'ye doğru (küçük açı üzerinden) kıvrılır; başparmak $\vec C$'nin yönünü gösterir.</li></ul>
+<div class="formul">\[|\vec A\times\vec B| = AB\sin\theta\]</div>
+<p>Önemli özellikler:</p>
+<ul><li><strong>Değişmeli değildir</strong>: $\vec B\times\vec A = -\,\vec A\times\vec B$. Sıra değişince yön ters döner.</li><li>Paralel ya da zıt paralel vektörlerin vektörel çarpımı sıfırdır ($\sin0 = \sin180° = 0$); özellikle $\vec A\times\vec A = 0$.</li><li>Dik vektörlerde büyüklük en fazladır: $AB$.</li></ul>
+<p>Birim vektörler için döngüsel sıra $\hat\imath\to\hat\jmath\to\hat k\to\hat\imath$ akılda tutulur:</p>
+<div class="formul">\[\hat\imath\times\hat\jmath = \hat k, \quad \hat\jmath\times\hat k = \hat\imath, \quad \hat k\times\hat\imath = \hat\jmath, \qquad \hat\jmath\times\hat\imath = -\hat k \ \text{(ters sıra eksi)}\]</div>
+<h2 id="bilesenlerle-vektorel-carpim"><span class="bno">4.</span>Bileşenlerle vektörel çarpım</h2>
+<p>Determinant biçimi hesapta en kullanışlı yoldur:</p>
+<div class="formul">\[\vec A\times\vec B = \begin{vmatrix} \hat\imath &amp; \hat\jmath &amp; \hat k \\ A_x &amp; A_y &amp; A_z \\ B_x &amp; B_y &amp; B_z \end{vmatrix} = (A_yB_z - A_zB_y)\,\hat\imath - (A_xB_z - A_zB_x)\,\hat\jmath + (A_xB_y - A_yB_x)\,\hat k\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Vektörel çarpım</div>
+<p>$\vec A = 2\hat\imath + 3\hat\jmath$ ve $\vec B = -\hat\imath + 2\hat\jmath$ için $\vec A\times\vec B$'yi bul ve sonucun her iki vektöre dik olduğunu doğrula.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$A_z = B_z = 0$ olduğundan yalnızca $\hat k$ bileşeni kalır:</p>
+<div class="formul">\[\vec A\times\vec B = (A_xB_y - A_yB_x)\,\hat k = \big(2\cdot2 - 3\cdot(-1)\big)\hat k = 7\,\hat k\]</div>
+<p>Sonuç $z$ yönünde; $\vec A$ ve $\vec B$ ise $xy$ düzleminde. $7\hat k\cdot\vec A = 0$ ve $7\hat k\cdot\vec B = 0$, yani sonuç ikisine de dik.</p>
+<p>Kontrol: önceki örnekte $\theta = 60.3°$ bulmuştuk. $AB\sin\theta = \sqrt{65}\,\sin60.3° = 8.06\times0.869 = 7.0$. ✓</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>$\vec A\cdot\vec B = 0$ ve $\vec A\times\vec B = 0$ aynı anda sağlanıyorsa ne söylenebilir?</li><li>$\hat k\times\hat\jmath$ nedir?</li><li>Büyüklükleri 6 ve 4 olan, aralarında 30° açı bulunan iki vektörün skaler ve vektörel çarpımlarının büyüklüğünü bul.</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>İki vektör aynı anda hem dik hem paralel olamaz; bu ancak vektörlerden en az biri sıfır vektörse mümkündür.</li><li>Döngüsel sıra $\hat\jmath\times\hat k = \hat\imath$; ters sırada eksi gelir: $\hat k\times\hat\jmath = -\hat\imath$.</li><li>$\vec A\cdot\vec B = 24\cos30° = 20.8$; $|\vec A\times\vec B| = 24\sin30° = 12$.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 5</div>
+<h1>Kitap testi (Bölüm 1)</h1><p class="oz">Karaoğlu, Bölüm 1 sonundaki 20 test sorusu: her birinin cevabı ve kısa gerekçesi. Önce kendin işaretle, sonra cevaba bak.</p>
+<div class="metin"><h2 id="nasil-kullanilir"><span class="bno">1.</span>Nasıl kullanılır</h2>
+<p>Soruların numaraları kitaptakiyle aynıdır. Soru metinleri kısaltıldı; şekilli sorularda şekil yazıyla anlatıldı. Cevabı görmek için "Cevabı göster"e bas.</p></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li><strong>1.</strong> 0.003804 sayısında kaç anlamlı hane vardır? (a) 2 (b) 3 (c) 4 (d) 5</li><li><strong>2.</strong> $1.2 + 0.222 = ?$ nasıl yazılmalı? (a) 1.2 (b) 1.42 (c) 1.4 (d) 1.422</li><li><strong>3.</strong> Bir madeni liranın kütlesi $(8.2 \pm 0.1)$ g. İki liranın kütlesi? (a) 16.4 (b) $16.4 \pm 0.2$ (c) 16.6 (d) $16 \pm 0.1$</li><li><strong>4.</strong> Küpün kenarının ölçümünde bağıl hata %1. Hacmin bağıl hatası? (a) %1 (b) %2 (c) %3 (d) %4</li><li><strong>5.</strong> Kütle 8.888 g, hacim 2.0 cm³. Yoğunluk kaç g/cm³? (a) 4 (b) 4.4 (c) 4.44 (d) 4.444</li><li><strong>6.</strong> Hangisi vektörel nicelik değildir? (a) Hız (b) Kuvvet (c) Elektrik alan (d) Hacim</li><li><strong>7.</strong> İki vektör birbirine dik ise hangisi kesin doğrudur? (a) şiddetleri aynı (b) skaler çarpımları sıfır (c) vektörel çarpımları sıfır (d) bileşenleri eşit</li><li><strong>8.</strong> Diyagram 1: $\vec a$ sol alt köşeden tepeye, $\vec c$ tepeden sağ köşeye, $\vec b$ sol alt köşeden sağ köşeye gidiyor. Hangisi doğru? (a) $\vec a = \vec b + \vec c$ (b) $\vec b = \vec a + \vec c$ (c) $\vec c = \vec a + \vec b$ (d) Hiçbiri</li><li><strong>9.</strong> Diyagram 2: $\vec a$ sağ köşeden sol üst köşeye, $\vec c$ sağ köşeden alt köşeye, $\vec b$ alt köşeden sol üst köşeye gidiyor. Hangi fark doğru? (a) $\vec a = \vec b - \vec c$ (b) $\vec b = \vec a - \vec c$ (c) $\vec c = \vec a - \vec b$ (d) Hiçbiri</li><li><strong>10.</strong> Diyagram 3: $\vec a$, $\vec b$, $\vec c$ kapalı bir üçgen oluşturuyor (her vektörün ucu bir sonrakinin kuyruğunda). Hangisi doğru? (a) $\vec c = \vec a + \vec b$ (b) $\vec a - \vec b = \vec c$ (c) $\vec a + \vec b + \vec c = 0$ (d) $\vec b = \vec a + \vec c$</li><li><strong>11.</strong> İki vektörün vektörel çarpımı sıfırsa? (a) paraleldir (b) diktir (c) şiddetleri eşittir</li><li><strong>12.</strong> $\vec A\cdot\vec A$ neye eşittir? (a) sıfır (b) şiddetine (c) şiddetinin karesine</li><li><strong>13.</strong> Hangisi doğrudur? (a) $\vec A\cdot\vec B = \vec B\cdot\vec A$ (b) $\vec A\times\vec B = -\vec B\times\vec A$ (c) $\vec A\times\vec A = 0$ (d) Hepsi</li><li><strong>14.</strong> $a = 5$, $b = 3$ birim. $|\vec a + \vec b|$ hangisi olamaz? (a) 1 (b) 3 (c) 5 (d) 7</li><li><strong>15.</strong> Hangisi doğrudur? (a) Boyları farklı iki vektörün toplamı sıfır olabilir (b) Vektörün boyu dik bileşenlerinden büyüktür (c) $\hat\imath + \hat\jmath$ birim vektördür (d) $\vec a = \vec b + \vec c$ ise $a &gt; b$ ve $a &gt; c$</li><li><strong>16.</strong> Hangi işlem kurallara uygun değildir? (a) $\vec A\cdot(\vec B\times\vec C)$ (b) $\vec A\times(\vec B + \vec C)$ (c) $\vec A\times(\vec B\cdot\vec C)$ (d) $\vec A\times(\vec B\times\vec C)$</li><li><strong>17.</strong> Hangisi yanlıştır? (a) $\vec A\cdot(\vec B + \vec C) = \vec A\cdot\vec B + \vec A\cdot\vec C$ (b) $\vec A\times(\vec B + \vec C) = \vec A\times\vec B + \vec A\times\vec C$ (c) $\vec A\cdot(\vec A\times\vec B) = 0$ (d) $\vec A\cdot(\vec B\times\vec B) = B^2\vec A$</li><li><strong>18.</strong> Üç vektörün toplamı sıfırsa? (a) üçü aynı düzlemdedir (b) birbirine diktir (c) eşit boydadır (d) toplamları sıfır olamaz</li><li><strong>19.</strong> İki vektörün skaler çarpımı negatifse? (a) eşit ve zıt yönlüdür (b) aralarındaki açı geniş açıdır (c) diktir</li><li><strong>20.</strong> $\vec a\cdot\vec b = \vec a\cdot\vec c$ ise? (a) $\vec b = \vec c$ (b) aynı yönlüdür (c) diktir (d) $\vec b$ ile $\vec c$'nin $\vec a$ yönündeki izdüşümleri eşittir</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li><strong>(c) 4.</strong> Baştaki sıfırlar anlamlı değildir; 3, 8, 0, 4 anlamlıdır (aradaki sıfır anlamlıdır).</li><li><strong>(c) 1.4.</strong> Toplamada en az ondalık basamaklı sayıya (1.2, bir basamak) göre yuvarlanır: 1.422 → 1.4.</li><li><strong>(b) $16.4 \pm 0.2$ g.</strong> Toplamada mutlak hatalar toplanır: $0.1 + 0.1 = 0.2$.</li><li><strong>(c) %3.</strong> $V = a^3$: bağıl hata 3 ile çarpılır.</li><li><strong>(b) 4.4.</strong> Bölmede en az anlamlı haneli sayı (2.0, iki hane) belirler: 4.444 → 4.4.</li><li><strong>(d) Hacim.</strong> Hacmin yönü yoktur, skalerdir.</li><li><strong>(b).</strong> $\vec A\cdot\vec B = AB\cos90° = 0$. Vektörel çarpım ise bu durumda en büyük değerdedir.</li><li><strong>(b).</strong> $\vec a$ ile $\vec c$ uç uca eklenmiş; başlangıçtan sona giden $\vec b$ bileşkedir.</li><li><strong>(b).</strong> Uç uca: $\vec c + \vec b = \vec a$, dolayısıyla $\vec b = \vec a - \vec c$.</li><li><strong>(c).</strong> Kapalı üçgende başlangıç ve bitiş noktası aynıdır; toplam sıfırdır.</li><li><strong>(a) Paraleldir</strong> (ya da zıt paralel): $\sin0° = \sin180° = 0$.</li><li><strong>(c).</strong> $\vec A\cdot\vec A = A^2\cos0° = A^2$.</li><li><strong>(d) Hepsi.</strong> Skaler çarpım değişmelidir, vektörel çarpım sıra değişince işaret değiştirir, bir vektörün kendisiyle vektörel çarpımı sıfırdır.</li><li><strong>(a) 1.</strong> Bileşke $5 - 3 = 2$ ile $5 + 3 = 8$ arasında olmalıdır.</li><li><strong>(b).</strong> $A = \sqrt{A_x^2 + A_y^2}$ her bileşenden büyüktür (vektör bir eksen üzerindeyse eşittir). (a) yanlış: toplamın sıfır olması için boylar eşit olmalı. (c) yanlış: boyu $\sqrt2$. (d) yanlış: bileşke bileşenlerden küçük olabilir.</li><li><strong>(c).</strong> $\vec B\cdot\vec C$ bir sayıdır; bir vektörle sayının vektörel çarpımı tanımsızdır.</li><li><strong>(d).</strong> $\vec B\times\vec B = 0$ olduğundan sonuç sıfırdır; ayrıca skaler çarpımın sonucu vektör olamaz. (c) doğrudur: $\vec A\times\vec B$, $\vec A$'ya diktir.</li><li><strong>(a).</strong> Uç uca eklenince kapalı bir üçgen oluştururlar; üçgen bir düzlemdedir.</li><li><strong>(b).</strong> $\cos\theta &lt; 0$ ancak $90° &lt; \theta \le 180°$ için olur.</li><li><strong>(d).</strong> $a(b\cos\theta_b) = a(c\cos\theta_c)$; eşit olan, $\vec a$ doğrultusundaki izdüşümlerdir.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 6</div>
+<h1>Kitap problemleri (Bölüm 1) çözümleri</h1><p class="oz">Karaoğlu, Bölüm 1 sonundaki 20 problemin adım adım çözümü. Kitaptaki cevap köşeli parantezde; cevapta hata olan yerler belirtildi.</p>
+<div class="metin"><h2 id="1-1-boyutlar-ve-birimler"><span class="bno">1.</span>1.1 Boyutlar ve birimler</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Problem 1.1 · Yakıt tüketimi</div>
+<p>60.0 mil/galonu km/litreye çevir (1 mil = 1.609 km, 1 galon = 3.788 L). [Kitap: 25.5 km/L]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[60.0\,\frac{\text{mil}}{\text{galon}} \times \frac{1.609\ \text{km}}{1\ \text{mil}} \times \frac{1\ \text{galon}}{3.788\ \text{L}} = 25.5\ \text{km/L}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Problem 1.2 · Işık-yılı</div>
+<p>Işık-yılı, ışığın ($c = 2.998\times10^8$ m/s) bir yılda aldığı yol; 1 AB = $1.50\times10^8$ km. (a) 1 ışık-yılı kaç m? (b) Kaç AB? [Kitap: $9.46\times10^{15}$ m; $6.31\times10^4$ AB]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) 1 yıl $= 365.25 \times 24 \times 3600 = 3.156\times10^7$ s.</p>
+<div class="formul">\[1\ \text{ışık-yılı} = (2.998\times10^8)(3.156\times10^7) = 9.46\times10^{15}\ \text{m}\]</div>
+<p>(b) 1 AB $= 1.50\times10^{11}$ m:</p>
+<div class="formul">\[\frac{9.46\times10^{15}}{1.50\times10^{11}} = 6.31\times10^4\ \text{AB}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Problem 1.3 · Boya kalınlığı</div>
+<p>1.0 L boya 6.0 m² duvarı kaplıyor. Boya kalınlığı? [Kitap: 0.17 mm]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Hacim = alan × kalınlık. $1.0\ \text{L} = 1.0\times10^{-3}$ m³:</p>
+<div class="formul">\[d = \frac{1.0\times10^{-3}\ \text{m}^3}{6.0\ \text{m}^2} = 1.7\times10^{-4}\ \text{m} = 0.17\ \text{mm}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Problem 1.4 · Ön ekler</div>
+<p>$3\times10^{-9}$ m, $8\times10^{13}$ bayt, $5\times10^{-6}$ s'yi ön eklerle yaz. [Kitap: 3 nm, 80 terabayt, 5 μs]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$10^{-9}$ = nano: <strong>3 nm</strong>. $8\times10^{13} = 80\times10^{12}$, $10^{12}$ = tera: <strong>80 terabayt</strong>. $10^{-6}$ = mikro: <strong>5 μs</strong> (kitapta "5 μm" diye basılmış; birim saniye olmalı).</p>
+</div>
+</div>
+<h2 id="1-2-hata-payi-ve-anlamli-hane-sayisi"><span class="bno">2.</span>1.2 Hata payı ve anlamlı hane sayısı</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Problem 1.5 · Kürenin yüzölçümü ve hacmi</div>
+<p>Yarıçap $r = (6.5 \pm 0.2)$ cm. $A = 4\pi r^2$ ve $V = \tfrac43\pi r^3$'ü hata payıyla bul. [Kitap: $(531 \pm 30)$ cm², $(1150 \pm 100)$ cm³]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yarıçapın bağıl hatası $0.2/6.5 = 0.031$.</p>
+<div class="formul">\[A = 4\pi(6.5)^2 = 531\ \text{cm}^2, \qquad \frac{\Delta A}{A} = 2(0.031) = 0.062 \Rightarrow \Delta A = 33 \approx 30\ \text{cm}^2\]</div>
+<div class="formul">\[V = \tfrac43\pi(6.5)^3 = 1150\ \text{cm}^3, \qquad \frac{\Delta V}{V} = 3(0.031) = 0.092 \Rightarrow \Delta V = 106 \approx 100\ \text{cm}^3\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 6 · Problem 1.6 · Saatin hatası</div>
+<p>Bir saat yılda 8 s hata yapıyor. (a) Bağıl hata? (b) 90 dakikalık maçta hata? [Kitap: $3\times10^{-7}$; 0.001 s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) 1 yıl $= 3.15\times10^7$ s: $\dfrac{8}{3.15\times10^7} = 2.5\times10^{-7} \approx 3\times10^{-7}$.</p>
+<p>(b) 90 dk = 5400 s: $5400 \times 2.5\times10^{-7} = 1.4\times10^{-3}\ \text{s} \approx 0.001$ s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 7 · Problem 1.7 · Levhanın alanı</div>
+<p>Boy milimetrik cetvelle 18 mm (hata ±1 mm), en mikrometreyle 3.5 mm (hata ±0.1 mm). (a) Bağıl hatalar? (b) Alanı hata payıyla yaz. [Kitap: 0.05, 0.03; $(63 \pm 5)$ mm²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) Boy: $1/18 = 0.056 \approx 0.05$. En: $0.1/3.5 = 0.029 \approx 0.03$. (Her aletin hatası, okuyabildiği en küçük bölme kadar alınır.)</p>
+<p>(b) $A = 18 \times 3.5 = 63$ mm². Çarpımda bağıl hatalar toplanır: $0.056 + 0.029 = 0.085$, $\Delta A = 0.085 \times 63 = 5.4 \approx 5$ mm². Sonuç $(63 \pm 5)$ mm².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 8 · Problem 1.8 · Futbol sahası</div>
+<p>En 64–75 m, boy 100–110 m arasında olmalı. (a) Bağıl hatalar? (b) Alanı hata payıyla hesapla. [Kitap: %8, %5; $7280 \pm 950$ m²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Aralığın ortası değer, yarı genişliği hata payıdır.</p>
+<p>(a) En: $69.5 \pm 5.5$ m, bağıl hata $5.5/69.5 = 0.079 \approx$ %8. Boy: $105 \pm 5$ m, $5/105 = 0.048 \approx$ %5.</p>
+<p>(b) $A = 69.5 \times 105 = 7300$ m², bağıl hata $0.079 + 0.048 = 0.127$, $\Delta A = 930$ m². Sonuç yaklaşık $(7300 \pm 900)$ m²; kitap yuvarlamayla $7280 \pm 950$ m² veriyor.</p>
+</div>
+</div>
+<h2 id="1-3-vektorler"><span class="bno">3.</span>1.3 Vektörler</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 9 · Problem 1.9 · Grafikle toplama</div>
+<p>Milimetrik kâğıttaki vektörler (şekilden okunan yaklaşık bileşenler): $\vec a = (2;\,1)$, $\vec b = (-2;\,6)$, $\vec c \approx (3;\,-2)$. $\vec a + \vec b$, $\vec b + \vec c$, $\vec a + \vec c$'yi üçgen kuralıyla bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Üçgen kuralı: ikinci vektörün kuyruğunu birincinin ucuna koy, başlangıçtan son uca çiz. Bileşenlerle kontrol:</p>
+<ul><li>$\vec a + \vec b = (0;\,7)$, yani $7\hat\jmath$: tam $+y$ yönünde, 7 birim.</li><li>$\vec b + \vec c = (1;\,4)$: boyu $\sqrt{17} = 4.1$.</li><li>$\vec a + \vec c = (5;\,-1)$: boyu $\sqrt{26} = 5.1$.</li></ul>
+<p>Sınavda çizim istenirse ölçekli çizip bileşkenin boyunu cetvelle, açısını açıölçerle ölç; bileşenlerle bulduğun sonuçla karşılaştır.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 10 · Problem 1.10 · Bileşenler</div>
+<p>(a) 33 m/s, 60°; (b) 128 m/s, 150°; (c) 22 m/s, −145° (açılar $+x$'ten). Bileşenleri bul. [Kitap: (a) 27, 29 (b) −111, 64 (c) −19, −13]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$v_x = v\cos\theta$, $v_y = v\sin\theta$:</p>
+<ul><li>(a) $33\cos60° = 16.5 \approx 17$, $33\sin60° = 28.6 \approx 29$ m/s. <strong>Kitapta 27 yazıyor; doğrusu 17'dir</strong> (kontrol: $\sqrt{17^2 + 29^2} = 33.6$).</li><li>(b) $128\cos150° = -111$, $128\sin150° = 64$ m/s.</li><li>(c) $22\cos(-145°) = -18.0$, $22\sin(-145°) = -12.6$ m/s (kitap $-19$, $-13$ diye yuvarlamış).</li></ul>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 11 · Problem 1.11 · Şekildeki üç vektör</div>
+<p>$\vec A$: 60 birim, $+x$'ten 30° yukarı. $\vec B$: 40 birim, $-x$'ten 53° yukarı (2. bölge). $\vec C$: 30 birim, $-y$ yönünde. Bileşenleri bul. [Kitap: $A_x = 52$, $A_y = 30$, $B_x = -24$, $B_y = 32$, $C_x = 0$, $C_y = -30$]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[A_x = 60\cos30° = 52, \quad A_y = 60\sin30° = 30\]</div>
+<div class="formul">\[B_x = -40\cos53° = -24, \quad B_y = 40\sin53° = 32 \qquad (\cos53° = 0.6,\ \sin53° = 0.8)\]</div>
+<div class="formul">\[C_x = 0, \quad C_y = -30\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 12 · Problem 1.12 · Bileşenden boy ve yön</div>
+<p>$\vec a = (5;\,12)$, $\vec b = (-4;\,-3)$, $\vec c = (-3;\,1)$. Boy ve $x$ ekseniyle açı? [Kitap: 13, 67°; 5, −143°; $\sqrt{10}$, 162°]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<ul><li>$a = \sqrt{25 + 144} = 13$, $\theta = \tan^{-1}(12/5) = 67°$.</li><li>$b = 5$. $\tan^{-1}(3/4) = 37°$, ama vektör 3. bölgede: $\theta = -180° + 37° = -143°$ (ya da 217°).</li><li>$c = \sqrt{10} = 3.16$. $\tan^{-1}(1/-3) = -18°$; 2. bölgede: $\theta = 180° - 18° = 162°$.</li></ul>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 13 · Problem 1.13 · İki vektörün birleşimi</div>
+<p>$\vec A$: 40 birim, $+x$'ten 53° yukarı. $\vec B$: 20 birim, $-x$'ten 30° aşağı (3. bölge). (a) Birim vektörlerle yaz. (b) $\vec C = 2\vec A - 3\vec B$. (c) $\vec C$'nin şiddeti ve yönü? [Kitap: $\vec A = 24\hat\imath + 32\hat\jmath$, $\vec B = -17\hat\imath - 10\hat\jmath$, $\vec C = 99\hat\imath + 94\hat\jmath$, $C = 137$, 44°]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $\vec A = 40\cos53°\,\hat\imath + 40\sin53°\,\hat\jmath = 24\hat\imath + 32\hat\jmath$. $\vec B = -20\cos30°\,\hat\imath - 20\sin30°\,\hat\jmath = -17.3\hat\imath - 10\hat\jmath$.</p>
+<p>(b) $\vec C = (48 + 51.9)\hat\imath + (64 + 30)\hat\jmath = 99.9\hat\imath + 94\hat\jmath$ (kitap $B_x$'i 17'ye yuvarladığı için 99).</p>
+<p>(c) $C = \sqrt{99.9^2 + 94^2} = 137$, $\theta = \tan^{-1}(94/99.9) = 43° \approx 44°$.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 14 · Problem 1.14 · Üç boyutlu vektörler</div>
+<p>$\vec F = -2\hat\imath + 3\hat\jmath + 6\hat k$, $\vec G = 4\hat\imath - 7\hat\jmath - 4\hat k$. (a) Boylar? (b) $\vec F - \vec G$? [Kitap: 7 ve 9; $-6\hat\imath + 10\hat\jmath + 10\hat k$]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$F = \sqrt{4 + 9 + 36} = 7$, $G = \sqrt{16 + 49 + 16} = 9$. $\vec F - \vec G = (-2-4)\hat\imath + (3+7)\hat\jmath + (6+4)\hat k = -6\hat\imath + 10\hat\jmath + 10\hat k$.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 15 · Problem 1.15 · Skaler çarpım ve açı</div>
+<p>$\vec A = 2\hat\imath - 2\hat\jmath + \hat k$, $\vec B = 6\hat\imath + 2\hat\jmath - 3\hat k$. Şiddetler, skaler çarpım, açı? [Kitap: 3 ve 7; 5; 76°]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$A = \sqrt{4+4+1} = 3$, $B = \sqrt{36+4+9} = 7$. $\vec A\cdot\vec B = 12 - 4 - 3 = 5$.</p>
+<div class="formul">\[\cos\theta = \frac{5}{3 \times 7} = 0.238 \ \Rightarrow\ \theta = 76°\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 16 · Problem 1.16</div>
+<p>$\vec a = 2\hat\imath - 5\hat k$, $\vec b = 3\hat\jmath - 4\hat k$, $\vec c = 5\hat\imath + 2\hat\jmath$. $\vec a\cdot(\vec b - \vec c)$? [Kitap: 10]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\vec b - \vec c = -5\hat\imath + \hat\jmath - 4\hat k$. $\vec a\cdot(\vec b - \vec c) = 2(-5) + 0(1) + (-5)(-4) = -10 + 20 = 10$.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 17 · Problem 1.17 · Dik vektör</div>
+<p>$\vec a = 3\hat\imath - 5\hat\jmath$'ye dik, $b_x = 4$ olan $\vec b$? [Kitap: $4\hat\imath + 2.4\hat\jmath$]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\vec a\cdot\vec b = 3(4) - 5b_y = 0 \Rightarrow b_y = 2.4$. $\vec b = 4\hat\imath + 2.4\hat\jmath$.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 18 · Problem 1.18 · Küp üzerindeki vektörler</div>
+<p>Eksenler: $x$ okura doğru, $y$ sağa, $z$ yukarı. Şekilden okunan yönler: $\vec a = -\hat\imath$ (üst sol kenar, geriye), $\vec b = +\hat\jmath$, $\vec c = -\hat\jmath$, $\vec d = -\hat\imath$, $\vec e = +\hat k$, $\vec f = +\hat\jmath$, $\vec g = +\hat k$, $\vec h = -\hat\imath$. $\vec a\times\vec b$, $\vec c\times\vec d$, $\vec e\times\vec f$, $\vec g\times\vec h$'nin yönleri?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Döngü kuralı $\hat\imath\times\hat\jmath = \hat k$, $\hat\jmath\times\hat k = \hat\imath$, $\hat k\times\hat\imath = \hat\jmath$:</p>
+<ul><li>$\vec a\times\vec b = (-\hat\imath)\times\hat\jmath = -\hat k$: <strong>aşağı</strong>.</li><li>$\vec c\times\vec d = (-\hat\jmath)\times(-\hat\imath) = \hat\jmath\times\hat\imath = -\hat k$: <strong>aşağı</strong>.</li><li>$\vec e\times\vec f = \hat k\times\hat\jmath = -\hat\imath$: <strong>geriye</strong> (okurdan uzağa).</li><li>$\vec g\times\vec h = \hat k\times(-\hat\imath) = -\hat\jmath$: <strong>sola</strong>.</li></ul>
+<p>Şekildeki okların yönünü kitaptan kontrol et; bir vektör ters okunursa sonucun yönü de ters döner.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 19 · Problem 1.19 · Vektörel çarpımdan açı</div>
+<p>$A = 1.2$, $B = 5$, $\vec A\times\vec B = 3\hat\imath - 4\hat\jmath$. Aradaki açı? [Kitap: 53°]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$|\vec A\times\vec B| = \sqrt{9 + 16} = 5 = AB\sin\theta$:</p>
+<div class="formul">\[\sin\theta = \frac{5}{1.2 \times 5} = 0.833 \ \Rightarrow\ \theta = 56°\]</div>
+<p><strong>Kitaptaki 53° cevabı $A = 1.25$ için çıkar</strong> ($\sin\theta = 0.8$). Verilen $A = 1.2$ ile doğru sonuç 56°'dir (ya da 124°).</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 20 · Problem 1.20 · Vektörel çarpım ve açı</div>
+<p>$\vec A = 2\hat\imath + 2\hat\jmath - \hat k$, $\vec B = 4\hat\imath + 4\hat\jmath + 7\hat k$. (a) Şiddetler (b) $\vec C = \vec A\times\vec B$ (c) $C$ (d) açı. [Kitap: 3, 9; $(18;\,-18;\,0)$; $18\sqrt2$; 71°]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $A = \sqrt{4+4+1} = 3$, $B = \sqrt{16+16+49} = 9$.</p>
+<p>(b)</p>
+<div class="formul">\[C_x = A_yB_z - A_zB_y = 2(7) - (-1)(4) = 18, \quad C_y = A_zB_x - A_xB_z = (-1)(4) - 2(7) = -18, \quad C_z = A_xB_y - A_yB_x = 8 - 8 = 0\]</div>
+<p>(c) $C = \sqrt{18^2 + 18^2} = 18\sqrt2 = 25.5$.</p>
+<p>(d) $\vec A\cdot\vec B = 8 + 8 - 7 = 9$, $\cos\theta = 9/27 = 1/3 \Rightarrow \theta = 70.5° \approx 71°$. (Kontrol: $\sin\theta = 25.5/27 = 0.943$ ✓.)</p>
+</div>
+</div></div>
+
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 1 · Bölüm 7</div>
+<h1>Ünite özeti ve sınav tipi sorular</h1><p class="oz">Ünite 1'in bütün formülleri tek tabloda ve sınavda çıkabilecek tipte çözümlü sorular.</p>
+<div class="metin"><h2 id="formul-ozeti"><span class="bno">1.</span>Formül özeti</h2>
+<div class="tablo"><table><thead><tr><th>Konu</th><th>Bağıntı</th></tr></thead><tbody><tr><td>Bileşenler</td><td>$A_x = A\cos\theta,\ A_y = A\sin\theta$</td></tr><tr><td>Büyüklük ve yön</td><td>$A = \sqrt{A_x^2 + A_y^2},\ \tan\theta = A_y/A_x$</td></tr><tr><td>Birim vektör gösterimi</td><td>$\vec A = A_x\hat\imath + A_y\hat\jmath + A_z\hat k$</td></tr><tr><td>Skaler çarpım</td><td>$\vec A\cdot\vec B = AB\cos\theta = A_xB_x + A_yB_y + A_zB_z$</td></tr><tr><td>Vektörel çarpım büyüklüğü</td><td>$|\vec A\times\vec B| = AB\sin\theta$</td></tr><tr><td>Birim vektörlerin çarpımı</td><td>$\hat\imath\times\hat\jmath = \hat k,\ \hat\jmath\times\hat k = \hat\imath,\ \hat k\times\hat\imath = \hat\jmath$</td></tr><tr><td>Boyutlar</td><td>$[v] = \mathrm{L/T},\ [a] = \mathrm{L/T^2},\ [F] = \mathrm{ML/T^2},\ [E] = \mathrm{ML^2/T^2}$</td></tr></tbody></table></div>
+<h2 id="sik-yapilan-hatalar"><span class="bno">2.</span>Sık yapılan hatalar</h2>
+<ul><li>Sonucu birimsiz yazmak ya da yanlış birimle yazmak.</li><li>$\tan^{-1}$ ile açı bulurken vektörün hangi bölgede olduğuna bakmamak.</li><li>Vektörlerin büyüklüklerini doğrudan toplamak: $|\vec A + \vec B| \ne A + B$ (aynı yönde olmadıkça).</li><li>$\vec A\times\vec B$ ile $\vec B\times\vec A$'yı aynı sanmak.</li><li>Alan ve hacim dönüşümünde çarpanın karesini/küpünü almayı unutmak.</li></ul>
+<h2 id="sinav-tipi-sorular"><span class="bno">3.</span>Sınav tipi sorular</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Üç vektörün bileşkesi</div>
+<p>$\vec A$: 10 birim, $+x$ yönünde. $\vec B$: 8 birim, $+x$ ekseninden 120°. $\vec C$: 6 birim, $-y$ yönünde. $\vec R = \vec A + \vec B + \vec C$'nin büyüklüğünü ve yönünü bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Bileşenleri tabloda topla:</p>
+<div class="tablo"><table><thead><tr><th></th><th>$x$ bileşeni</th><th>$y$ bileşeni</th></tr></thead><tbody><tr><td>$\vec A$</td><td>10</td><td>0</td></tr><tr><td>$\vec B$</td><td>$8\cos120° = -4.00$</td><td>$8\sin120° = 6.93$</td></tr><tr><td>$\vec C$</td><td>0</td><td>$-6$</td></tr><tr><td>$\vec R$</td><td>6.00</td><td>0.93</td></tr></tbody></table></div>
+<div class="formul">\[R = \sqrt{6.00^2 + 0.93^2} = 6.07, \qquad \theta = \tan^{-1}\frac{0.93}{6.00} = 8.8°\]</div>
+<p>Bileşke 6.07 birim, $+x$ ekseninden 8.8° yukarıda.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Paralelkenarın alanı</div>
+<p>Köşeleri orijin, $\vec A = 3\hat\imath + \hat\jmath$, $\vec B = \hat\imath + 2\hat\jmath$ ve $\vec A + \vec B$ olan paralelkenarın alanını bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Alan, vektörel çarpımın büyüklüğüdür:</p>
+<div class="formul">\[\vec A\times\vec B = (3\cdot2 - 1\cdot1)\,\hat k = 5\,\hat k \ \Rightarrow\ \text{Alan} = 5 \text{ birim}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Boyut analizi</div>
+<p>Bir cisme etki eden sürüklenme kuvveti $F = k\,\rho\, v^2 A$ biçiminde yazılıyor ($\rho$: yoğunluk, kg/m³; $v$: hız; $A$: alan). $k$'nın boyutunu bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[[\rho v^2 A] = \frac{\mathrm{M}}{\mathrm{L^3}}\cdot\frac{\mathrm{L^2}}{\mathrm{T^2}}\cdot\mathrm{L^2} = \frac{\mathrm{ML}}{\mathrm{T^2}} = [F]\]</div>
+<p>Sağ taraf zaten kuvvet boyutunda; demek ki $k$ <strong>boyutsuzdur</strong>.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Dik vektör bulma</div>
+<p>$\vec A = 4\hat\imath - 2\hat\jmath$ vektörüne dik ve $y$ bileşeni 6 olan $\vec B$ vektörünü bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\vec B = B_x\hat\imath + 6\hat\jmath$. Diklik koşulu:</p>
+<div class="formul">\[\vec A\cdot\vec B = 4B_x - 2\cdot6 = 0 \ \Rightarrow\ B_x = 3\]</div>
+<p>$\vec B = 3\hat\imath + 6\hat\jmath$.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Kuzeye 300 m, sonra batıya 400 m yürüyen birinin yer değiştirmesi nedir?</li><li>$\vec A = \hat\imath + 2\hat\jmath + 3\hat k$ ve $\vec B = 4\hat\imath - 5\hat\jmath + 2\hat k$ dik midir?</li><li>Bir öğrenci $v = \sqrt{2gh}$ yerine $v = 2gh$ yazıyor. Boyut analizi hatayı yakalar mı?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\sqrt{300^2 + 400^2} = 500$ m. Yön: $\tan^{-1}(300/400) = 36.9°$, yani batının 36.9° kuzeyi.</li><li>$\vec A\cdot\vec B = 4 - 10 + 6 = 0$. Evet, diktirler.</li><li>Evet. $[2gh] = (\mathrm{L/T^2})\mathrm{L} = \mathrm{L^2/T^2}$, hız boyutu değil (hızın karesinin boyutu). Karekök alınınca $\mathrm{L/T}$ olur.</li></ol></div></section>
+</section>
+<footer class="alt">Kişisel çalışma notu · Akdeniz Üniversitesi Kimya Bölümü Fizik 1 dersi için · Bölüm sırası ve sorular Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> (Bölüm 1–9) esas alınarak hazırlandı · g = 10 m/s² · Hoca onayından geçmemiştir.</footer>
+</body></html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="description" content="Karaoğlu, Bölüm 4 · Kuvvet ve kütle, üç hareket yasası, serbest cisim diyagramı, eğik düzlem, ipler ve makaralar, sürtünme ve dairesel harekette dinamik.">
+<title>Ünite 4: Newton&#x27;un hareket yasaları · yazdır · Fizik 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="../../stil.css">
+<script defer src="../../site.js"></script>
+</head><body class="baski">
+<header class="serit"><a class="ad" href="../../">Fizik 1<small>Mekanik · çalışma notları</small></a><nav aria-label="Ana menü"><a href="../../">Dersler</a><a href="../../yazdir/" aria-current="page">Yazdır</a></nav></header>
+<div class="baski-arac"><button type="button" onclick="window.print()">Yazdır / PDF olarak kaydet</button><span>Tarayıcının yazdırma penceresinde <b>Hedef: PDF olarak kaydet</b>, kâğıt A4, <b>Arka plan grafikleri</b> açık seçin.</span></div><section class="kapak">
+<div class="ust">Fizik 1 · Mekanik · çalışma notu</div>
+<div class="kapak-no">Ünite 4</div>
+<h1>Newton&#x27;un hareket yasaları</h1>
+<p>Karaoğlu, Bölüm 4 · Kuvvet ve kütle, üç hareket yasası, serbest cisim diyagramı, eğik düzlem, ipler ve makaralar, sürtünme ve dairesel harekette dinamik.</p>
+<ol><li>Kuvvet, kütle ve Newton'un birinci yasası</li><li>İkinci ve üçüncü yasa; ağırlık ve normal kuvvet</li><li>Uygulamalar: eğik düzlem, ipler ve makaralar</li><li>Sürtünme kuvveti</li><li>Dairesel harekette Newton yasaları</li><li>Kitap testi (Bölüm 4)</li><li>Kitap problemleri (Bölüm 4) çözümleri</li><li>Ünite özeti ve sınav tipi sorular</li></ol>
+<p class="kapak-alt">Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> Bölüm 4 esas alınarak hazırlanmış kişisel çalışma notudur; hoca onayından geçmemiştir. Kitaptaki gibi g = 10 m/s² alınmıştır.</p>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 1</div>
+<h1>Kuvvet, kütle ve Newton'un birinci yasası</h1><p class="oz">Hareketin nedeni ne değildir: eylemsizlik, eylemsiz çerçeve, kuvvetin vektör olarak toplanması ve kütle.</p>
+<div class="metin"><h2 id="kuvvet"><span class="bno">1.</span>Kuvvet</h2>
+<p><strong>Kuvvet</strong>, bir cismin hareket durumunu değiştirebilen etkidir: iten, çeken, döndüren. Kuvvetler iki gruba ayrılır:</p>
+<ul><li><strong>Temas kuvvetleri:</strong> ipteki gerilme, yüzeyin normal kuvveti, sürtünme, itme.</li><li><strong>Alan kuvvetleri:</strong> temas olmadan etki eder; yerçekimi, elektrik ve manyetik kuvvet.</li></ul>
+<p>Kuvvet bir <strong>vektördür</strong>: birden fazla kuvvet varsa cismin davranışını <strong>net kuvvet</strong> $\sum\vec F$ (vektörel toplam) belirler. Birimi newton'dur: $1\ \text{N} = 1\ \text{kg·m/s}^2$.</p>
+<h2 id="birinci-yasa-eylemsizlik"><span class="bno">2.</span>Birinci yasa: eylemsizlik</h2>
+<p>Aristoteles'ten beri insanlar hareketin sürmesi için bir kuvvet gerektiğini düşündü. Galileo ve Newton bunun tersini gösterdi:</p>
+<div class="not"><div class="kutu-bas">Newton'un birinci yasası</div>
+<p>Bir cisme etki eden net kuvvet sıfırsa, cisim duruyorsa durmaya, hareket ediyorsa <strong>sabit hızla düz bir çizgide</strong> hareket etmeye devam eder.</p>
+</div>
+<p>Yani kuvvet hareketin <strong>nedeni</strong> değil, hareketteki <strong>değişimin</strong> (ivmenin) nedenidir. Buz üzerinde itilen bir disk uzun süre gider; durmasının nedeni bir kuvvetin "bitmesi" değil, sürtünme kuvvetidir. Cismin hareket durumunu koruma eğilimine <strong>eylemsizlik</strong> denir.</p>
+<p>$\sum\vec F = 0$ olan ve dolayısıyla ivmesiz hareket eden cisim <strong>dengededir</strong>. Duran kitap da, sabit hızla giden araba da dengededir.</p>
+<h2 id="eylemsiz-cerceve"><span class="bno">3.</span>Eylemsiz çerçeve</h2>
+<p>Birinci yasa her gözlemci için geçerli değildir. Hızlanan bir otobüsün içinde, hiçbir kuvvet etki etmediği hâlde topun geriye yuvarlandığını görürsün. Birinci yasanın geçerli olduğu çerçevelere <strong>eylemsiz referans çerçevesi</strong> denir. Eylemsiz bir çerçeveye göre sabit hızla giden her çerçeve de eylemsizdir; ivmeli çerçeveler değildir. Yeryüzü, çoğu problem için yeterince iyi bir eylemsiz çerçevedir.</p>
+<h2 id="kutle"><span class="bno">4.</span>Kütle</h2>
+<p><strong>Kütle</strong>, bir cismin hızındaki değişime karşı gösterdiği direncin, yani eylemsizliğinin ölçüsüdür. Aynı kuvvet uygulandığında kütlesi büyük cisim daha az ivmelenir. Kütle:</p>
+<ul><li>skalerdir ve SI birimi kilogramdır;</li><li>cismin kendine ait bir özelliğidir; nerede ölçüldüğüne bağlı değildir;</li><li><strong>ağırlıktan farklıdır</strong>: ağırlık bir kuvvettir ve bulunulan yere göre değişir (sonraki bölüm).</li></ul></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Sabit hızla giden bir arabaya etki eden net kuvvet nedir?</li><li>Uzay boşluğunda motoru kapatılan bir roket ne yapar?</li><li>Ani fren yapan otobüste yolcular neden öne savrulur?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Sıfır. Sabit hız ivme olmadığı anlamına gelir; motorun itmesi sürtünme ve hava direncini tam dengeler.</li><li>Birinci yasaya göre sabit hızla düz bir çizgide gitmeye devam eder; durmak için bir kuvvete ihtiyaç vardır.</li><li>Eylemsizlik: gövdeleri hareket durumunu korur. Otobüs (ivmeli çerçeve) yavaşlarken yolcular yere göre aynı hızla gitmeye devam eder.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 2</div>
+<h1>İkinci ve üçüncü yasa; ağırlık ve normal kuvvet</h1><p class="oz">F = ma, etki-tepki çiftleri, ağırlık, normal kuvvet ve serbest cisim diyagramı çizme kuralları.</p>
+<div class="metin"><h2 id="i-kinci-yasa"><span class="bno">1.</span>İkinci yasa</h2>
+<p>Deney, bir cismin ivmesinin net kuvvetle doğru, kütleyle ters orantılı olduğunu gösterir:</p>
+<div class="formul">\[\sum\vec F = m\,\vec a\]</div>
+<p>Bu bir vektör denklemidir; bileşenleri ayrı ayrı yazılır:</p>
+<div class="formul">\[\sum F_x = m a_x, \qquad \sum F_y = m a_y\]</div>
+<p>İvme her zaman <strong>net kuvvetle aynı yöndedir</strong>; hızla aynı yönde olmak zorunda değildir.</p>
+<h2 id="agirlik"><span class="bno">2.</span>Ağırlık</h2>
+<p>Dünya'nın bir cisme uyguladığı çekim kuvvetine <strong>ağırlık</strong> denir. Serbest düşen bir cisimde tek kuvvet ağırlıktır ve ivme $g$'dir; ikinci yasa:</p>
+<div class="formul">\[F_g = m g\]</div>
+<p>70 kg kütleli bir öğrencinin ağırlığı $70 \times 10 = 700$ N'dur. Ay'da kütlesi yine 70 kg'dır ama ağırlığı altıda birine iner ($g_{\text{Ay}} \approx 1.6$ m/s²).</p>
+<h2 id="ucuncu-yasa"><span class="bno">3.</span>Üçüncü yasa</h2>
+<div class="not"><div class="kutu-bas">Newton'un üçüncü yasası</div>
+<p>İki cisim etkileştiğinde, 1. cismin 2. cisme uyguladığı kuvvet, 2. cismin 1. cisme uyguladığı kuvvetle büyüklükçe eşit ve yönce zıttır: $\vec F_{12} = -\vec F_{21}$.</p>
+</div>
+<p>Bu kuvvetlere <strong>etki-tepki çifti</strong> denir. İki önemli nokta:</p>
+<ul><li>Etki ve tepki <strong>farklı cisimlere</strong> etki eder; bu yüzden birbirini <strong>dengelemez</strong>.</li><li>Aynı türdendirler: çekim kuvvetinin tepkisi çekim kuvvetidir, temas kuvvetinin tepkisi temas kuvvetidir.</li></ul>
+<p>Masadaki bir kitabı düşün. Kitabın ağırlığı (Dünya'nın kitaba çekimi) ile masanın kitaba normal kuvveti eşit ve zıttır, ama bunlar etki-tepki çifti <strong>değildir</strong>: ikisi de aynı cisme (kitaba) etki eder ve farklı türdendir. Ağırlığın tepkisi, kitabın Dünya'yı yukarı çekmesidir.</p>
+<h2 id="normal-kuvvet"><span class="bno">4.</span>Normal kuvvet</h2>
+<p>Bir yüzey, üzerindeki cisme yüzeye <strong>dik</strong> bir kuvvet uygular: <strong>normal kuvvet</strong> $\vec N$ (ya da $\vec n$). Normal kuvvet ağırlığa eşit olmak zorunda değildir; ne kadar olacağını ikinci yasa belirler.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Asansörde tartı</div>
+<p>70 kg kütleli bir kişi asansörde bir banyo tartısının üstünde duruyor. Tartı, kişiye uyguladığı normal kuvveti gösterir. Asansör (a) sabit hızla giderken, (b) 2.0 m/s² ile yukarı hızlanırken, (c) 2.0 m/s² ivmeyle aşağı hızlanırken tartı ne gösterir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kişiye iki kuvvet etki eder: yukarı $N$, aşağı $mg$. Yukarı pozitif, $\sum F_y = N - mg = ma$:</p>
+<div class="formul">\[N = m(g + a)\]</div>
+<p>(a) $a = 0$: $N = 70(10) = 700$ N.</p>
+<p>(b) $a = +2.0$: $N = 70(12) = 840$ N. Kişi kendini daha ağır hisseder.</p>
+<p>(c) $a = -2.0$: $N = 70(8) = 560$ N. Kendini hafif hisseder. İp koparsa ($a = -g$) $N = 0$: ağırlıksızlık hissi.</p>
+</div>
+</div>
+<h2 id="serbest-cisim-diyagrami"><span class="bno">5.</span>Serbest cisim diyagramı</h2>
+<p>Newton yasalarıyla problem çözmenin en önemli adımı <strong>serbest cisim diyagramıdır</strong> (SCD): incelenen cisim tek başına çizilir ve <strong>ona etki eden</strong> bütün kuvvetler oklarla gösterilir.</p>
+<ol><li>Cismi seç ve çevresinden ayır.</li><li>Alan kuvvetini çiz: ağırlık $mg$, aşağı.</li><li>Cismin <strong>dokunduğu</strong> her şeyi bul; her temas noktası için bir kuvvet ekle (yüzey: normal ve sürtünme; ip: gerilme, ip boyunca ve cisimden dışarı).</li><li>Cismin başka cisimlere uyguladığı kuvvetleri ve "ivme kuvveti" ($ma$) gibi uydurma kuvvetleri <strong>çizme</strong>.</li><li>Eksenleri ivme yönüne paralel seç.</li></ol></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>2.0 kg'lık bir cisme 6.0 N doğu ve 8.0 N kuzey yönünde iki kuvvet etki ediyor. İvmesi nedir?</li><li>Bir at arabayı çekiyor. Üçüncü yasaya göre araba da atı aynı kuvvetle geri çekiyorsa sistem nasıl hareket eder?</li><li>Asansörde tartı 500 N, kişinin ağırlığı 600 N gösteriyor. Asansörün ivmesi nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Net kuvvet $\sqrt{36 + 64} = 10$ N; $a = 10/2.0 = 5.0$ m/s², doğunun 53° kuzeyine.</li><li>Etki-tepki farklı cisimlere etki eder. Arabanın hareketini yalnızca arabaya etki eden kuvvetler belirler: atın çekmesi sürtünmeden büyükse araba ivmelenir. Atı ise yerin ona uyguladığı sürtünme ileri iter.</li><li>$m = 60$ kg; $a = (500 - 600)/60 = -1.67$ m/s², yani aşağı yönde (aşağı hızlanıyor ya da yukarı giderken yavaşlıyor).</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 3</div>
+<h1>Uygulamalar: eğik düzlem, ipler ve makaralar</h1><p class="oz">Newton yasalarının standart problem tipleri: eğik düzlem, bağlı cisimler, Atwood makinesi ve masa üstü makara.</p>
+<div class="metin"><h2 id="egik-duzlem"><span class="bno">1.</span>Eğik düzlem</h2>
+<p>$\theta$ eğimli sürtünmesiz bir düzlemdeki blok için eksenleri <strong>düzleme paralel</strong> ($x$) ve <strong>dik</strong> ($y$) seçmek işi kolaylaştırır. Bu eksenlerde ağırlığın bileşenleri:</p>
+<div class="formul">\[mg\sin\theta \ \text{(düzlem boyunca aşağı)}, \qquad mg\cos\theta \ \text{(düzleme dik, içeri)}\]</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 440 376" width="440" xmlns="http://www.w3.org/2000/svg" role="img"><title>Eğik düzlemdeki blok için serbest cisim diyagramı</title><polygon points="29.1,329.9 399.3,329.9 399.3,116.2" class="k0 a9" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="171.9,247.5 227.0,215.7 195.2,160.6 140.1,192.4" class="k0 beyaz" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="183.5" y1="204.0" x2="131.6" y2="234.0" class="k2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="125.9,237.3 130.8,229.7 134.9,236.9" class="d2"/>
+<line x1="183.5" y1="204.0" x2="237.9" y2="298.2" class="k2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="241.1,303.8 233.5,298.9 240.7,294.8" class="d2"/>
+<line x1="183.5" y1="204.0" x2="183.5" y2="328.5" class="k2" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="183.5,337.0 177.9,327.0 189.1,327.0" class="d2"/>
+<line x1="183.5" y1="204.0" x2="130.2" y2="111.6" class="k1" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="125.9,104.2 135.8,110.1 126.1,115.7" class="d1"/>
+<line x1="183.5" y1="204.0" x2="233.8" y2="175.0" class="k3" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="241.1,170.8 235.3,180.6 229.7,170.9" class="d3"/>
+<circle cx="183.5" cy="204.0" r="3" class="d0"/>
+<text x="190.5" y="342.8" class="v c2" text-anchor="start" dominant-baseline="middle">mg</text>
+<text x="119.0" y="104.2" class="v c1" text-anchor="end" dominant-baseline="middle">N</text>
+<text x="246.9" y="156.3" class="v c3" text-anchor="start" dominant-baseline="middle">f<tspan baseline-shift="sub" font-size="72%">s</tspan></text>
+<text x="117.3" y="225.7" class="v c2" text-anchor="end" dominant-baseline="middle">mg sin θ</text>
+<text x="255.6" y="315.4" class="v c2" text-anchor="start" dominant-baseline="middle">mg cos θ</text>
+<polyline points="98.5,329.9 98.5,329.3 98.5,328.7 98.5,328.1 98.5,327.5 98.5,326.9 98.4,326.3 98.4,325.7 98.4,325.1 98.3,324.4 98.3,323.8 98.2,323.2 98.2,322.6 98.1,322.0 98.0,321.4 97.9,320.8 97.9,320.2 97.8,319.6 97.7,319.0 97.6,318.4 97.5,317.8 97.4,317.2 97.3,316.6 97.1,316.1 97.0,315.5 96.9,314.9 96.8,314.3 96.6,313.7 96.5,313.1 96.3,312.5 96.2,311.9 96.0,311.3 95.9,310.8 95.7,310.2 95.5,309.6 95.3,309.0 95.1,308.4 95.0,307.9 94.8,307.3 94.6,306.7 94.4,306.2 94.1,305.6 93.9,305.0 93.7,304.5 93.5,303.9 93.3,303.3 93.0,302.8 92.8,302.2 92.5,301.7 92.3,301.1 92.0,300.6 91.8,300.0 91.5,299.5 91.2,298.9 91.0,298.4 90.7,297.8 90.4,297.3 90.1,296.8 89.8,296.2 89.5,295.7 89.2,295.2" class="k0" fill="none" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115.9" y="309.6" class="v" text-anchor="middle" dominant-baseline="middle">θ</text></svg><figcaption><b>Şekil 4.1</b> 30° eğimli düzlemde duran blok. Ağırlık iki bileşene ayrılır (kesikli): düzlem boyunca $mg\sin\theta$ ve düzleme dik $mg\cos\theta$. Normal kuvvet dik bileşeni, statik sürtünme ise paralel bileşeni dengeler.</figcaption></figure>
+<p>Düzleme dik yönde ivme yoktur: $N = mg\cos\theta$. Sürtünme yoksa düzlem boyunca:</p>
+<div class="formul">\[a = g\sin\theta\]</div>
+<p>İvme kütleye bağlı değildir. $\theta = 90°$'de serbest düşme ($a = g$), $\theta = 0$'da hareketsizlik verir.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Eğik düzlemde kayan kutu</div>
+<p>5.0 kg'lık bir kutu 30° eğimli, 4.0 m uzunluğundaki sürtünmesiz bir rampanın tepesinden serbest bırakılıyor. Normal kuvveti, ivmeyi ve rampanın dibindeki hızı bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[N = mg\cos30° = 5.0(10)(0.866) = 43.3\ \text{N}\]</div>
+<div class="formul">\[a = g\sin30° = 5\ \text{m/s}^2\]</div>
+<div class="formul">\[v^2 = 0 + 2(5)(4.0) = 40 \ \Rightarrow\ v = 6.3\ \text{m/s}\]</div>
+</div>
+</div>
+<h2 id="i-pler-ve-gerilme"><span class="bno">2.</span>İpler ve gerilme</h2>
+<p>Kütlesi ihmal edilen bir ip, her noktasında aynı büyüklükte <strong>gerilme</strong> $T$ taşır ve kuvveti ip boyunca iletir. Sürtünmesiz ve kütlesiz bir makara ipin yönünü değiştirir ama gerilmesini değiştirmez. Birbirine gergin iple bağlı cisimlerin ivmelerinin büyüklüğü aynıdır.</p>
+<p><strong>Bağlı cisimler için yöntem:</strong> Her cisim için ayrı SCD çiz, her biri için ikinci yasayı yaz, denklemleri birlikte çöz. Bilinmeyenler genellikle $a$ ve $T$'dir.</p>
+<h2 id="atwood-makinesi"><span class="bno">3.</span>Atwood makinesi</h2>
+<p>İki kütle bir makaradan geçen iple asılıdır; $m_2 &gt; m_1$ ise $m_2$ iner, $m_1$ çıkar.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 320 320" width="320" xmlns="http://www.w3.org/2000/svg" role="img"><title>Atwood makinesi (m₂ &gt; m₁)</title><polyline points="88.1,16.3 231.9,16.3" class="k0" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="160.0,16.3 160.0,88.1" class="k0" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="160.0" cy="88.1" rx="41.1" ry="41.1" class="k0 beyaz" stroke-width="2"/>
+<circle cx="160.0" cy="88.1" r="2.5" class="d0"/>
+<polyline points="118.9,88.1 118.9,190.8" class="k0" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="201.1,88.1 201.1,160.0" class="k0" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="95.8,237.0 142.0,237.0 142.0,190.8 95.8,190.8" class="k0 beyaz" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="172.8,216.5 229.3,216.5 229.3,160.0 172.8,160.0" class="k0 beyaz" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="118.9" y="213.9" class="v" text-anchor="middle" dominant-baseline="middle">m<tspan baseline-shift="sub" font-size="72%">1</tspan></text>
+<text x="201.1" y="188.2" class="v" text-anchor="middle" dominant-baseline="middle">m<tspan baseline-shift="sub" font-size="72%">2</tspan></text>
+<line x1="118.9" y1="190.8" x2="118.9" y2="142.8" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="118.9,134.3 124.3,144.3 113.5,144.3" class="d1"/>
+<line x1="201.1" y1="160.0" x2="201.1" y2="112.0" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="201.1,103.5 206.5,113.5 195.7,113.5" class="d1"/>
+<text x="111.2" y="149.7" class="v c1" text-anchor="end" dominant-baseline="middle">T</text>
+<text x="208.8" y="124.1" class="v c1" text-anchor="start" dominant-baseline="middle">T</text>
+<line x1="118.9" y1="237.0" x2="118.9" y2="279.8" class="k2" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="118.9,288.3 113.5,278.3 124.3,278.3" class="d2"/>
+<line x1="201.1" y1="216.5" x2="201.1" y2="279.8" class="k2" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="201.1,288.3 195.7,278.3 206.5,278.3" class="d2"/>
+<text x="111.2" y="270.4" class="v c2" text-anchor="end" dominant-baseline="middle">m<tspan baseline-shift="sub" font-size="72%">1</tspan>g</text>
+<text x="208.8" y="267.8" class="v c2" text-anchor="start" dominant-baseline="middle">m<tspan baseline-shift="sub" font-size="72%">2</tspan>g</text>
+<line x1="57.3" y1="242.1" x2="57.3" y2="197.3" class="k3" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="57.3,190.8 61.7,198.8 53.0,198.8" class="d3"/>
+<line x1="262.7" y1="170.3" x2="262.7" y2="215.1" class="k3" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="262.7,221.6 258.3,213.6 267.0,213.6" class="d3"/>
+<text x="49.6" y="216.5" class="v c3" text-anchor="end" dominant-baseline="middle">a</text>
+<text x="270.4" y="195.9" class="v c3" text-anchor="start" dominant-baseline="middle">a</text></svg><figcaption><b>Şekil 4.2</b> Atwood makinesi. İki cisme de aynı gerilme $T$ etki eder; ivmelerin büyüklüğü eşit, yönleri zıttır.</figcaption></figure>
+<p>Her cisim için hareket yönü pozitif seçilirse:</p>
+<div class="formul">\[m_1:\ T - m_1 g = m_1 a, \qquad m_2:\ m_2 g - T = m_2 a\]</div>
+<p>Taraf tarafa toplanınca $T$ yok olur:</p>
+<div class="formul">\[a = \frac{m_2 - m_1}{m_1 + m_2}\,g, \qquad T = \frac{2m_1m_2}{m_1 + m_2}\,g\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Atwood makinesi</div>
+<p>$m_1 = 2.0$ kg, $m_2 = 3.0$ kg. İvmeyi ve ipteki gerilmeyi bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[a = \frac{3.0 - 2.0}{5.0}(10) = 2.0\ \text{m/s}^2\]</div>
+<div class="formul">\[T = \frac{2(2.0)(3.0)}{5.0}(10) = 24\ \text{N}\]</div>
+<p>Kontrol: $T$, $m_1g = 20$ N ile $m_2g = 30$ N arasında olmalı (biri yukarı, diğeri aşağı ivmelenir). ✓</p>
+</div>
+</div>
+<h2 id="masa-ustunde-blok-asili-kutle"><span class="bno">4.</span>Masa üstünde blok, asılı kütle</h2>
+<p>Sürtünmesiz yatay masadaki $m_1$ bloğu, masanın kenarındaki makaradan geçen iple asılı $m_2$ kütlesine bağlı olsun.</p>
+<div class="formul">\[m_1:\ T = m_1 a, \qquad m_2:\ m_2 g - T = m_2 a \ \Rightarrow\ a = \frac{m_2}{m_1 + m_2}\,g\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Masa üstü makara</div>
+<p>$m_1 = 4.0$ kg, $m_2 = 1.0$ kg, masa sürtünmesiz. İvme ve gerilme nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[a = \frac{1.0}{5.0}(10) = 2.0\ \text{m/s}^2, \qquad T = m_1 a = 8.0\ \text{N}\]</div>
+<p>Gerilme, asılı kütlenin ağırlığından (10 N) küçüktür; öyle olmasa $m_2$ ivmelenemezdi.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Atwood makinesinde kütleler eşitse ne olur?</li><li>Sürtünmesiz 37° eğik düzlemde bloğun ivmesi nedir?</li><li>Yatay sürtünmesiz zeminde birbirine değen 2 kg ve 3 kg'lık iki blok, 2 kg'lık olana uygulanan 10 N'luk kuvvetle itiliyor. Blokların birbirine uyguladığı kuvvet nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$a = 0$: sistem durur ya da sabit hızla hareketine devam eder; $T = mg$.</li><li>$a = g\sin37° = 10(0.60) = 6.0$ m/s².</li><li>Sistem ivmesi $10/5 = 2$ m/s². Arka bloğun öndekine kuvveti $3 \times 2 = 6$ N.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 4</div>
+<h1>Sürtünme kuvveti</h1><p class="oz">Statik ve kinetik sürtünme, sürtünme katsayısı, sürtünmeli eğik düzlem ve bağlı cisimler.</p>
+<div class="metin"><h2 id="surtunmenin-iki-turu"><span class="bno">1.</span>Sürtünmenin iki türü</h2>
+<p>Bir yüzey üzerindeki cisme, yüzeye paralel ve kaymaya (ya da kayma eğilimine) <strong>karşı</strong> bir <strong>sürtünme kuvveti</strong> etki eder.</p>
+<p><strong>Statik sürtünme</strong> $f_s$: cisim kaymazken etki eder. Büyüklüğü sabit değildir; cismi hareketsiz tutmak için ne gerekiyorsa o kadardır, ama bir üst sınırı vardır:</p>
+<div class="formul">\[f_s \le \mu_s N\]</div>
+<p><strong>Kinetik sürtünme</strong> $f_k$: cisim kayarken etki eder; büyüklüğü yaklaşık sabittir:</p>
+<div class="formul">\[f_k = \mu_k N\]</div>
+<p>$\mu_s$ ve $\mu_k$ boyutsuz <strong>sürtünme katsayılarıdır</strong>; yüzeylerin cinsine bağlıdır. Genellikle $\mu_k &lt; \mu_s$: bir cismi harekete geçirmek, hareket hâlinde tutmaktan zordur.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 440 230" width="440" xmlns="http://www.w3.org/2000/svg" role="img"><title>Uygulanan kuvvete karşı sürtünme kuvveti</title><line x1="52.0" y1="208.0" x2="419.5" y2="208.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="426.0,208.0 418.0,212.0 418.0,204.0" class="d9"/>
+<line x1="52.0" y1="208.0" x2="52.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="52.0,10.0 56.0,18.0 48.0,18.0" class="d9"/>
+<text x="426.0" y="197.0" class="t" text-anchor="end" dominant-baseline="middle">uygulanan F</text>
+<text x="61.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">sürtünme f</text>
+<polyline points="52.0,208.0 256.0,59.5" class="k3" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256.0,59.5 256.0,109.0" class="k9" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="256.0,109.0 412.4,109.0" class="k2" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="52.0,59.5 256.0,59.5" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="52.0,109.0 256.0,109.0" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="48.0" y="59.5" class="v" text-anchor="end" dominant-baseline="middle">μ<tspan baseline-shift="sub" font-size="72%">s</tspan>N</text>
+<text x="48.0" y="109.0" class="v" text-anchor="end" dominant-baseline="middle">μ<tspan baseline-shift="sub" font-size="72%">k</tspan>N</text>
+<text x="177.8" y="153.5" class="t c3" text-anchor="start" dominant-baseline="middle">statik: f<tspan baseline-shift="sub" font-size="72%">s</tspan> = F</text>
+<text x="334.2" y="94.2" class="t c2" text-anchor="middle" dominant-baseline="middle">kinetik: f<tspan baseline-shift="sub" font-size="72%">k</tspan> = μ<tspan baseline-shift="sub" font-size="72%">k</tspan>N</text>
+<text x="259.4" y="44.7" class="t" text-anchor="start" dominant-baseline="middle">kayma başlar</text></svg><figcaption><b>Şekil 4.3</b> Yatay itilen bir kutuda sürtünme kuvveti. Kutu kaymazken statik sürtünme uygulanan kuvvete eşittir ve onunla birlikte artar. $\mu_s N$'ye ulaşınca kutu kaymaya başlar; sürtünme daha küçük ve sabit $\mu_k N$ değerine düşer.</figcaption></figure>
+<div class="tablo"><table><thead><tr><th>Yüzeyler</th><th>$\mu_s$</th><th>$\mu_k$</th></tr></thead><tbody><tr><td>Kuru beton üzerinde lastik</td><td>1.0</td><td>0.8</td></tr><tr><td>Çelik üzerinde çelik</td><td>0.74</td><td>0.57</td></tr><tr><td>Buz üzerinde buz</td><td>0.1</td><td>0.03</td></tr><tr><td>Teflon üzerinde teflon</td><td>0.04</td><td>0.04</td></tr></tbody></table></div>
+<div class="dikkat"><div class="kutu-bas">Normal kuvveti her zaman hesapla</div>
+<p>$N = mg$ yalnızca yatay zeminde ve düşey ek kuvvet yokken geçerlidir. Eğik düzlemde $N = mg\cos\theta$'dır; açılı itme ya da çekmede kuvvetin düşey bileşeni $N$'yi değiştirir.</p>
+</div>
+<h2 id="surtunmeli-yatay-hareket"><span class="bno">2.</span>Sürtünmeli yatay hareket</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Kutuyu itmek</div>
+<p>20 kg'lık bir kutu yatay zeminde; $\mu_s = 0.50$, $\mu_k = 0.30$. Kutuya (a) 80 N, (b) 120 N yatay kuvvet uygulanıyor. Her durumda sürtünme kuvveti ve ivme nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$N = mg = 200$ N. Statik sürtünmenin sınırı $\mu_s N = 100$ N.</p>
+<p>(a) 80 N, sınırdan küçük: kutu kımıldamaz. Statik sürtünme tam 80 N'dur (100 N değil!), $a = 0$.</p>
+<p>(b) 120 N, sınırı aşar: kutu kayar. Kinetik sürtünme $f_k = 0.30(200) = 60$ N.</p>
+<div class="formul">\[a = \frac{120 - 60}{20} = 3.0\ \text{m/s}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Fren mesafesi ve sürtünme</div>
+<p>Kuru asfaltta ($\mu_k = 0.70$) kilitli tekerleklerle fren yapan bir araç 25 m/s hızdan ne kadar mesafede durur?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Tek yatay kuvvet sürtünme: $\mu_k mg = ma \Rightarrow a = \mu_k g = 7.0$ m/s² (yavaşlatıcı).</p>
+<div class="formul">\[d = \frac{v^2}{2a} = \frac{625}{2(7.0)} = 44.6\ \text{m}\]</div>
+<p>Sonuç kütleye bağlı değildir. Islak yolda $\mu_k$ yarıya inerse mesafe iki katına çıkar.</p>
+</div>
+</div>
+<h2 id="egik-duzlemde-surtunme"><span class="bno">3.</span>Eğik düzlemde sürtünme</h2>
+<p>Eğik düzlemde duran bir blok için statik sürtünme yukarı doğru $mg\sin\theta$ kadardır. Açı artırıldıkça bu değer büyür; blok, $mg\sin\theta = \mu_s mg\cos\theta$ olduğunda kaymaya başlar:</p>
+<div class="formul">\[\tan\theta_c = \mu_s\]</div>
+<p>Bu, statik sürtünme katsayısını ölçmenin basit bir yoludur. Kinetik katsayı da benzer biçimde, bloğun <strong>sabit hızla</strong> kaydığı açıdan bulunur: $\tan\theta = \mu_k$.</p>
+<p>Bir blok sürtünmeli eğik düzlemde aşağı kayarken ivmesi:</p>
+<div class="formul">\[a = g(\sin\theta - \mu_k\cos\theta)\]</div>
+<h2 id="surtunmeli-bagli-cisimler"><span class="bno">4.</span>Sürtünmeli bağlı cisimler</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Sürtünmeli masa</div>
+<p>Önceki bölümdeki masa üstü makara sisteminde ($m_1 = 4.0$ kg masada, $m_2 = 1.0$ kg asılı) masa ile blok arasında $\mu_k = 0.20$ olsun. Sistemin ivmesi nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$m_1$ için: $T - \mu_k m_1 g = m_1 a$. $m_2$ için: $m_2 g - T = m_2 a$. Toplayınca:</p>
+<div class="formul">\[a = \frac{m_2 - \mu_k m_1}{m_1 + m_2}\,g = \frac{1.0 - 0.80}{5.0}(10) = 0.40\ \text{m/s}^2\]</div>
+<p>Sürtünme ivmeyi 2.0'dan 0.40 m/s²'ye indirdi. $m_2 &lt; \mu_s m_1$ olsaydı sistem hiç harekete geçmezdi.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir blok 25°'lik eğimde kaymaya başlıyor. $\mu_s$ nedir?</li><li>10 kg'lık bir kutuya 50 N'luk kuvvet yatayın 30° üstünden uygulanıyor. Normal kuvvet nedir?</li><li>Sürtünme kuvveti hareket yönünde olabilir mi?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\mu_s = \tan25° = 0.47$.</li><li>Kuvvetin düşey bileşeni $50\sin30° = 25$ N yukarı. $N = mg - 25 = 100 - 25 = 75$ N.</li><li>Evet. Yürürken ayağın yere geriye doğru kuvvet uygular; statik sürtünme seni ileri iter. Kamyon kasasındaki kutuyu da statik sürtünme kamyonla birlikte ileri hızlandırır.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 5</div>
+<h1>Dairesel harekette Newton yasaları</h1><p class="oz">Merkezcil kuvvet ayrı bir kuvvet değildir: düz ve eğimli viraj, düşey çember ve konik sarkaç.</p>
+<div class="metin"><h2 id="merkezcil-kuvvet"><span class="bno">1.</span>Merkezcil kuvvet</h2>
+<p>Ünite 3'te düzgün dairesel harekette ivmenin merkeze doğru ve $v^2/r$ büyüklüğünde olduğunu gördük. İkinci yasaya göre bu ivmeyi bir <strong>net kuvvet</strong> sağlamalıdır:</p>
+<div class="formul">\[\sum F_r = m\frac{v^2}{r} \quad \text{(merkeze doğru)}\]</div>
+<div class="dikkat"><div class="kutu-bas">Merkezcil kuvvet yeni bir kuvvet değildir</div>
+<p>SCD'ye "merkezcil kuvvet" diye ayrı bir ok çizilmez. Merkezcil kuvvet, var olan kuvvetlerin (gerilme, sürtünme, normal, çekim) merkeze doğru bileşenlerinin <strong>toplamının adıdır</strong>. İpi kesilen taş merkezden uzaklaşmaz, o anki hız yönünde, teğet olarak düz gider.</p>
+</div>
+<h2 id="duz-virajda-araba"><span class="bno">2.</span>Düz virajda araba</h2>
+<p>Yatay virajda arabayı merkeze doğru çeken tek kuvvet lastiklerle yol arasındaki <strong>statik sürtünmedir</strong> (tekerlek yana kaymadığı için statik). En büyük güvenli hız, sürtünmenin sınır değerine ulaştığı hızdır:</p>
+<div class="formul">\[\mu_s mg = m\frac{v_{\text{maks}}^2}{r} \ \Rightarrow\ v_{\text{maks}} = \sqrt{\mu_s g r}\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Güvenli viraj hızı</div>
+<p>Yarıçapı 50 m olan düz bir virajda $\mu_s = 0.60$. En büyük güvenli hız nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[v_{\text{maks}} = \sqrt{0.60(10)(50)} = \sqrt{300} = 17.3\ \text{m/s} \approx 62\ \text{km/sa}\]</div>
+<p>Kütleye bağlı değil: kamyon ve bisiklet için aynı. Buzlu yolda $\mu_s = 0.1$ olursa hız $\sqrt{50} = 7.1$ m/s'ye iner.</p>
+</div>
+</div>
+<h2 id="egimli-viraj"><span class="bno">3.</span>Eğimli viraj</h2>
+<p>Viraj $\theta$ açısıyla içe doğru eğimli yapılırsa normal kuvvetin yatay bileşeni de merkeze doğrudur. Sürtünme hiç gerekmeyecek <strong>tasarım hızı</strong> için:</p>
+<div class="formul">\[N\cos\theta = mg, \qquad N\sin\theta = m\frac{v^2}{r} \ \Rightarrow\ \tan\theta = \frac{v^2}{rg}\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Eğim açısı</div>
+<p>100 m yarıçaplı bir viraj, 20 m/s (72 km/sa) hızla giden araçların sürtünmesiz dönebileceği şekilde eğimlendirilecek. Açı ne olmalı?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[\tan\theta = \frac{20^2}{100(10)} = 0.40 \ \Rightarrow\ \theta = 21.8°\]</div>
+</div>
+</div>
+<h2 id="dusey-cember"><span class="bno">4.</span>Düşey çember</h2>
+<p>İpin ucunda düşey çember çizen bir kova (ya da lunapark trenindeki bir vagon) için gerilme çemberin farklı noktalarında farklıdır.</p>
+<p><strong>En üst noktada</strong> gerilme ve ağırlık ikisi de aşağı, yani merkeze doğrudur:</p>
+<div class="formul">\[T_{\text{üst}} + mg = m\frac{v^2}{r}\]</div>
+<p><strong>En alt noktada</strong> gerilme yukarı (merkeze doğru), ağırlık aşağıdır:</p>
+<div class="formul">\[T_{\text{alt}} - mg = m\frac{v^2}{r}\]</div>
+<p>İp gevşememesi için üstte $T \ge 0$ olmalı. Bu, en üstteki <strong>en küçük hızı</strong> verir:</p>
+<div class="formul">\[v_{\text{min, üst}} = \sqrt{g r}\]</div>
+<p>Bu hızda kovadaki su dökülmez: su da kova da tam $g$ ivmesiyle "düşer", su kovanın dibine bastırmaz ama ayrılmaz da.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Kova</div>
+<p>1.0 m uzunluğundaki ipin ucunda 2.0 kg'lık bir kova düşey çemberde döndürülüyor. (a) Su dökülmemesi için en üstteki en küçük hız nedir? (b) Kova en altta 6.0 m/s ile geçerken ipteki gerilme nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $v_{\text{min}} = \sqrt{10(1.0)} = 3.2$ m/s.</p>
+<p>(b) $T = mg + mv^2/r = 2.0(10) + 2.0(36)/1.0 = 20 + 72 = 92$ N. Gerilme, kovanın ağırlığının 4.6 katıdır.</p>
+</div>
+</div>
+<h2 id="konik-sarkac"><span class="bno">5.</span>Konik sarkaç</h2>
+<p>$L$ uzunluğundaki ipin ucundaki cisim, ip düşeyle $\theta$ açısı yapacak biçimde yatay bir çemberde dönüyor olsun. Yarıçap $r = L\sin\theta$.</p>
+<div class="formul">\[T\cos\theta = mg, \qquad T\sin\theta = m\frac{v^2}{r} \ \Rightarrow\ v = \sqrt{r g\tan\theta}\]</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir otomobil tümsek bir köprünün tepesinden (eğrilik yarıçapı 40 m) geçerken hangi hızda tekerlekleri yerden kesilir?</li><li>Düz virajda araç kaymaya başlarsa hangi yöne gider?</li><li>Düşey çemberin en altında ipteki gerilme neden ağırlıktan büyüktür?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Tepede $mg - N = mv^2/r$; $N = 0$ için $v = \sqrt{gr} = \sqrt{400} = 20$ m/s.</li><li>Sürtünme yetersiz kaldığı için gereken merkezcil kuvvet sağlanamaz; araç virajın dışına doğru, daha büyük yarıçaplı bir yola kayar.</li><li>Net kuvvet yukarı (merkeze) doğru $mv^2/r$ olmalı: $T = mg + mv^2/r &gt; mg$.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 6</div>
+<h1>Kitap testi (Bölüm 4)</h1><p class="oz">Karaoğlu, Bölüm 4 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler (g = 10 m/s²).</p>
+<div class="metin"><h2 id="nasil-kullanilir"><span class="bno">1.</span>Nasıl kullanılır</h2>
+<p>Numaralar kitaptakiyle aynıdır. Kavram sorularında kitabın beklediği cevabı verip gerekirse inceliği ayrıca not ettim.</p></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li><strong>1.</strong> Bisiklet ile kamyon kafa kafaya çarpışıyor. Hangisi yanlıştır? (a) Bisiklet üzerindeki kuvvet daha büyük (b) Kamyon üzerindeki kuvvet daha büyük (c) Kuvvetler eşit (d) Hepsi</li><li><strong>2.</strong> Düşen topu zeminden tekrar yükselten kuvvet?</li><li><strong>3.</strong> Hangisi yanlıştır? (a) Duran arabada net kuvvet sıfır (b) Sabit hızlı arabada net kuvvet sıfır (c) Hızlanan arabanın ivmesi sıfır (d) Sabit hızlı arabanın ivmesi sıfır</li><li><strong>4.</strong> Fren yapan arabayı durduran kuvvet?</li><li><strong>5.</strong> Eğik atışta maksimum yükseklikte hangisi doğru?</li><li><strong>6.</strong> Sürtünme 6 N; 2 kg cisim yatay 8 N ile çekiliyor. İvme?</li><li><strong>7.</strong> Penceresiz trende yerdeki top ileri yuvarlanmaya başlıyor. Hangileri olabilir? I. Tren yavaşlıyor II. Hızlanıyor III. Yokuş yukarı IV. Yokuş aşağı</li><li><strong>8.</strong> Halat çekmede kim kazanır?</li><li><strong>9.</strong> Newton yasaları hangi gözlemciler için geçerli değil?</li><li><strong>10.</strong> Serbest düşen asansörün tavanından kopan vida, asansördeki gözlemciye göre?</li><li><strong>11.</strong> Hangileri yanlış? I. Uzayda kütle sıfır II. Uzayda ağırlık sıfır III. Ay'da kütle küçük IV. Ay'da ağırlık küçük</li><li><strong>12.</strong> 1 kg cisim dikey yukarı 4 m/s² ile yükseliyor. $F$?</li><li><strong>13.</strong> Asansörde bırakılan çanta düşmüyor. Hangileri olabilir? I. Serbest düşme II. Sabit hızla iniyor III. Aşağı $g$ ile hızlanıyor IV. Yukarı $g$ ile hızlanıyor</li><li><strong>14.</strong> Sürtünme kuvveti için hangisi doğru? (a) Her zaman harekete zıt (b) Her zaman $mg$ ile orantılı (c) Her zaman $N$ ile orantılı (d) Her zaman yüzeye dik</li><li><strong>15.</strong> Sürtünmesiz düzlemde dönen topun ipi kopunca?</li><li><strong>16.</strong> 10 kg, $r = 2$ m, $v = 3$ m/s. Merkezcil kuvvet?</li><li><strong>17.</strong> Otomobilin virajda dönmesini sağlayanlar? I. Sürtünme II. Kütle III. Hız IV. Normal tepki kuvveti</li><li><strong>18.</strong> $r$ yarıçaplı virajda en çok $v$; $2r$'de?</li><li><strong>19.</strong> A: $m$, $r$, $v$; B: $2m$, $2r$, $2v$. $F_B/F_A$?</li><li><strong>20.</strong> $r$ uzunluğunda ipte 10 m/s'de kopuyor. Aynı ip $4r$ uzunluğunda?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li><strong>(a) ve (b) yanlıştır, (c) doğrudur.</strong> Etki–tepki kuvvetleri eşit büyüklükte, zıt yönlüdür. Bisikletin <em>ivmesi</em> büyüktür, kuvveti değil. Tek seçenek istenirse soru büyük olasılıkla "hangisi doğrudur" olacaktı: (c).</li><li><strong>(d) Normal tepki kuvveti.</strong></li><li><strong>(c).</strong></li><li><strong>(b) Sürtünme kuvveti</strong> (yolun tekerleklere uyguladığı).</li><li><strong>(c) Taş üzerinde yerçekimi ivmesi vardır.</strong> Kuvvet sıfır değildir ($mg$), yatay kuvvet yoktur.</li><li><strong>(a) 1 m/s².</strong> $(8 - 6)/2$.</li><li><strong>(b) I ve IV.</strong> Tren yavaşlarken top eylemsizlikle ileri gider; yokuş aşağıda yerçekimi bileşeni topu ileri yuvarlar.</li><li><strong>(c) Yerde sürtünme kuvveti büyük olan.</strong> İp iki kişiye eşit kuvvet uygular; farkı yerin sürtünme kuvveti yaratır.</li><li><strong>(c) İvmeli gözlemciler.</strong></li><li><strong>(c) Havada asılı durur.</strong> Vida ve asansör aynı $g$ ivmesiyle düşer.</li><li><strong>(c) I ve III.</strong> Kütle her yerde aynıdır. Gök cisimlerinden uzakta ağırlık sıfıra yaklaşır; Ay'da ağırlık küçüktür.</li><li><strong>(c) 14 N.</strong> $F - mg = ma \Rightarrow F = 1(10 + 4)$.</li><li><strong>(b) I ve III</strong> (ikisi aynı durumdur).</li><li><strong>(a)</strong>, kitabın beklediği cevap budur: sürtünme yüzeylerin <em>bağıl</em> hareketine ya da hareket eğilimine zıttır. (c) yalnız kinetik sürtünme ve en büyük statik sürtünme için doğrudur; statik sürtünme 0 ile $\mu_sN$ arasında herhangi bir değer alabilir. (d) yanlıştır: sürtünme yüzeye paraleldir.</li><li><strong>(c) Doğru boyunca gider</strong> (koptuğu andaki hız yönünde, teğet).</li><li><strong>(d) 45 N.</strong> $10 \cdot 9/2$.</li><li><strong>(d) I ve IV.</strong> Düz virajda sürtünme, eğimli virajda normal kuvvetin yatay bileşeni merkezcil kuvveti sağlar.</li><li><strong>(b) $\sqrt2\,v$.</strong> $v_{\max} = \sqrt{\mu g r}$.</li><li><strong>(d) 4.</strong> $F_B = 2m(4v^2)/2r = 4mv^2/r$.</li><li><strong>(b) 20 m/s.</strong> Kopma gerilmesi aynı: $v^2/r$ sabit, $v \propto \sqrt r$.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 7</div>
+<h1>Kitap problemleri (Bölüm 4) çözümleri</h1><p class="oz">Karaoğlu, Bölüm 4 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.</p>
+<div class="metin"><h2 id="4-3-newton-yasalari-uygulamalari"><span class="bno">1.</span>4.3 Newton yasaları uygulamaları</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Problem 4.1 · Asansörde terazi</div>
+<p>50 kg çocuk. Asansör (a) yukarı (b) aşağı yönde 2 m/s² ile hızlanıyor. Terazi? [Kitap: 600 N; 400 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $N - mg = ma \Rightarrow N = 50(10 + 2) = 600$ N. (b) $mg - N = ma \Rightarrow N = 50(10 - 2) = 400$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Problem 4.2 · İki kuvvet ve sürtünme</div>
+<p>$m = 1$ kg; $F_1 = 40$ N yatay itiyor, $F_2 = 20$ N yatayla 60° açıyla bloğa yukarıdan, geriye doğru bastırıyor; $\mu = 0.2$. İvme? [Kitap: 2.5 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$F_2$'nin bileşenleri: geriye $20\cos60° = 10$ N, aşağı $20\sin60° = 17.3$ N.</p>
+<div class="formul">\[N = mg + 17.3 = 27.3\ \text{N}, \qquad f = 0.2(27.3) = 5.5\ \text{N}\]</div>
+<div class="formul">\[a = \frac{40 - 10 - 5.5}{1} = 24.5\ \text{m/s}^2\]</div>
+<p><strong>Kitabın cevabı (2.5 m/s²) verilen sayılarla çıkmıyor.</strong> Yöntem: önce $N$'yi düşey denge ile bul, sonra yatayda $\sum F = ma$.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Problem 4.3 · Duvara bastırılan blok</div>
+<p>$m = 2$ kg; $F = 30$ N yatayın 53° altından (aşağıdan yukarı doğru) duvara bastırıyor; $\mu = 0.2$. Hareket yönü ve ivme? [Kitap: yukarı, 0.2 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Duvara dik bileşen $30\cos53° = 18$ N, yani $N = 18$ N ve $f_{\max} = 3.6$ N. Yukarı bileşen $30\sin53° = 24$ N.</p>
+<p>Sürtünmesiz net yukarı kuvvet: $24 - 20 = 4$ N, sürtünmeyi (3.6 N) yener: blok <strong>yukarı</strong> gider.</p>
+<div class="formul">\[a = \frac{24 - 20 - 3.6}{2} = 0.2\ \text{m/s}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Problem 4.4 · Masa ve sarkan kütle</div>
+<p>$m_1 = 1$ kg sarkıyor, $m_2 = 2$ kg masada, $\mu = 0.3$. $a$, $T$? [Kitap: 1.3 m/s²; 8.7 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[a = \frac{m_1g - \mu m_2g}{m_1 + m_2} = \frac{10 - 6}{3} = 1.33\ \text{m/s}^2, \qquad T = m_1(g - a) = 8.67\ \text{N}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Problem 4.5 · Üst üste bloklar ve makara</div>
+<p>Üstte $m_1 = 1$ kg, altta $m_2 = 2$ kg; duvardaki makaradan geçen iple bağlı. Alttaki $F = 25$ N ile çekiliyor; yüzeyler sürtünmesiz. $a$, $T$? [Kitap: 3 m/s²; 18 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Alttaki sağa giderken üstteki sola, aynı ivmeyle gider. Üst: $T = m_1a$. Alt: $F - T = m_2a$.</p>
+<div class="formul">\[a = \frac{F}{m_1 + m_2} = \frac{25}{3} = 8.3\ \text{m/s}^2, \qquad T = 8.3\ \text{N}\]</div>
+<p><strong>Kitabın cevabı (3 m/s², 18 N) tutarsızdır</strong>: alt blok için $25 - 18 = 7 \neq 2(3)$. Sürtünme verilmemiştir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 6 · Problem 4.6 · İki eğik düzlem</div>
+<p>$m_1 = 1$ kg 53°'lik, $m_2 = 2$ kg 37°'lik yüzeyde; $\mu = 0.1$. (a) Yön (b) $a$, $T$? [Kitap: $m_2$ aşağı; 0.6 m/s²; 8 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Eğim bileşenleri: $m_2g\sin37° = 12$ N, $m_1g\sin53° = 8$ N. Büyük olan kazanır: $m_2$ aşağı iner.</p>
+<p>Sürtünmeler: $0.1(10)(0.6) = 0.6$ N ve $0.1(20)(0.8) = 1.6$ N.</p>
+<div class="formul">\[a = \frac{12 - 8 - 0.6 - 1.6}{3} = 0.6\ \text{m/s}^2\]</div>
+<p>$m_1$ için: $T - 8 - 0.6 = 1(0.6) \Rightarrow T = 9.2$ N. <strong>Kitaptaki 8 N hatalıdır</strong>: $T = 8$ N, $m_1$'i yukarı hızlandırmaya bile yetmez.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 7 · Problem 4.7 · Üç blok</div>
+<p>$m_1 = m_2 = m_3 = 1$ kg; $m_1$ sarkıyor, $m_2$ 37°'lik eğimde, $m_3$ yatayda; sürtünme yok. $a$, $T_1$, $T_2$? [Kitap: 1.7 m/s²; 8.3 N; 1.7 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Sürücü kuvvet: $m_1g - m_2g\sin37° = 10 - 6 = 4$ N.</p>
+<div class="formul">\[a = \frac{4}{3} = 1.33\ \text{m/s}^2, \quad T_1 = m_1(g - a) = 8.67\ \text{N}, \quad T_2 = m_3a = 1.33\ \text{N}\]</div>
+<p><strong>Kitabın cevapları eğim 30° alınarak bulunmuş</strong> ($10 - 5 = 5$ N, $a = 1.67$). 37° ile doğru sonuçlar yukarıdakilerdir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 8 · Problem 4.8 · Üç blok yatayda</div>
+<p>$m_1 = 1$, $m_2 = 2$, $m_3 = 3$ kg; $F = 12$ N. [Kitap: 2 m/s²; 10 N; 6 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$a = 12/6 = 2$ m/s². $T_1$ arkadaki iki bloğu çeker: $(2 + 3)(2) = 10$ N. $T_2 = 3(2) = 6$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 9 · Problem 4.9 · Duvara bağlı üst blok</div>
+<p>Üstte $m_1 = 1$ kg duvara bağlı; altta $m_2 = 3$ kg, $F = 30$ N; her yüzeyde $\mu = 0.4$. [Kitap: 3.3 m/s²; 4 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Üst blok durur: $T = \mu m_1g = 4$ N. Alt blok, üstten 4 N ve yerden $0.4(40) = 16$ N sürtünme alır:</p>
+<div class="formul">\[a = \frac{30 - 4 - 16}{3} = 3.3\ \text{m/s}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 10 · Problem 4.10 · Hareketli makara</div>
+<p>Duvara bağlı ip makaradan dolanıp $m_1 = 1$ kg'a gidiyor; makara $m_2 = 4$ kg'a bağlı, $F = 20$ N; sürtünme yok. [Kitap: $a_1 = 2.5$, $a_2 = 5$ m/s², $T = 10$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$m_2$ $x$ kadar giderse makara da $x$ gider ve $m_1$ $2x$ gider: $a_1 = 2a_2$. İpteki gerilme $T$ ise makarayı $2T$ çeker.</p>
+<p>$m_1$: $T = 1 \cdot a_1 = 2a_2$. $m_2$: $20 - 2T = 4a_2 \Rightarrow 20 - 4a_2 = 4a_2$.</p>
+<div class="formul">\[a_2 = 2.5\ \text{m/s}^2, \quad a_1 = 5\ \text{m/s}^2, \quad T = 5\ \text{N}, \quad 2T = 10\ \text{N}\]</div>
+<p>Kitapta ivmelerin indisleri yer değiştirmiş: <strong>iki kat hızlanan $m_1$'dir.</strong> 10 N makara–$m_2$ ipindeki gerilmedir; $m_1$'in ipinde 5 N vardır.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 11 · Problem 4.11 · Eğik düzlemde yukarı fırlatma</div>
+<p>37°, $v_0 = 8$ m/s, $\mu = 0.3$. İvme ve yol? [Kitap: 8.4 m/s²; 3.8 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Çıkarken yerçekimi bileşeni ve sürtünme ikisi de aşağı yönlü:</p>
+<div class="formul">\[a = g(\sin37° + \mu\cos37°) = 10(0.6 + 0.24) = 8.4\ \text{m/s}^2, \qquad d = \frac{v_0^2}{2a} = \frac{64}{16.8} = 3.8\ \text{m}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 12 · Problem 4.12 · Farklı sürtünmeli iki blok</div>
+<p>53°; aşağıda $m_1 = 1$ kg ($\mu_1 = 0.1$), yukarıda $m_2 = 2$ kg ($\mu_2 = 0.2$), iple bağlı. [Kitap: 7 m/s²; 0.4 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Tek başlarına: $a_1 = 10(0.8 - 0.06) = 7.4$, $a_2 = 10(0.8 - 0.12) = 6.8$ m/s². Aşağıdaki daha hızlı olduğundan ip gerilir, birlikte hareket ederler:</p>
+<div class="formul">\[a = \frac{24 - 0.6 - 2.4}{3} = 7\ \text{m/s}^2, \qquad m_1:\ 8 - 0.6 - T = 7 \Rightarrow T = 0.4\ \text{N}\]</div>
+</div>
+</div>
+<h2 id="4-4-dairesel-hareket"><span class="bno">2.</span>4.4 Dairesel hareket</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 13 · Problem 4.13 · Düz viraj</div>
+<p>$r = 200$ m, $\mu = 0.8$. [Kitap: 40 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\mu mg = mv^2/r \Rightarrow v = \sqrt{\mu gr} = \sqrt{1600} = 40$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 14 · Problem 4.14 · Kuvvet oranı</div>
+<p>A: $m$, $r$, $v$; B: $5m$, $3r$, $2v$. $F_B/F_A$? [Kitap: 6.7]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\dfrac{F_B}{F_A} = \dfrac{5 \cdot 4}{3} = 6.7$.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 15 · Problem 4.15 · Düşey çember</div>
+<p>$r = 40$ m. Tepede en küçük hız? [Kitap: 20 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Tepede $N = 0$ sınırı: $mg = mv^2/r \Rightarrow v = \sqrt{gr} = 20$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 16 · Problem 4.16 · Sarkaçta gerilme</div>
+<p>$L = 3$ m, $m = 2$ kg; ip düşeyle 60° iken $v = 10$ m/s. $T$? [Kitap: 77 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>İp doğrultusunda (merkeze doğru): $T - mg\cos60° = mv^2/L$.</p>
+<div class="formul">\[T = 10 + \frac{2(100)}{3} = 76.7\ \text{N}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 17 · Problem 4.17 · Konik sarkaç</div>
+<p>$L = 8$ m, $m = 1$ kg, düşeyle 53°. $T$ ve $v$? [Kitap: 16.7 N; 9.2 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Düşey: $T\cos53° = mg \Rightarrow T = 10/0.6 = 16.7$ N. Yarıçap $r = 8\sin53° = 6.4$ m.</p>
+<p>Yatay: $T\sin53° = mv^2/r \Rightarrow \tan53° = v^2/(rg) \Rightarrow v^2 = 6.4(10)(4/3) = 85.3$, $v = 9.2$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 18 · Problem 4.18 · İki ipli dönen kütle</div>
+<p>İki ip $L = 5$ m, uçları düşey eksende 8 m aralıklı; $m = 4$ kg, $v = 6$ m/s. [Kitap: 65 N; 15 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Geometri: yarı aralık 4 m, yarıçap $r = 3$ m; ipin düşeyle açısı için $\cos = 4/5$, $\sin = 3/5$.</p>
+<p>Yatay (merkeze): $(T_1 + T_2)\tfrac35 = \dfrac{4(36)}{3} = 48 \Rightarrow T_1 + T_2 = 80$.</p>
+<p>Düşey: $(T_1 - T_2)\tfrac45 = 40 \Rightarrow T_1 - T_2 = 50$. Sonuç: $T_1 = 65$ N (üst ip), $T_2 = 15$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 19 · Problem 4.19 · Zincirli dönme dolap</div>
+<p>Kol 3 m, zincir 5 m, düşeyle 37°, $m = 50$ kg. $v$, $T$? [Kitap: 6.7 m/s; 625 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$r = 3 + 5\sin37° = 6$ m. Düşey: $T\cos37° = mg \Rightarrow T = 500/0.8 = 625$ N.</p>
+<p>Yatay: $\tan37° = v^2/(rg) \Rightarrow v^2 = 0.75(6)(10) = 45$, $v = 6.7$ m/s.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 20 · Problem 4.20 · Masadaki delik</div>
+<p>$m = 2$ kg, $r = 0.6$ m döner; ipin ucunda $M = 3$ kg dengede. $v$? [Kitap: 3 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$T = Mg = 30$ N merkezcil kuvvettir: $30 = 2v^2/0.6 \Rightarrow v^2 = 9$, $v = 3$ m/s.</p>
+</div>
+</div></div>
+
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 4 · Bölüm 8</div>
+<h1>Ünite özeti ve sınav tipi sorular</h1><p class="oz">Newton yasalarının özeti, çözüm stratejisi ve sınavda sık çıkan bileşik problemler.</p>
+<div class="metin"><h2 id="formul-ozeti"><span class="bno">1.</span>Formül özeti</h2>
+<div class="tablo"><table><thead><tr><th>Konu</th><th>Bağıntı</th></tr></thead><tbody><tr><td>İkinci yasa</td><td>$\sum\vec F = m\vec a$; bileşenlerle $\sum F_x = ma_x$, $\sum F_y = ma_y$</td></tr><tr><td>Üçüncü yasa</td><td>$\vec F_{12} = -\vec F_{21}$ (farklı cisimlere etki eder)</td></tr><tr><td>Ağırlık</td><td>$F_g = mg$</td></tr><tr><td>Eğik düzlem (sürtünmesiz)</td><td>$a = g\sin\theta$, $N = mg\cos\theta$</td></tr><tr><td>Statik sürtünme</td><td>$f_s \le \mu_s N$; kaymaya başlama $\tan\theta_c = \mu_s$</td></tr><tr><td>Kinetik sürtünme</td><td>$f_k = \mu_k N$</td></tr><tr><td>Atwood</td><td>$a = \dfrac{m_2 - m_1}{m_1 + m_2}g$, $T = \dfrac{2m_1m_2}{m_1+m_2}g$</td></tr><tr><td>Dairesel dinamik</td><td>$\sum F_r = mv^2/r$</td></tr><tr><td>Düz viraj</td><td>$v_{\text{maks}} = \sqrt{\mu_s g r}$</td></tr><tr><td>Eğimli viraj</td><td>$\tan\theta = v^2/(rg)$</td></tr></tbody></table></div>
+<h2 id="cozum-stratejisi"><span class="bno">2.</span>Çözüm stratejisi</h2>
+<ol><li>Her cisim için ayrı <strong>serbest cisim diyagramı</strong> çiz.</li><li>Eksenleri ivme yönünde seç (eğik düzlemde düzleme paralel).</li><li>Her cisim ve her eksen için $\sum F = ma$ yaz.</li><li>Bağlantı koşullarını ekle (aynı ip → aynı $T$ ve aynı $|a|$).</li><li>Bilinmeyen sayısı kadar denklem olduğunu kontrol et, çöz.</li><li>Sonucu sınır durumlarla sına ($\theta \to 0$, $m_1 = m_2$, $\mu \to 0$).</li></ol>
+<h2 id="sinav-tipi-sorular"><span class="bno">3.</span>Sınav tipi sorular</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Eğik düzlem ve asılı kütle</div>
+<p>30° eğimli düzlemdeki $m_1 = 5.0$ kg'lık blok, düzlemin tepesindeki makaradan geçen iple asılı $m_2 = 4.0$ kg'lık kütleye bağlı. Düzlem ile blok arasında $\mu_k = 0.20$. Sistem $m_2$ inecek şekilde hareket ediyor. İvme ve gerilme nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$m_1$ düzlem boyunca yukarı gider; ona etki eden: $T$ (yukarı), $m_1g\sin30° = 25$ N (aşağı), $f_k = 0.20 \times m_1g\cos30° = 0.20 \times 43.3 = 8.7$ N (aşağı, hareketin tersine).</p>
+<div class="formul">\[m_1:\ T - 25 - 8.7 = 5.0a, \qquad m_2:\ 40 - T = 4.0a\]</div>
+<p>Toplayınca: $40 - 33.7 = 9.0a \Rightarrow a = 0.70$ m/s².</p>
+<p>$T = 40 - 4.0(0.70) = 37.2$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Kamyondaki kutu</div>
+<p>Bir kamyonun kasasında duran kutu ile kasa arasında $\mu_s = 0.40$. Kutunun kaymaması için kamyonun en büyük ivmesi ne olabilir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kutuyu kamyonla birlikte ivmelendiren tek yatay kuvvet statik sürtünmedir: $f_s = ma \le \mu_s mg$.</p>
+<div class="formul">\[a_{\text{maks}} = \mu_s g = 0.40(10) = 4.0\ \text{m/s}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Döner silindir</div>
+<p>Lunaparktaki döner silindirde (yarıçap 3.0 m) insanlar duvara yaslanıyor, sonra taban aşağı iniyor. $\mu_s = 0.40$ ise insanların düşmemesi için en az kaç tur/dakika gerekir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Duvarın normal kuvveti merkezcil kuvveti sağlar: $N = mv^2/r$. Sürtünme ağırlığı taşır: $mg \le \mu_s N = \mu_s mv^2/r$.</p>
+<div class="formul">\[v_{\text{min}} = \sqrt{\frac{gr}{\mu_s}} = \sqrt{\frac{10(3.0)}{0.40}} = 8.7\ \text{m/s}\]</div>
+<p>$T = 2\pi r/v = 2.2$ s, yani dakikada $60/2.2 \approx 28$ tur.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir asansörün ipindeki gerilme 12 000 N, asansörün kütlesi 1000 kg. İvmesi nedir?</li><li>Bir blok sürtünmeli eğik düzlemde sabit hızla aşağı kayıyor. Net kuvvet nedir?</li><li>0.50 kg'lık bir taş 0.80 m'lik ipin ucunda yatay çemberde 4.0 m/s ile döndürülüyor (yerçekimini ihmal et). İpteki gerilme nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$a = (12\,000 - 10\,000)/1000 = 2.0$ m/s², yukarı.</li><li>Sıfır (sabit hız). Bu durumda $\mu_k = \tan\theta$.</li><li>$T = mv^2/r = 0.50(16)/0.80 = 10$ N.</li></ol></div></section>
+</section>
+<footer class="alt">Kişisel çalışma notu · Akdeniz Üniversitesi Kimya Bölümü Fizik 1 dersi için · Bölüm sırası ve sorular Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> (Bölüm 1–9) esas alınarak hazırlandı · g = 10 m/s² · Hoca onayından geçmemiştir.</footer>
+</body></html>
