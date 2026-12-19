@@ -1,0 +1,538 @@
+@unite İş ve enerji
+@ozet Karaoğlu, Bölüm 5 · İş, kinetik enerji ve iş–enerji teoremi; yay kuvveti; güç; potansiyel enerji ve mekanik enerjinin korunumu; sürtünmeli sistemler ve enerji diyagramları; kütle çekim potansiyel enerjisi ve kurtulma hızı.
+
+=== sabit-kuvvet-isi | Sabit kuvvetin yaptığı iş | 14
+> İşin fizikteki tanımı, skaler çarpımla ifadesi, pozitif, negatif ve sıfır iş, net iş.
+
+## Enerji yaklaşımı neden gerekli
+
+Newton yasaları her mekanik problemi çözebilir, ama kuvvet konumla değişiyorsa ya da yol karmaşıksa ivmeyi adım adım izlemek çok zorlaşır. **Enerji yaklaşımı** başlangıç ve bitiş durumlarını, aradaki ayrıntıya girmeden ilişkilendirir. Bunun ilk kavramı **iştir**.
+
+## İşin tanımı
+
+Bir cisme etki eden sabit $\vec F$ kuvvetinin, cisim $\Delta\vec r$ kadar yer değiştirirken yaptığı iş:
+
+$$ W = F\,\Delta r\cos\theta = \vec F\cdot\Delta\vec r $$
+
+$\theta$, kuvvet ile yer değiştirme arasındaki açıdır. İş **skalerdir**; birimi joule'dür: $1\ \text{J} = 1\ \text{N·m}$.
+
+@cizim is-acili-kuvvet | Yatayla $\theta$ açısı yapan $\vec F$ kuvvetiyle çekilen blok $d$ kadar ilerliyor. İş yapan, kuvvetin yer değiştirme doğrultusundaki bileşeni $F\cos\theta$'dır; düşey bileşen iş yapmaz.
+
+Fizikteki iş, günlük dildeki "yorulmak"tan farklıdır. Ağır bir valizi hiç kıpırdatmadan tutan kişi yorulur ama valize **iş yapmaz** ($\Delta r = 0$). Valizi yatay olarak taşırken de taşıyan kuvvet (yukarı) yer değiştirmeye (yatay) dik olduğu için iş sıfırdır.
+
+## İşin işareti
+
+| Açı | İş | Örnek |
+|---|---|---|
+| $0 \le \theta < 90°$ | pozitif | çekilen kızakta çekme kuvveti |
+| $\theta = 90°$ | sıfır | yatay harekette normal kuvvet, ağırlık; dairesel harekette merkezcil kuvvet |
+| $90° < \theta \le 180°$ | negatif | kinetik sürtünme, yukarı atılan topa yerçekimi |
+
+Pozitif iş cisme enerji aktarır, negatif iş cisimden enerji alır.
+
+@ornek Elektrikli süpürge
+Bir kişi elektrikli süpürgeyi, yatayla 30° açı yapan sapından 50 N kuvvetle iterek yatay olarak 3.0 m ilerletiyor. Kuvvetin yaptığı iş nedir? Normal kuvvet ve ağırlık ne kadar iş yapar?
+@cozum
+$$ W_F = F\,d\cos\theta = 50(3.0)\cos30° = 130\ \text{J} $$
+Normal kuvvet ve ağırlık düşeydir, yer değiştirme yataydır: $\theta = 90°$, ikisinin işi de sıfırdır.
+@son
+
+## Net iş
+
+Bir cisme birden fazla kuvvet etki ediyorsa **net iş**, her kuvvetin yaptığı işlerin cebirsel toplamıdır; bu, net kuvvetin yaptığı işe eşittir:
+
+$$ W_{\text{net}} = \sum W_i = \left(\sum\vec F\right)\cdot\Delta\vec r $$
+
+@ornek Kızak
+40 kg'lık bir kızak, yatayla 20° açı yapan iple 120 N kuvvetle 10 m çekiliyor. Kızakla kar arasında $\mu_k = 0.20$. Her kuvvetin işini ve net işi bul.
+@cozum
+İpin düşey bileşeni normal kuvveti azaltır: $N = mg - F\sin20° = 400 - 41.0 = 359$ N. Sürtünme $f_k = 0.20(359) = 71.8$ N.
+- Çekme: $W_F = 120(10)\cos20° = 1128$ J
+- Sürtünme: $W_f = 71.8(10)\cos180° = -718$ J
+- Ağırlık ve normal kuvvet: 0
+
+$W_{\text{net}} = 1128 - 718 = 410$ J. Bu enerji kızağın kinetik enerjisini artırır (3. bölüm).
+@son
+
+@soru 5 kg'lık bir kutu 2 m yukarı kaldırılıyor. Yerçekiminin yaptığı iş nedir? || Yerçekimi aşağı, yer değiştirme yukarı ($\theta = 180°$): $W = -mgh = -5(10)(2) = -100$ J.
+@soru Ay'ı yörüngesinde tutan çekim kuvveti iş yapar mı? || Dairesel yörüngede kuvvet her an hıza (yer değiştirmeye) diktir; iş yapmaz. Bu yüzden Ay'ın sürati sabittir.
+@soru $\vec F = (3\hat\imath + 4\hat\jmath)$ N kuvveti etki ederken cisim $\Delta\vec r = (2\hat\imath - \hat\jmath)$ m yer değiştiriyor. İş nedir? || $W = \vec F\cdot\Delta\vec r = 6 - 4 = 2$ J.
+
+=== degisken-kuvvet | Değişken kuvvetin işi ve yay kuvveti | 16
+> İş, kuvvet–konum grafiğinin altındaki alandır; Hooke yasası ve yayın yaptığı iş.
+
+## Kuvvet konumla değişirse
+
+Kuvvet yol boyunca değişiyorsa $W = F\Delta x$ kullanılamaz. Yol küçük parçalara bölünür, her parçada kuvvet sabit sayılır ve küçük işler toplanır. Parçalar sonsuz küçültülünce toplam integrale dönüşür:
+
+$$ W = \int_{x_i}^{x_s} F_x\,dx $$
+
+Grafikteki anlamı: **iş, $F$–$x$ grafiğinin altındaki alandır.**
+
+## Yay kuvveti: Hooke yasası
+
+Bir yay doğal uzunluğundan $x$ kadar gerilir ya da sıkıştırılırsa, uzama küçük olduğu sürece uyguladığı kuvvet:
+
+$$ F_y = -k\,x $$
+
+$k$, **yay sabitidir** (N/m); yayın sertliğini ölçer. Eksi işareti, yay kuvvetinin her zaman yayı doğal uzunluğuna döndürecek yönde olduğunu gösterir: gerilmiş yay çeker, sıkışmış yay iter. Bu tür kuvvete **geri getirici kuvvet** denir; Ünite 9'daki salınımların kaynağı budur.
+
+## Yayın yaptığı iş
+
+Yay $x_i$ konumundan $x_s$ konumuna giderken yay kuvvetinin yaptığı iş:
+
+$$ W_y = \int_{x_i}^{x_s}(-kx)\,dx = \tfrac12 k x_i^2 - \tfrac12 k x_s^2 $$
+
+Yayı denge konumundan ($x = 0$) $x_m$ kadar germek için dışarıdan uygulanan kuvvet ($F_{\text{uyg}} = +kx$) ise pozitif iş yapar:
+
+$$ W_{\text{uyg}} = \tfrac12 k x_m^2 $$
+
+@cizim yay-alan | Yayı yavaşça germek için gereken kuvvet uzamayla doğru orantılı artar. Yapılan iş, doğrunun altındaki üçgenin alanıdır: $\tfrac12 \cdot x_m \cdot kx_m$.
+
+@dikkat
+$\tfrac12 kx^2$ formülünde $x$, **doğal uzunluktan** ölçülen uzama ya da sıkışmadır, yayın toplam boyu değildir. Ayrıca iş uzamanın karesiyle artar: 2 cm germek 1 cm germekten 4 kat fazla iş ister.
+@son
+
+@ornek Yay sabitini ölçmek
+Düşey asılı bir yayın ucuna 0.55 kg'lık bir kütle asılınca yay 2.0 cm uzuyor. (a) Yay sabiti nedir? (b) Yayı doğal uzunluğundan 4.0 cm germek için ne kadar iş gerekir?
+@cozum
+(a) Dengede yay kuvveti ağırlığı dengeler: $kx = mg$.
+$$ k = \frac{0.55(10)}{0.020} = 275\ \text{N/m} $$
+(b)
+$$ W = \tfrac12 k x^2 = \tfrac12(275)(0.040)^2 = 0.22\ \text{J} $$
+@son
+
+@ornek Grafikten iş
+Bir cisme etki eden kuvvet $x = 0$ ile $4$ m arasında düzgün olarak 0'dan 6 N'a çıkıyor, $4$ ile $8$ m arasında 6 N sabit kalıyor. 0–8 m arasında yapılan iş nedir?
+@cozum
+Alanlar: üçgen $\tfrac12(4)(6) = 12$ J, dikdörtgen $4 \times 6 = 24$ J. Toplam $W = 36$ J.
+@son
+
+@soru $k = 400$ N/m olan bir yay 5 cm sıkıştırılmış. Yayın kuvveti ve depolanan enerji nedir? || $F = kx = 20$ N; $\tfrac12 kx^2 = \tfrac12(400)(0.05)^2 = 0.5$ J.
+@soru Bir yay 3 cm'den 6 cm uzamaya getiriliyor ($k = 200$ N/m). Dış kuvvetin işi nedir? || $\tfrac12(200)(0.06^2 - 0.03^2) = 100(0.0027) = 0.27$ J.
+@soru $F(x) = 3x^2$ (N) kuvvetinin $x = 0$'dan $x = 2$ m'ye kadar yaptığı iş nedir? || $W = \int_0^2 3x^2\,dx = x^3\big|_0^2 = 8$ J.
+
+=== is-enerji-teoremi | Kinetik enerji, iş–enerji teoremi ve güç | 18
+> Net iş kinetik enerjideki değişime eşittir; güç, iş yapma hızıdır.
+
+## Kinetik enerji
+
+Hareket eden bir cismin, hareketinden dolayı sahip olduğu enerjiye **kinetik enerji** denir:
+
+$$ K = \tfrac12 m v^2 $$
+
+Kinetik enerji skalerdir, hiçbir zaman negatif değildir ve hızın **karesiyle** artar: hız iki katına çıkınca kinetik enerji dört katına çıkar.
+
+## İş–enerji teoremi
+
+Sabit net kuvvet altında $v_s^2 = v_i^2 + 2a\Delta x$ bağıntısı $m/2$ ile çarpılırsa $\tfrac12 mv_s^2 - \tfrac12 mv_i^2 = ma\,\Delta x = F_{\text{net}}\Delta x$ çıkar. Sonuç değişken kuvvetler için de geçerlidir:
+
+$$ W_{\text{net}} = \Delta K = K_s - K_i $$
+
+@not İş–enerji teoremi
+Bir parçacık üzerine yapılan **net iş**, kinetik enerjisindeki değişime eşittir. Net iş pozitifse cisim hızlanır, negatifse yavaşlar, sıfırsa sürati değişmez.
+@son
+
+Teorem ivme ya da zaman sormaz; yalnızca kuvvetleri, yer değiştirmeyi ve hızları ilişkilendirir. Bu yüzden "hangi hızla", "ne kadar yol" sorularında Newton yasalarından çok daha kısadır.
+
+@ornek Çekilen blok
+6.0 kg'lık bir blok sürtünmesiz yatay zeminde durgun hâldeyken 12 N'luk yatay sabit kuvvetle 3.0 m çekiliyor. Son hızı nedir?
+@cozum
+Net iş yalnızca çekme kuvvetinin işidir: $W = 12(3.0) = 36$ J.
+$$ 36 = \tfrac12(6.0)v^2 - 0 \ \Rightarrow\ v = \sqrt{12} = 3.5\ \text{m/s} $$
+@son
+
+@ornek Önceki bölümdeki kızak
+1. bölümdeki kızak (40 kg) durgun hâlden başlıyorsa, 10 m sonraki hızı nedir? Net iş 410 J bulmuştuk.
+@cozum
+$$ 410 = \tfrac12(40)v^2 \ \Rightarrow\ v = \sqrt{20.5} = 4.5\ \text{m/s} $$
+@son
+
+## Güç
+
+Aynı iş farklı sürelerde yapılabilir: bir asansör ve merdiven aynı kişiyi aynı yüksekliğe çıkarır ama farklı hızda. **Güç**, iş yapma (enerji aktarma) hızıdır:
+
+$$ P_{\text{ort}} = \frac{W}{\Delta t}, \qquad P = \frac{dW}{dt} = \vec F\cdot\vec v $$
+
+Birimi watt'tır: $1\ \text{W} = 1\ \text{J/s}$. Sık kullanılan bir başka birim beygir gücüdür: $1\ \text{hp} = 746\ \text{W}$. Elektrik faturalarındaki **kilowatt-saat** (kWh) ise bir **enerji** birimidir: $1\ \text{kWh} = 3.6\times10^6$ J.
+
+@ornek Asansör motoru
+Yüküyle birlikte 1800 kg olan bir asansör, 4000 N'luk sabit sürtünmeye karşı 3.0 m/s sabit hızla yukarı çıkıyor. Motorun gücü nedir?
+@cozum
+Sabit hız: net kuvvet sıfır. Motorun kuvveti ağırlık ve sürtünmeyi dengeler:
+$$ F = mg + f = 1800(10) + 4000 = 22\,000\ \text{N} $$
+$$ P = Fv = 22\,000 \times 3.0 = 6.6\times10^4\ \text{W} = 66\ \text{kW} $$
+@son
+
+@soru 1000 kg'lık bir otomobilin hızı 10 m/s'den 20 m/s'ye çıkıyor. Net iş nedir? || $\Delta K = \tfrac12(1000)(400 - 100) = 150\,000$ J = 150 kJ.
+@soru Sürtünme 2.0 kg'lık bir diski 10 m/s'den durduruyor. Sürtünmenin işi nedir? || $W = \Delta K = 0 - \tfrac12(2)(100) = -100$ J.
+@soru 70 kg'lık biri 10 s'de 15 m yüksekliğe merdivenle çıkıyor. Ortalama gücü nedir? || $P = mgh/t = 70(10)(15)/10 = 1050$ W ≈ 1.4 hp.
+
+=== potansiyel-enerji | Potansiyel enerji ve mekanik enerjinin korunumu | 20
+> Korunumlu kuvvetler, çekim ve esneklik potansiyel enerjisi, mekanik enerjinin korunumu ve kuvvet ile potansiyel arasındaki ilişki.
+
+## Korunumlu kuvvetler
+
+Bir kuvvetin yaptığı iş yalnızca başlangıç ve bitiş noktalarına bağlı, izlenen yola bağlı değilse o kuvvete **korunumlu kuvvet** denir. Eşdeğer tanım: kapalı bir yol boyunca yaptığı iş sıfırdır.
+
+- **Korunumlu:** yerçekimi, yay kuvveti, elektrik kuvveti.
+- **Korunumsuz:** kinetik sürtünme, hava direnci, itme ve çekme kuvvetleri. Sürtünmenin işi yolun uzunluğuna bağlıdır: bir kutuyu A'dan B'ye dolambaçlı yoldan itmek daha çok enerji harcatır.
+
+Korunumlu bir kuvvet için **potansiyel enerji** $U$ tanımlanabilir; kuvvetin yaptığı iş potansiyel enerjideki azalmaya eşittir:
+
+$$ W_{\text{kor}} = -\Delta U = U_i - U_s $$
+
+## Çekim potansiyel enerjisi
+
+Yeryüzü yakınında $m$ kütleli bir cisim $h$ kadar yükseltilirse yerçekimi $-mgh$ iş yapar; potansiyel enerji $mgh$ artar:
+
+$$ U_g = m g y $$
+
+$y$, seçilen bir **referans seviyesinden** yüksekliktir. Referansı istediğin yere koyabilirsin (yer, masa, başlangıç noktası); fizikte önemli olan yalnızca $\Delta U$'dur ve referans seçimi onu değiştirmez.
+
+## Kütle çekim potansiyel enerjisi ve kurtulma hızı
+
+$mgy$ yalnızca yeryüzü yakınında geçerlidir. Dünya'dan çok uzaklaşan cisimler (uydular, roketler) için kitabın kullandığı genel ifade:
+
+$$ U = -\frac{G M m}{r} \qquad (r \to \infty \text{ iken } U = 0) $$
+
+$r$, Dünya'nın merkezinden uzaklıktır. $U$ hep negatiftir ve uzaklaştıkça artar (sıfıra yaklaşır). $U$, uzaklıkla **ters orantılıdır**; uzaklığın karesiyle ters orantılı olan kuvvettir ($F = GMm/r^2$).
+
+Bir cismi yüzeyden $h$ yüksekliğine çıkarmak için gereken enerji:
+
+$$ \Delta U = GMm\left(\frac{1}{R} - \frac{1}{R + h}\right) $$
+
+$h \ll R$ ise bu ifade $mgh$'ye indirgenir ($g = GM/R^2$).
+
+**Kurtulma hızı:** Cismin geri düşmemesi için sonsuzda hızının en az sıfır olması gerekir. Enerji korunumu:
+
+$$ \tfrac12 m v^2 - \frac{GMm}{R} = 0 \ \Rightarrow\ v_k = \sqrt{\frac{2GM}{R}} = 11.2\ \text{km/s (Dünya için)} $$
+
+Kurtulma hızı cismin kütlesine bağlı değildir.
+
+## Esneklik potansiyel enerjisi
+
+Doğal uzunluktan $x$ kadar gerilmiş ya da sıkıştırılmış yayda depolanan enerji:
+
+$$ U_y = \tfrac12 k x^2 $$
+
+## Mekanik enerjinin korunumu
+
+**Mekanik enerji**, kinetik ve potansiyel enerjinin toplamıdır: $E_{\text{mek}} = K + U$. Bir sistemde yalnızca korunumlu kuvvetler iş yapıyorsa iş–enerji teoremi $\Delta K = -\Delta U$ verir, yani:
+
+$$ K_i + U_i = K_s + U_s $$
+
+@not Mekanik enerjinin korunumu
+Sürtünme gibi korunumsuz kuvvetlerin iş yapmadığı yalıtılmış bir sistemde mekanik enerji sabittir. Kinetik enerji ile potansiyel enerji birbirine dönüşür ama toplamları değişmez.
+@son
+
+En önemli sonuçlardan biri: $h$ yüksekliğinden durgun hâlden düşen (ya da sürtünmesiz bir yoldan kayan) bir cismin hızı, **yolun şekline bağlı değildir**:
+
+$$ v = \sqrt{2gh} $$
+
+@ornek Lunapark treni
+Sürtünmesiz bir lunapark rayında vagon 20 m yükseklikten durgun hâlden başlıyor. 5.0 m yükseklikteki bir tepeden hangi hızla geçer?
+@cozum
+Kütle sadeleşir: $mg(20) = \tfrac12 mv^2 + mg(5.0)$.
+$$ v = \sqrt{2(10)(15)} = 17.3\ \text{m/s} $$
+Rayın şekli (virajlar, inişler) sonucu etkilemez; yalnızca yükseklik farkı önemlidir. Aynı soruyu Newton yasalarıyla çözmek, rayın her noktasındaki eğimi bilmeyi gerektirirdi.
+@son
+
+@ornek Yaylı tüfek
+Yay sabiti 600 N/m olan bir oyuncak tüfeğin yayı 10 cm sıkıştırılıp 50 g'lık bir bilye düşey yukarı fırlatılıyor. Bilye, yayın sıkıştırılmış konumundan itibaren en fazla ne kadar yükselir?
+@cozum
+Referans: sıkışmış konum. Başlangıçta yalnızca yay enerjisi, tepede yalnızca çekim enerjisi var (hız sıfır):
+$$ \tfrac12 k x^2 = m g h \ \Rightarrow\ h = \frac{\tfrac12(600)(0.10)^2}{0.050(10)} = \frac{3.0}{0.50} = 6.0\ \text{m} $$
+@son
+
+## Kuvvet ve potansiyel enerji
+
+Korunumlu kuvvet, potansiyel enerji fonksiyonunun eğiminden bulunur:
+
+$$ F_x = -\frac{dU}{dx} $$
+
+Kontrol: $U = \tfrac12 kx^2$ için $F = -kx$ (Hooke yasası); $U = mgy$ için $F_y = -mg$ (ağırlık, aşağı). Kuvvet her zaman potansiyel enerjinin **azaldığı** yöne doğrudur.
+
+@soru 2.0 kg'lık bir top 5.0 m yükseklikten bırakılıyor. Yere çarpmadan hemen önceki kinetik enerjisi ve hızı nedir? || $K = mgh = 100$ J; $v = \sqrt{2gh} = 10$ m/s.
+@soru Sürtünmesiz bir eğik düzlem ile aynı yükseklikteki dik bir uçurumdan düşen iki cisim yere hangi hızlarla varır? || Aynı süratle: $v = \sqrt{2gh}$. Yönleri ve süreleri farklıdır.
+@soru 1.0 m uzunluğundaki bir sarkaç düşeyle 60° açıdan bırakılıyor. En alt noktadaki hızı nedir? || Yükseklik farkı $h = L(1 - \cos60°) = 0.50$ m; $v = \sqrt{2(10)(0.50)} = 3.2$ m/s.
+
+=== surtunmeli-enerji | Sürtünmeli sistemler ve enerji diyagramları | 16
+> Korunumsuz kuvvetler mekanik enerjiyi iç enerjiye dönüştürür; U(x) grafiğinden hareketi okumak.
+
+## Sürtünme varken enerji
+
+Kinetik sürtünme yalıtılmış sistemde mekanik enerjiyi **iç enerjiye** (ısınmaya) dönüştürür. Toplam enerji yine korunur ama mekanik enerji azalır:
+
+$$ \Delta E_{\text{mek}} = \Delta K + \Delta U = -f_k\,d $$
+
+Dış kuvvetler de iş yapıyorsa genel denklem:
+
+$$ K_i + U_i + W_{\text{dış}} - f_k d = K_s + U_s $$
+
+@ornek Kayan kızak
+Bir kızak yatay karlı zeminde 8.0 m/s ile kaymaya başlıyor; $\mu_k = 0.20$. Ne kadar yol alıp durur?
+@cozum
+Yatay zeminde $U$ değişmez; bütün kinetik enerji sürtünmeyle harcanır: $\tfrac12 mv^2 = \mu_k mg\,d$.
+$$ d = \frac{v^2}{2\mu_k g} = \frac{64}{2(0.20)(10)} = 16\ \text{m} $$
+@son
+
+@ornek Sürtünmeli rampa
+3.0 kg'lık bir kasa, 30° eğimli 1.0 m uzunluğundaki bir rampanın tepesinden durgun hâlden kayıyor. Kasaya 5.0 N'luk sabit sürtünme kuvveti etki ediyor. Rampanın dibindeki hızı nedir?
+@cozum
+Yükseklik $h = 1.0\sin30° = 0.50$ m.
+$$ mgh - f d = \tfrac12 mv^2 \ \Rightarrow\ 3.0(10)(0.50) - 5.0(1.0) = 15 - 5.0 = 10\ \text{J} $$
+$$ v = \sqrt{\frac{2(10)}{3.0}} = 2.6\ \text{m/s} $$
+Sürtünme olmasaydı $v = \sqrt{2gh} = 3.2$ m/s olurdu. 5.0 J iç enerjiye (ısıya) dönüştü.
+@son
+
+## Enerji diyagramları
+
+$U(x)$ grafiği bir parçacığın hareketi hakkında, denklem çözmeden çok şey söyler. Toplam enerji $E$ yatay bir çizgidir; her noktada $K = E - U(x)$.
+
+@cizim enerji-diyagrami | Yay–kütle sisteminde $U = \tfrac12 kx^2$ (mavi) ve toplam enerji $E$ (kırmızı). Bir noktada potansiyel enerji ile toplam enerji arasındaki fark kinetik enerjidir (yeşil). $U = E$ olan $\pm A$ noktalarında cisim durup döner; $|x| > A$ bölgesi yasaktır, çünkü orada $K$ negatif olurdu.
+
+Diyagramdan okunanlar:
+- **Dönüş noktaları:** $U(x) = E$ olan yerler; cisim burada durur ve geri döner.
+- **Yasak bölgeler:** $U > E$ olan yerler; kinetik enerji negatif olamayacağı için cisim buraya giremez.
+- **Kuvvet yönü:** $F = -dU/dx$; kuvvet $U$'nun azaldığı yönü gösterir.
+- **Kararlı denge:** $U$'nun minimum noktası. Cisim biraz itilirse geri getirici kuvvet onu dengeye döndürür (çukurdaki bilye).
+- **Kararsız denge:** $U$'nun maksimum noktası. Küçük bir itme cismi dengeden uzaklaştırır (tepedeki bilye).
+- **Nötr denge:** $U$ sabit; cisim nereye konursa orada kalır.
+
+@soru Sürtünmeli bir yüzeyde kayan cismin "kaybolan" enerjisi nereye gider? || Cismin ve yüzeyin iç enerjisine (sıcaklık artışına). Toplam enerji korunur, yalnızca mekanik enerji azalır.
+@soru $U(x) = x^3 - 3x$ (J) fonksiyonunun denge noktalarını bul ve kararlılıklarını belirt. || $dU/dx = 3x^2 - 3 = 0 \Rightarrow x = \pm1$ m. $x = 1$'de $U$ minimum (kararlı), $x = -1$'de maksimum (kararsız).
+@soru 2 kg'lık bir blok 10 m/s ile kayıyor ve 4 m sonra 6 m/s'ye düşüyor. Sürtünme kuvveti nedir? || $\Delta K = \tfrac12(2)(36 - 100) = -64$ J $= -f(4) \Rightarrow f = 16$ N.
+
+=== kitap-test | Kitap testi (Bölüm 5) | 15
+> Karaoğlu, Bölüm 5 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler (g = 10 m/s²).
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. Kitap bu bölümde **kütle çekim potansiyel enerjisini** ($U = -GMm/r$) de işler; 13, 15, 16 ve 20. sorular onunla ilgilidir.
+
+@soru **1.** 2 kg, 2 m/s. Kinetik enerji? || **(b) 4 J.** $\tfrac12(2)(2)^2$.
+@soru **2.** Hangisi yanlış? (a) Yola dik kuvvet iş yapmaz (b) Yola ters kuvvet negatif iş yapar (c) İş = yola paralel bileşen × yol (d) İş = yola dik bileşen × yol || **(d).**
+@soru **3.** 2 kg, 4 m/s. Kinetik enerji? || **(d) 16 J.**
+@soru **4.** Net kuvvetin işi sıfır ise? || **(a) Kinetik enerji sabit kalır** (iş–enerji teoremi).
+@soru **5.** Basit sarkaç için hangisi doğru? (a) En üstte potansiyel enerji minimum (b) En üstte kinetik enerji maksimum (c) En altta potansiyel enerji maksimum (d) En altta toplam enerji minimum || **Seçeneklerin hiçbiri doğru değil.** Doğrusu: en üstte $U$ maksimum, $K$ minimum (sıfır); en altta $U$ minimum, $K$ maksimum; toplam enerji her yerde aynıdır. Soru büyük olasılıkla yanlış basılmış; sınavda bu dört gerçeği bilmen yeterli.
+@soru **6.** Vinç 100 kg'ı 2 m/s ile çekiyor. Güç? || **(b) 2 kW.** $P = Fv = mgv = 1000 \times 2$.
+@soru **7.** Hangisinin işi büyük? (a) 10 N, 2 m (b) 5 N, 3 m (c) Halteri havada tutan (d) 20 kg'ı 1 m kaldıran || **(d) 200 J.** (a) 20 J, (b) 15 J, (c) 0 (yer değiştirme yok).
+@soru **8.** Hangisi yanlış? || **(d) Korunumsuz kuvvet için potansiyel enerji tanımlanabilir.** Potansiyel enerji yalnız korunumlu kuvvetler için tanımlanır.
+@soru **9.** Asansör sabit hızla yukarı çekiliyor. Asansör üzerinde yapılan iş? || **(a) Sıfırdır**: net iş, çünkü kinetik enerji değişmiyor. Ayrı ayrı bakarsak kablonun işi pozitif, yerçekiminin işi negatif ve eşit büyüklüktedir.
+@soru **10.** Duran cisimde net işi 2 katına çıkarırsan hız? || **(b) $\sqrt2$ katı.** $W = \tfrac12mv^2$.
+@soru **11.** Son hızın 4 katına çıkması için iş kaç kat? || **(d) 16.**
+@soru **12.** Yayı 1 cm uzatmak 5 J ise 2 cm için? || **(d) 20 J.** $W \propto x^2$.
+@soru **13.** Kütle çekim potansiyel enerjisi nerede sıfırdır? || **(b) Sonsuzda.** $U = -GMm/r$, $r \to \infty$ iken $U \to 0$.
+@soru **14.** Kinetik enerji için hangisi doğru? (a) Hareket yönüne bağlı (b) Negatif olabilir (c) Daima pozitif (d) Her gözlemci için aynı || **(c).** $K = \tfrac12mv^2 \geq 0$ (durgun cisimde sıfır). Yöne bağlı değildir; hız gözlemciye göre değiştiği için gözlemciye bağlıdır.
+@soru **15.** Kütle çekim potansiyel enerjisi? (a) Uzaklığın karesiyle ters orantılı (b) Toplam kütleyle orantılı (c) Uzaklıkla ters orantılı (d) Kütleyle ters orantılı || **(c).** $U = -GMm/r$. (Karesiyle ters orantılı olan kuvvettir.)
+@soru **16.** Uydunun yörünge yarıçapı iki katına çıkıyor. Potansiyel enerji? || **Büyüklüğü yarıya iner: (a) "2 kat azalır"**, kitabın beklediği budur. İşaretiyle düşünürsen $U = -GMm/2r$ daha az negatiftir, yani $U$ aslında artar. Cevabı yazarken hangisini kastettiğini belirt.
+@soru **17.** Fren yapan otomobilin kinetik enerjisi nereye gider? || **(a) Sürtünme kuvvetinin yaptığı işe** (balata ve tekerleklerde ısıya).
+@soru **18.** Kayan cisim için hangisi doğru? (a) Sürtünme iş yapmaz (b) Normal kuvvet iş yapmaz (c) Normal kuvvet negatif iş yapar (d) Sürtünme negatif iş yapar || **(b) ve (d) ikisi de doğrudur.** Normal kuvvet harekete diktir; kinetik sürtünme harekete zıttır.
+@soru **19.** Hangisi yanlış? || **(a) Sürtünme kuvveti korunumludur.**
+@soru **20.** İki uydu, $r_1 < r_2$. Kütle çekim potansiyel enerjileri? || **(a) $U_1 < U_2$.** İçteki uydunun $U$'su daha negatiftir.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 5) çözümleri | 40
+> Karaoğlu, Bölüm 5 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.
+
+## 5.1–5.3 İş, kinetik enerji, güç
+
+@ornek Problem 5.1 · Üç kuvvetin işi
+5 m yatay yol. $F_1 = 10$ N yatayla 30° (ileri, yukarı); $F_2 = 6$ N yatayla 53° (geriye, yukarı); $F_3 = 5$ N aşağı. [Kitap: 44 J; −18 J; 0]
+@cozum
+$W = Fd\cos\phi$ (kuvvet ile yer değiştirme arasındaki açı):
+$$ W_1 = 10(5)\cos30° = 43\ \text{J}, \quad W_2 = 6(5)\cos127° = -18\ \text{J}, \quad W_3 = 0 $$
+(Kitap $\cos30° \approx 0.87$ ile yuvarlayıp 44 J yazmış.)
+@son
+
+@ornek Problem 5.2 · Eğik düzlemde sabit hız
+$W = 10$ N, 37°, $F = 9$ N yukarı, sabit hız, 2 m. [Kitap: 18 J; −12 J; −6 J]
+@cozum
+$W_F = 9(2) = 18$ J. $W_g = -mg\sin37°(2) = -6(2) = -12$ J.
+
+Sabit hız, net iş sıfır: $W_f = -(18 - 12) = -6$ J (sürtünme $9 - 6 = 3$ N).
+@son
+
+@ornek Problem 5.3 · Grafikten iş
+$F(x)$: 0–1 m arası 0'dan 4 N'ye doğrusal, 1–2 m arası 4 N, 2–3 m arası −3 N'den 0'a doğrusal. [Kitap: 4.5 J]
+@cozum
+İş = grafiğin altındaki alan (eksenin altı negatif): $\tfrac12(1)(4) + 1(4) - \tfrac12(1)(3) = 2 + 4 - 1.5 = 4.5$ J.
+@son
+
+@ornek Problem 5.4 · Değişken kuvvet
+$F(x) = 6x^2 - 2x$, $x$: 0 → 5 m. [Kitap: 225 J]
+@cozum
+$$ W = \int_0^5 (6x^2 - 2x)\,dx = \Big[2x^3 - x^2\Big]_0^5 = 250 - 25 = 225\ \text{J} $$
+@son
+
+@ornek Problem 5.5 · Yayı daha da uzatmak
+10 cm için 5 J. 30 cm **daha** uzatmak için? [Kitap: 80 J]
+@cozum
+$\tfrac12k(0.1)^2 = 5 \Rightarrow k = 1000$ N/m. 10 cm'den 40 cm'ye:
+$$ W = \tfrac12(1000)(0.4^2 - 0.1^2) = 75\ \text{J} $$
+**Kitaptaki 80 J, sıfırdan 40 cm'ye kadarki toplam iştir.** "Daha" kelimesine göre doğru cevap 75 J'dür. Sınavda hangisinin sorulduğuna dikkat et.
+@son
+
+@ornek Problem 5.6
+2 kg cisim durgun hâlden 5 m'de 8 m/s'ye çıkıyor. Net kuvvet ve iş? [Kitap: 12.8 N; 64 J]
+@cozum
+$W = \Delta K = \tfrac12(2)(64) = 64$ J. $F = W/d = 12.8$ N.
+@son
+
+@ornek Problem 5.7 · Sahra topu
+Namlu 6 m, mermi 20 kg, çıkış hızı 200 m/s. (a) $K$ (b) net iş (c) ortalama kuvvet? [Kitap: 400 kJ; 400 kJ; 33 kN]
+@cozum
+$K = \tfrac12(20)(200)^2 = 400$ kJ. $W = \Delta K = 400$ kJ. $F = W/d = 400000/6 = 67$ kN.
+
+**Kitaptaki 33 kN hatalı görünüyor**; 6 m'lik namlu için $F = 67$ kN'dur.
+@son
+
+@ornek Problem 5.8 · Halata tırmanma
+60 kg, 10 m, 20 s. Güç? [Kitap: 300 W; 0.4 HP]
+@cozum
+$P = mgh/t = 60(10)(10)/20 = 300$ W. $1\ \text{HP} = 746$ W olduğundan 0.40 HP.
+@son
+
+@ornek Problem 5.9 · Motor verimi
+100 HP motor, sabit 72 km/saat; çekiş kuvveti 1400 N. Gücün yüzde kaçı sürtünme ve hava direncine gider? [Kitap: %62]
+@cozum
+$v = 20$ m/s. Tekerleklere aktarılan güç $Fv = 1400(20) = 28$ kW. Motor gücü $100 \times 746 = 74.6$ kW. Oran $28/74.6 = \%37.5$.
+
+Sabit hızda çekiş kuvveti dirençlere eşittir, yani **dirençlere giden güç %37.5'tir**. Kitap, kalan %62.5'i "kayıp" olarak sayıp cevabı %62 vermiş. Sınavda bu soru gelirse iki sayıyı da hesapla ve yorumunu yaz.
+@son
+
+## 5.4 Potansiyel enerji
+
+@ornek Problem 5.10 · Sıfır düzeyi seçimi
+$m = 3$ kg; noktalar yerden 16, 0, 12 ve 7 m yüksekte. [Kitap: 480, 0, 360, 210 J]
+@cozum
+Yer sıfır düzeyi: $U = mgh = 30h$; 480, 0, 360, 210 J. Başka bir sıfır düzeyi seçilirse hepsi aynı sabit kadar kayar; farklar değişmez.
+@son
+
+@ornek Problem 5.11 · Asılı yay
+Normal boy 1 m; 200 g asılınca 105 cm. (a) $k$ (b) $U = 5$ J iken uzama? [Kitap: 40 N/m; 50 cm]
+@cozum
+$k = mg/x = 2/0.05 = 40$ N/m. $\tfrac12(40)x^2 = 5 \Rightarrow x = 0.5$ m.
+@son
+
+@ornek Problem 5.12 · TÜRKSAT 3A
+3 ton, yerden 36000 km yüksekliğe. Gereken enerji? ($GM_D = 4\times10^{14}$, $R_D = 6400$ km) [Kitap: $1.6\times10^{11}$ J]
+@cozum
+$$ \Delta U = GM_Dm\left(\frac{1}{R_D} - \frac{1}{R_D + h}\right) = 4\times10^{14}(3000)\left(\frac{1}{6.4\times10^6} - \frac{1}{4.24\times10^7}\right) = 1.6\times10^{11}\ \text{J} $$
+Yükseklik büyük olduğundan $mgh$ kullanılamaz; $-GMm/r$ formülü gerekir.
+@son
+
+## 5.5 Enerji korunumu yasası
+
+@ornek Problem 5.13 · Eğik düzlem ve makara
+$m_1 = 1$ kg 37°'lik sürtünmesiz eğimde, $m_2 = 2$ kg 3 m yükseklikte sarkıyor. $m_2$ yere hangi hızla çarpar? [Kitap: 5.3 m/s]
+@cozum
+$m_2$ 3 m inerken $m_1$ eğim boyunca 3 m, yani $3\sin37° = 1.8$ m yükselir.
+$$ m_2g(3) - m_1g(1.8) = \tfrac12(m_1 + m_2)v^2 \ \Rightarrow\ 60 - 18 = 1.5v^2 \ \Rightarrow\ v = 5.3\ \text{m/s} $$
+@son
+
+@ornek Problem 5.14 · Sürtünmeli eğimde yukarı
+30°, $\mu = 0.5$, $v_0 = 5$ m/s. Yol? [Kitap: 1.34 m]
+@cozum
+$\tfrac12mv_0^2 = mgd\sin30° + \mu mg\cos30°\,d$; $m$ sadeleşir:
+$$ d = \frac{v_0^2}{2g(\sin30° + \mu\cos30°)} = \frac{25}{20(0.5 + 0.433)} = 1.34\ \text{m} $$
+@son
+
+@ornek Problem 5.15 · Yol ve yay
+A 1.8 m, B 0, C 0.45 m yükseklikte; $k = 200$ N/m, $m = 2$ kg, sürtünme yok. [Kitap: $v_B = 6$, $v_C = 5$ m/s; 0.5 m]
+@cozum
+$v_B = \sqrt{2g(1.8)} = 6$ m/s. $v_C = \sqrt{2g(1.8 - 0.45)} = \sqrt{27} = 5.2$ m/s.
+
+Yay: $\tfrac12kx^2 = \tfrac12mv_C^2 \Rightarrow 100x^2 = 27 \Rightarrow x = 0.52$ m (kitap 5 m/s ve 0.5 m'ye yuvarlamış).
+@son
+
+@ornek Problem 5.16 · Sürtünmeli eğimde yaya çarpma
+37°, $\mu = 0.4$, $k = 200$ N/m, $m = 1$ kg; A'dan aşağı 5 m/s; AB = 2 m. [Kitap: 6 m/s; 0.44 m]
+@cozum
+Eğim boyunca aşağı net kuvvet (yay hariç): $mg\sin37° - \mu mg\cos37° = 6 - 3.2 = 2.8$ N.
+
+(a) $\tfrac12v_B^2 = \tfrac12(25) + 2.8(2) \Rightarrow v_B^2 = 36.2$, $v_B = 6$ m/s.
+
+(b) $\tfrac12(1)(36.2) + 2.8x = \tfrac12(200)x^2 \Rightarrow 100x^2 - 2.8x - 18.1 = 0 \Rightarrow x = 0.44$ m.
+@son
+
+@ornek Problem 5.17 · Çembersel ray
+Blok çemberin tepesinden raydan ayrılmadan geçsin. En küçük $h$? [Kitap: $h = 5R$]
+@cozum
+Tepede en küçük hız: $N = 0$, $mg = mv^2/R \Rightarrow v^2 = gR$. Enerji korunumu:
+$$ mgh = mg(2R) + \tfrac12m(gR) \ \Rightarrow\ h = 2.5R $$
+**Kitaptaki $5R$ hatalıdır; doğrusu $h = 2.5R = \tfrac52R$.** ($5$ sayısı, en alttaki hız için bulunan $v^2 = 5gR$'den karışmış olabilir.)
+@son
+
+@ornek Problem 5.18 · Kaba isabet
+Kap masanın ucundan 2 m uzakta. Yay 20 cm sıkıştırılınca top 40 cm önce düşüyor. Kaç cm sıkıştırılmalı? [Kitap: 25 cm]
+@cozum
+Uçuş süresi aynı, menzil $\propto v$; enerji korunumundan $v \propto x$ (sıkışma). İlk atış 1.6 m gitti:
+$$ x_2 = 20 \times \frac{2}{1.6} = 25\ \text{cm} $$
+@son
+
+@ornek Problem 5.19 · Yaylı tabanca
+$k = 500$ N/m, 50 g, 37°, maksimum yükseklik 1.80 m. (a) $v_0$ (b) sıkışma? [Kitap: 10 m/s; 0.1 m]
+@cozum
+$v_{0y} = \sqrt{2g(1.8)} = 6$ m/s, $v_0 = 6/\sin37° = 10$ m/s.
+
+$\tfrac12kx^2 = \tfrac12mv_0^2 \Rightarrow x = v_0\sqrt{m/k} = 10\sqrt{0.05/500} = 0.1$ m.
+@son
+
+@ornek Problem 5.20 · Küreden kayan bilye
+Sürtünmesiz kürenin tepesinden bırakılıyor. Hangi $\theta$'da yüzeyi terk eder? [Kitap: $\cos\theta = 2/3$, 48°]
+@cozum
+Ayrılma anında $N = 0$: $mg\cos\theta = mv^2/r$. Enerji: $v^2 = 2gr(1 - \cos\theta)$.
+$$ g\cos\theta = 2g(1 - \cos\theta) \ \Rightarrow\ \cos\theta = \tfrac23,\ \theta = 48° $$
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 18
+> İş ve enerji bağıntılarının tamamı ve bileşik enerji problemleri.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| Sabit kuvvetin işi | $W = Fd\cos\theta = \vec F\cdot\Delta\vec r$ |
+| Değişken kuvvetin işi | $W = \int F_x\,dx$ (grafik altındaki alan) |
+| Hooke yasası | $F = -kx$ |
+| Yayın işi | $W_y = \tfrac12 kx_i^2 - \tfrac12 kx_s^2$ |
+| Kinetik enerji | $K = \tfrac12 mv^2$ |
+| İş–enerji teoremi | $W_{\text{net}} = \Delta K$ |
+| Güç | $P = dW/dt = \vec F\cdot\vec v$ |
+| Potansiyel enerji | $U_g = mgy$, $U_y = \tfrac12 kx^2$ |
+| Kuvvet ve potansiyel | $F_x = -dU/dx$ |
+| Mekanik enerjinin korunumu | $K_i + U_i = K_s + U_s$ |
+| Sürtünmeli durum | $K_i + U_i - f_k d = K_s + U_s$ |
+
+## Hangi yöntemi seçmeli
+
+- Soru **hız, yükseklik ya da mesafe** soruyor ve zaman sormuyorsa: enerji.
+- Soru **zaman ya da ivme** soruyorsa: Newton yasaları ve kinematik.
+- Yalnızca korunumlu kuvvetler iş yapıyorsa: mekanik enerjinin korunumu. Sürtünme varsa $-f_k d$ terimini ekle.
+
+## Sınav tipi sorular
+
+@ornek Yaya çarpan blok
+2.0 kg'lık bir blok, 3.0 m yüksekliğindeki sürtünmesiz bir rampadan durgun hâlden kayıyor, sonra sürtünmesiz yatay zeminde $k = 500$ N/m'lik bir yaya çarpıyor. Yay en fazla ne kadar sıkışır?
+@cozum
+$$ mgh = \tfrac12 kx^2 \ \Rightarrow\ x = \sqrt{\frac{2mgh}{k}} = \sqrt{\frac{2(2.0)(10)(3.0)}{500}} = 0.49\ \text{m} $$
+@son
+
+@ornek Düşey çember ve enerji
+Sürtünmesiz bir rayda vagon, yarıçapı $R$ olan düşey çemberi (loop) tamamlayabilmek için en az hangi yükseklikten durgun hâlden bırakılmalıdır?
+@cozum
+Çemberin tepesinde rayla temas kesilmemesi için (Ünite 4) $v_{\text{tepe}}^2 \ge gR$. Enerji korunumu, başlangıç yüksekliği $h$, tepe yüksekliği $2R$:
+$$ mgh = mg(2R) + \tfrac12 m v_{\text{tepe}}^2 \ge 2mgR + \tfrac12 mgR \ \Rightarrow\ h_{\text{min}} = \tfrac52 R $$
+@son
+
+@ornek Sürtünmeli eğimde yukarı itilen blok
+5.0 kg'lık bir blok, 37° eğimli bir düzlemde 8.0 m/s ilk hızla yukarı fırlatılıyor; $\mu_k = 0.25$. Blok düzlem boyunca ne kadar ilerler?
+@cozum
+$\sin37° = 0.60$, $\cos37° = 0.80$. Düzlem boyunca $d$ ilerlerse yükselme $0.60d$, sürtünme $0.25(5.0)(10)(0.80) = 10$ N.
+$$ \tfrac12(5.0)(64) = 5.0(10)(0.60d) + 10d \ \Rightarrow\ 160 = 30d + 10d \ \Rightarrow\ d = 4.0\ \text{m} $$
+@son
+
+@soru 0.20 kg'lık bir top yerden 15 m/s ile yukarı atılıyor ve 10 m yükseldiğinde hızı 3.0 m/s oluyor. Hava direncinin yaptığı iş nedir? || $W = \Delta K + \Delta U = \tfrac12(0.2)(9 - 225) + 0.2(10)(10) = -21.6 + 20 = -1.6$ J.
+@soru Bir motor 500 kg'lık yükü 20 s'de 12 m yükseltiyor. Ortalama gücü nedir? || $P = mgh/t = 500(10)(12)/20 = 3000$ W.
+@soru Bir yay 10 cm sıkıştırılınca 2.0 J enerji depoluyor. 20 cm sıkıştırılırsa ne kadar enerji depolar? || Enerji $x^2$ ile orantılı: 4 katı, 8.0 J.

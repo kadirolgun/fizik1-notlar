@@ -1,0 +1,466 @@
+@unite Doğrusal hareket
+@ozet Karaoğlu, Bölüm 2 · Bir doğru boyunca hareket: konum, hız, ivme, sabit ivmeli hareketin dört denklemi, serbest düşme ve grafik okuma.
+
+=== konum-hiz | Konum, yer değiştirme, ortalama hız ve sürat | 14
+> Hareketi anlatmak için gereken ilk kavramlar: konum, yer değiştirme, alınan yol, ortalama hız ve ortalama sürat.
+
+## Parçacık modeli ve konum
+
+Bu ünitede cisimleri **parçacık** gibi ele alacağız: boyutu ve dönmesi önemsiz, tek bir noktada toplanmış kabul edilen bir cisim. Bir arabanın otoyolda nasıl ilerlediğini anlatırken tekerleklerinin dönmesi önemsizdir; araba tek bir nokta gibi düşünülebilir.
+
+Bir doğru boyunca hareketi anlatmak için önce bir **eksen** seçilir: bir başlangıç noktası (orijin) ve bir pozitif yön. Cismin **konumu** $x$, orijine göre eksen üzerindeki yeridir; orijinin sağındaysa pozitif, solundaysa negatiftir.
+
+## Yer değiştirme ve alınan yol
+
+**Yer değiştirme**, konumdaki değişimdir:
+
+$$ \Delta x = x_s - x_i $$
+
+Burada $x_i$ ilk, $x_s$ son konumdur. Yer değiştirme bir vektördür; bir boyutta yönü işaretiyle belirtilir: $\Delta x > 0$ pozitif yönde, $\Delta x < 0$ negatif yönde hareket demektir.
+
+**Alınan yol** ise cismin gerçekten kat ettiği toplam uzunluktur ve her zaman pozitiftir. İkisi aynı şey değildir: koşu pistinde bir tur atan bir sporcu 400 m yol almıştır ama yer değiştirmesi sıfırdır.
+
+## Ortalama hız ve ortalama sürat
+
+**Ortalama hız**, yer değiştirmenin geçen süreye oranıdır:
+
+$$ v_{\text{ort}} = \frac{\Delta x}{\Delta t} = \frac{x_s - x_i}{t_s - t_i} $$
+
+Ortalama hız yer değiştirmeye bağlıdır, yani işaretlidir. Yalnızca başlangıç ve bitiş noktası önemlidir, aradaki yolculuk önemli değildir.
+
+**Ortalama sürat** ise alınan toplam yolun süreye oranıdır:
+
+$$ \text{ortalama sürat} = \frac{\text{alınan toplam yol}}{\Delta t} $$
+
+Sürat skalerdir, yönü yoktur ve hiçbir zaman negatif olmaz.
+
+@ornek Gidip dönen yürüyüşçü
+Bir kişi doğuya doğru 50 s'de 100 m yürüyor, sonra geri dönüp 30 s'de 40 m batıya yürüyor. Doğu $+x$ yönü olsun. Ortalama hızını ve ortalama süratini bul.
+@cozum
+Yer değiştirme $\Delta x = +100 - 40 = +60$ m, toplam süre $\Delta t = 80$ s.
+$$ v_{\text{ort}} = \frac{60\ \text{m}}{80\ \text{s}} = +0.75\ \text{m/s} $$
+Alınan yol $100 + 40 = 140$ m:
+$$ \text{ortalama sürat} = \frac{140\ \text{m}}{80\ \text{s}} = 1.75\ \text{m/s} $$
+İkisi farklı, çünkü kişi yön değiştirdi.
+@son
+
+@ornek Gidiş dönüşte ortalama sürat
+Bir araç bir şehre 60 km/sa ile gidip aynı yoldan 40 km/sa ile dönüyor. Bütün yolculuktaki ortalama sürat 50 km/sa mıdır?
+@cozum
+Hayır. Yol uzunluğu $d$ olsun. Gidiş süresi $d/60$, dönüş süresi $d/40$ saat:
+$$ \text{ortalama sürat} = \frac{2d}{d/60 + d/40} = \frac{2}{1/60 + 1/40} = \frac{2}{5/120} = 48\ \text{km/sa} $$
+Araç yavaş giderken daha uzun zaman geçirdiği için ortalama, yavaş değere yaklaşır. Ortalama hız ise sıfırdır: araç başladığı yere döndü.
+@son
+
+@soru Bir araba $x = 20$ m'den $x = -30$ m'ye 10 s'de gidiyor. Ortalama hızı nedir? || $v_{\text{ort}} = (-30 - 20)/10 = -5$ m/s. Negatif işaret arabanın $-x$ yönünde gittiğini gösterir.
+@soru Ortalama hızın büyüklüğü ortalama sürattan büyük olabilir mi? || Hayır. Yer değiştirmenin büyüklüğü alınan yoldan hiçbir zaman büyük olamaz; en fazla eşit olur (hareket tek yönde ise).
+@soru 400 m'lik pisti 50 s'de bir kez tamamlayan sporcunun ortalama hızı ve sürati nedir? || Ortalama hız 0 (başladığı yere döndü), ortalama sürat 400/50 = 8 m/s.
+
+=== anlik-hiz-ivme | Anlık hız ve ivme | 16
+> Bir andaki hız türev olarak tanımlanır; ivme, hızın değişim hızıdır. Grafikte eğim olarak okunur.
+
+## Anlık hız
+
+Ortalama hız bir zaman aralığının özetidir; hız göstergesi ise **bir andaki** hızı gösterir. Anlık hız, ortalama hızın zaman aralığı sıfıra giderken aldığı limittir; yani konumun zamana göre **türevidir**:
+
+$$ v = \lim_{\Delta t\to0}\frac{\Delta x}{\Delta t} = \frac{dx}{dt} $$
+
+Grafikteki anlamı: $x$–$t$ grafiğinde bir noktadaki **teğetin eğimi**, o andaki hızdır. Eğri yukarı gidiyorsa hız pozitif, aşağı gidiyorsa negatif, tepe ya da çukur noktasında (teğet yatay) sıfırdır.
+
+Anlık hızın büyüklüğüne **anlık sürat** denir. Günlük dilde "hız" çoğu zaman sürat anlamında kullanılır; fizikte ayırt etmek gerekir.
+
+## İvme
+
+Hızın değişim hızına **ivme** denir. Ortalama ivme ve anlık ivme, hızla aynı biçimde tanımlanır:
+
+$$ a_{\text{ort}} = \frac{\Delta v}{\Delta t}, \qquad a = \frac{dv}{dt} = \frac{d^2x}{dt^2} $$
+
+Birimi m/s²'dir: "her saniyede hız kaç m/s değişiyor". $v$–$t$ grafiğinde bir noktadaki teğetin eğimi, o andaki ivmedir.
+
+@dikkat İvmenin işareti yavaşlama demek değildir
+Negatif ivme "yavaşlıyor" anlamına gelmez. Cisim **hız ve ivme aynı işaretliyse hızlanır**, **zıt işaretliyse yavaşlar**. $-x$ yönünde giden ($v < 0$) bir cisim negatif ivmeyle hızlanır.
+@son
+
+@cizim xva-grafik | $x(t) = -4t + t^2$ (m) hareketinin üç grafiği. Hız $v = -4 + 2t$ m/s, ivme sabit $a = 2$ m/s². $t = 2$ s'de hız sıfır olur; cisim o ana kadar $-x$ yönünde yavaşlar, sonra $+x$ yönünde hızlanır. $x$–$t$ eğrisinin her noktadaki eğimi $v$–$t$ grafiğini, $v$–$t$ doğrusunun eğimi $a$–$t$ grafiğini verir.
+
+Şekildeki hareketi okuyalım: $0 < t < 2$ s arasında $v < 0$ ve $a > 0$, yani cisim negatif yönde **yavaşlıyor**. $t = 2$ s'de durup dönüyor ($x$ en küçük, $-4$ m). $t > 2$ s'de $v$ ve $a$ ikisi de pozitif, cisim **hızlanıyor**.
+
+## Türevle hız ve ivme bulmak
+
+Konum zamanın fonksiyonu olarak verilmişse türev almak yeter. Kullanacağımız tek kural: $\dfrac{d}{dt}(t^n) = n\,t^{n-1}$, sabitin türevi sıfır.
+
+@ornek Konum fonksiyonundan hız ve ivme
+Bir parçacığın konumu $x(t) = 3t^2 - 2t + 1$ (m, $t$ saniye). (a) $t = 2$ s'deki hızı ve ivmeyi, (b) $t = 1$ s ile $t = 3$ s arasındaki ortalama hızı bul.
+@cozum
+(a) Türev alalım:
+$$ v = \frac{dx}{dt} = 6t - 2, \qquad a = \frac{dv}{dt} = 6\ \text{m/s}^2 $$
+$t = 2$ s'de $v = 12 - 2 = 10$ m/s, $a = 6$ m/s² (sabit).
+
+(b) $x(1) = 3 - 2 + 1 = 2$ m, $x(3) = 27 - 6 + 1 = 22$ m:
+$$ v_{\text{ort}} = \frac{22 - 2}{3 - 1} = 10\ \text{m/s} $$
+İvme sabit olduğunda ortalama hız, aralığın tam ortasındaki ($t = 2$ s) anlık hıza eşittir. Bu, bir sonraki bölümdeki $v_{\text{ort}} = (v_i + v_s)/2$ bağıntısının özel bir hâlidir.
+@son
+
+@soru $x$–$t$ grafiği yatay bir doğru ise cismin hızı ve ivmesi nedir? || Eğim sıfır olduğu için hız sıfırdır: cisim duruyor. Hız hep sıfır olduğundan ivme de sıfırdır.
+@soru $x(t) = 2t^3 - 6t$ için cismin anlık olarak durduğu anı bul. || $v = 6t^2 - 6 = 0 \Rightarrow t = 1$ s (negatif kök fiziksel değil).
+@soru Hızı $-8$ m/s, ivmesi $+3$ m/s² olan cisim hızlanıyor mu, yavaşlıyor mu? || Hız ve ivme zıt işaretli, cisim yavaşlıyor. Sürati her saniye 3 m/s azalır.
+
+=== sabit-ivme | Sabit ivmeli hareket | 18
+> İvme sabitken hareketin dört denklemi, nereden geldikleri ve hangisinin ne zaman kullanılacağı.
+
+## Sabit ivme neden önemli
+
+Doğada birçok hareket sabit ivmeye yakındır: serbest düşen cisim, düz yolda sabit frenle duran araba, kalkış yapan uçak. İvme sabitken hareketi tamamen belirleyen kapalı formüller vardır.
+
+## Dört denklem
+
+$a$ sabit, $t = 0$ anında konum $x_i$ ve hız $v_i$ olsun. İvme sabit olduğu için $v$–$t$ grafiği eğimi $a$ olan bir doğrudur:
+
+$$ v_s = v_i + a t $$
+
+Hız düzgün değiştiği için ortalama hız, ilk ve son hızın aritmetik ortalamasıdır. Yer değiştirme = ortalama hız × süre:
+
+$$ x_s - x_i = \tfrac12 (v_i + v_s)\, t $$
+
+Bu ikisinden $v_s$ yok edilince:
+
+$$ x_s = x_i + v_i t + \tfrac12 a t^2 $$
+
+$t$ yok edilince zamansız denklem elde edilir:
+
+$$ v_s^2 = v_i^2 + 2a\,(x_s - x_i) $$
+
+| Denklem | İçermeyen değişken |
+|---|---|
+| $v_s = v_i + at$ | $x$ |
+| $\Delta x = \tfrac12(v_i + v_s)t$ | $a$ |
+| $\Delta x = v_i t + \tfrac12 a t^2$ | $v_s$ |
+| $v_s^2 = v_i^2 + 2a\Delta x$ | $t$ |
+
+**Denklem seçme yöntemi:** Soruda verilmeyen ve sorulmayan değişkeni bul; o değişkeni içermeyen denklemi kullan.
+
+@not Türevle kontrol
+$x(t) = x_i + v_i t + \tfrac12 at^2$ ifadesinin türevi $v = v_i + at$, onun türevi de $a$'dır. Denklemler birbiriyle tutarlıdır.
+@son
+
+## Problem çözme yöntemi
+
+1. Bir eksen ve pozitif yön seç; bütün vektör nicelikleri bu yöne göre işaretle yaz.
+2. Bilinenleri ve sorulanı listele ($x_i, x_s, v_i, v_s, a, t$).
+3. İvmenin gerçekten sabit olduğunu kontrol et; hareket aşamalıysa her aşamayı ayrı çöz (bir aşamanın son hızı, sonrakinin ilk hızıdır).
+4. Denklemi seç, çöz, birimi ve işareti yorumla.
+
+@ornek Fren mesafesi
+25 m/s (90 km/sa) ile giden bir araç 5.0 m/s² büyüklüğünde sabit ivmeyle fren yapıyor. Duruncaya kadar ne kadar yol alır, ne kadar sürede durur?
+@cozum
+Hareket yönü $+x$; frenleme ivmesi $a = -5.0$ m/s². $v_i = 25$ m/s, $v_s = 0$. Süre bilinmiyor ve sorulan ilk şey mesafe: zamansız denklem.
+$$ 0 = 25^2 + 2(-5.0)\Delta x \ \Rightarrow\ \Delta x = \frac{625}{10} = 62.5\ \text{m} $$
+$$ t = \frac{v_s - v_i}{a} = \frac{0 - 25}{-5.0} = 5.0\ \text{s} $$
+Fren mesafesi hızın **karesiyle** artar: 50 m/s'de aynı frenle mesafe dört katına, 250 m'ye çıkar.
+@son
+
+@ornek Polis aracı yetişiyor
+Sabit 30 m/s ile giden bir araç, duran bir polis aracının yanından geçtiği anda polis 3.0 m/s² sabit ivmeyle harekete başlıyor. Polis aracı diğer araca ne zaman ve nerede yetişir?
+@cozum
+İki aracın da başlangıç noktası orijin, $t = 0$ geçiş anı.
+$$ x_{\text{araç}} = 30t, \qquad x_{\text{polis}} = \tfrac12(3.0)t^2 = 1.5t^2 $$
+Yetişme anında konumlar eşittir:
+$$ 30t = 1.5t^2 \ \Rightarrow\ t(1.5t - 30) = 0 \ \Rightarrow\ t = 20\ \text{s} $$
+($t = 0$ çözümü başlangıç anıdır.) Yer: $x = 30 \times 20 = 600$ m. O anda polisin hızı $3.0 \times 20 = 60$ m/s, yani diğer aracın iki katıdır.
+@son
+
+@soru Durgun hâlden 2 m/s² ivmeyle hızlanan bir cisim 5 s'de kaç m yol alır, hızı ne olur? || $\Delta x = \tfrac12(2)(25) = 25$ m, $v = 2 \times 5 = 10$ m/s.
+@soru 20 m/s hızla giden bir araç 40 m'de duruyor. İvmesi nedir? || $0 = 400 + 2a(40) \Rightarrow a = -5$ m/s².
+@soru Sabit ivmeli bir cisim 4 s'de hızını 6 m/s'den 14 m/s'ye çıkarıyor. Bu sürede kaç m yol aldı? || $\Delta x = \tfrac12(6 + 14)(4) = 40$ m. İvmeyi bulmaya gerek yok.
+
+=== serbest-dusme | Serbest düşme | 16
+> Yerçekimi altında hareket: sabit ivme g, yukarı atış, tepe noktası, simetri ve yüksekten atış problemleri.
+
+## Serbest düşme nedir
+
+Hava direnci ihmal edildiğinde, yalnızca yerçekimi etkisinde hareket eden her cisim **serbest düşme** yapar; cisim ister bırakılmış, ister yukarı ya da aşağı atılmış olsun. Galileo'nun gösterdiği gibi, yeryüzü yakınında bütün cisimler **kütlelerinden bağımsız olarak** aynı ivmeyle düşer:
+
+$$ g \approx 9.8\ \text{m/s}^2 \approx 10\ \text{m/s}^2 \quad \text{(aşağı yönde)} $$
+
+Kitap (Karaoğlu) hesaplarda **$g = 10$ m/s²** alır; bu notlardaki bütün örnekler de öyledir. Sınavda soruda başka bir değer verilmedikçe 10 kullan.
+
+Serbest düşme, sabit ivmeli hareketin özel hâlidir. Dikey eksen $y$, yukarı pozitif seçilirse $a = -g$ olur ve dört denklem şöyle yazılır:
+
+$$ v = v_0 - g t, \qquad y = y_0 + v_0 t - \tfrac12 g t^2, \qquad v^2 = v_0^2 - 2g\,(y - y_0) $$
+
+@dikkat
+$g$ her zaman pozitif bir sayıdır (10 m/s²); işaret seçtiğin eksenden gelir. Yukarı pozitifse ivme $-g$'dir. Cisim yukarı çıkarken de, tepe noktasında da, inerken de ivme aynıdır: $-g$.
+@son
+
+## Yukarı atış ve tepe noktası
+
+$v_0$ hızıyla yukarı atılan cisim yavaşlar, **tepe noktasında anlık olarak durur** ($v = 0$), sonra aşağı doğru hızlanır. Tepe noktasında hız sıfırdır ama ivme sıfır değildir; ivme orada da $-g$'dir. Bu yüzden cisim tepede kalmaz.
+
+Tepeye çıkış süresi ve en büyük yükseklik:
+
+$$ t_{\text{tepe}} = \frac{v_0}{g}, \qquad h_{\text{maks}} = \frac{v_0^2}{2g} $$
+
+Hava direnci yoksa hareket **simetriktir**: çıkış ve iniş süreleri eşittir, cisim atıldığı yüksekliğe atış hızıyla aynı büyüklükte ama ters yönlü hızla döner. Her yükseklikten yukarı çıkarken ve inerken aynı süratle geçer.
+
+@cizim serbest-dusme | 20 m/s ile yukarı atılan cismin yüksekliği ve hızı. Tepeye 2 s'de çıkar ($h = 20$ m), 4 s'de atıldığı yere $-20$ m/s ile döner. $v$–$t$ doğrusunun eğimi her yerde $-g$'dir; tepe noktası dahil.
+
+@ornek Köprüden bırakılan taş
+Yüksekliği 45 m olan bir köprüden bir taş serbest bırakılıyor. Suya ne kadar sürede düşer, suya hangi hızla çarpar?
+@cozum
+Bırakılma noktası $y_0 = 0$, yukarı pozitif; su $y = -45$ m. $v_0 = 0$.
+$$ -45 = -\tfrac12(10)t^2 \ \Rightarrow\ t = \sqrt{\frac{90}{10}} = 3\ \text{s} $$
+$$ v = -g t = -10 \times 3 = -30\ \text{m/s} $$
+Taş suya 30 m/s ile (aşağı doğru) çarpar. Kontrol: $v^2 = 2gh = 2(10)(45) = 900$, $v = 30$ m/s. ✓
+@son
+
+@ornek Çatıdan yukarı atış
+50 m yüksekliğindeki bir binanın çatısından bir top 20 m/s ile düşey yukarı atılıyor. (a) Top ne kadar sürede yere düşer? (b) Yere hangi hızla çarpar?
+@cozum
+Çatı $y_0 = 0$, yer $y = -50$ m, $v_0 = +20$ m/s, $a = -10$ m/s².
+
+(a)
+$$ -50 = 20t - 5t^2 \ \Rightarrow\ t^2 - 4t - 10 = 0 $$
+$$ t = \frac{4 + \sqrt{16 + 40}}{2} = 2 + \sqrt{14} = 5.74\ \text{s} $$
+Negatif kök ($t = -1.74$ s) atıştan önceki bir ana karşılık gelir, atılır.
+
+(b)
+$$ v = 20 - 10(5.74) = -37.4\ \text{m/s} $$
+Kontrol (zamansız denklem): $v^2 = 20^2 + 2(10)(50) = 1400$, $|v| = 37.4$ m/s. ✓
+@son
+
+@soru 15 m/s ile yukarı atılan bir top en fazla kaç m yükselir? || $h = v_0^2/2g = 225/20 = 11.25$ m.
+@soru Tepe noktasında cismin hızı ve ivmesi nedir? || Hız sıfır, ivme $g = 10$ m/s² aşağı yönde.
+@soru Aynı yükseklikten biri bırakılan, diğeri yatay atılan iki top yere aynı anda mı düşer? || Evet. Düşey hareketleri aynıdır ($v_{0y} = 0$, ivme $g$); yatay hız düşme süresini etkilemez. Bu konu Ünite 3'te ayrıntılı işlenir.
+
+=== kitap-test | Kitap testi (Bölüm 2) | 15
+> Karaoğlu, Bölüm 2 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler. Kitap g = 10 m/s² alır.
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. **Kitap serbest düşme sorularında $g = 10$ m/s² kullanır**; cevaplar buna göredir.
+
+@soru **1.** $a = +2$ m/s² olan cisim için hangisi yanlıştır? (a) Pozitif yönde gidiyorsa hızı artar (b) Negatif yönde gidiyorsa yavaşlar (c) Hızı daima sıfırdan farklıdır (d) Hızı eşit zaman aralıklarında eşit miktarda artar || **(c).** Örneğin negatif yönde giderken yavaşlayıp anlık olarak durur ($v = 0$), sonra pozitif yönde hızlanır.
+@soru **2.** Pozitif yönde giden cismin ivmesi negatif ise? (a) Hızı artar (b) Bir yerde durup geri döner (c) Hızı sabit kalır || **(b).** Hız ve ivme zıt işaretli: cisim yavaşlar, ivme sürerse durup geri döner.
+@soru **3.** İvmeli hareket için hangisi doğrudur? (a) Hız sıfırsa ivme de sıfırdır (b) Hız pozitifse ivme de pozitiftir (c) Sabit ivmeli cisim durabilir (d) Sabit ivmeli cisim durgun kalamaz || **(c) ve (d) ikisi de doğrudur.** Sabit ivmeli cisim anlık olarak durabilir (yukarı atılan taşın tepe noktası) ama durgun kalamaz, çünkü ivme hızı hemen değiştirir. (a) ve (b) kesin yanlıştır. Sınavda böyle bir soruda gerekçeni yazmak işe yarar.
+@soru **4.** 20 m yükseklikten bırakılan cisim kaç saniyede düşer? (a) 1 (b) 2 (c) 3 (d) 4 || **(b) 2 s.** $20 = \tfrac12(10)t^2 \Rightarrow t = 2$ s.
+@soru **5.** Bırakılan cisim 5 s'de kaç m yol alır? (a) 50 (b) 75 (c) 100 (d) 125 || **(d) 125 m.** $\tfrac12(10)(5)^2 = 125$ m.
+@soru **6.** Bırakılan cismin hızı 4 s sonra 40 m/s. Ortalama hızı? (a) 0 (b) 10 (c) 20 (d) 40 m/s || **(c) 20 m/s.** Sabit ivmede $v_{\text{ort}} = (0 + 40)/2$.
+@soru **7.** Yukarı atılan taş, $+y$ yukarı. Hangisi doğru? (a) Çıkarken ivme $+g$ (b) Tepede ivme sıfır (c) İnerken ivme $+g$ (d) İnerken ivme $-g$ || **(d).** İvme her zaman aşağı, yani $-g$'dir; çıkarken de, tepede de, inerken de.
+@soru **8.** Bırakılan taş 5 s'de yere düşüyor. Ortalama ivmesi? (a) 0 (b) 2 (c) 5 (d) 10 m/s² || **(d) 10 m/s².** İvme sabit $g$'dir; ortalaması da $g$'dir.
+@soru **9.** Yukarı atılan taşın tepe noktasında? (a) Hız ve ivme sıfır (b) Hız sıfır, ivme maksimum (c) Hız maksimum, ivme sıfır (d) Hız sıfır, ivme yerçekimi ivmesi || **(d).**
+@soru **10.** $v$ hızıyla giden araba frende $d$'de duruyor. $2v$'de aynı frenle? (a) $d/2$ (b) $d$ (c) $2d$ (d) $d^2$ || **Doğru cevap $4d$.** $d = v^2/2a$, hız iki katına çıkınca yol 4 katına çıkar. Seçeneklerde $4d$ yok; (d) seçeneği büyük olasılıkla "$4d$" olacakken "$d^2$" diye basılmış.
+@soru **11.** Hız 5 s'de 8 m/s artıyor. İvme? (a) 1.0 (b) 1.2 (c) 1.4 (d) 1.6 || **(d) 1.6 m/s².** $8/5$.
+@soru **12.** $x = t^3$; $t = 1$ s'de ivme? (a) 2 (b) 4 (c) 6 (d) 8 || **(c) 6 m/s².** $v = 3t^2$, $a = 6t = 6$.
+@soru **13.** Ay'da bırakılan taş için? (a) Dünya'dakinden çabuk düşer (b) Daha yavaş düşer (c) Aynı zamanda düşer || **(b).** $g_{\text{Ay}}$ küçük olduğundan ivme küçüktür, düşme süresi uzar.
+@soru **14.** 10 m/s ile giden bisikletli 5 s'de duruyor. Yol? (a) 10 (b) 15 (c) 20 (d) 25 m || **(d) 25 m.** $\Delta x = \tfrac12(10 + 0)(5)$.
+@soru **15.** $t = 1, 2, 3, 4$ s'de $x = 2, 7, 9, 15$ m. $[2, 4]$ s'de ortalama hız? (a) 1 (b) 2 (c) 3 (d) 4 || **(d) 4 m/s.** $(15 - 7)/(4 - 2)$.
+@soru **16.** Hangisi doğrudur? (a) Sabit hızlı cismin ivmesi sıfırdır (b) Negatif yönde yavaşlayan cismin ivmesi pozitiftir (c) Negatif yönde hızlanan cismin ivmesi negatiftir (d) Hepsi || **(d) Hepsi.** Yavaşlamada ivme hızla zıt, hızlanmada aynı işaretlidir.
+@soru **17.** Durgun hâlden sabit ivmeyle hızlanan cismin ilk 1, 2, 3 saniyede aldığı yolların oranı? (a) 1:2:3 (b) 1:3:5 (c) 1:4:8 (d) 1:4:9 || **(d) 1:4:9.** $x \propto t^2$. (Ardışık birer saniyede alınan yollar ise 1:3:5'tir.)
+@soru **18.** Durgun hâlden hızlanan cismin 3. ve 4. saniyede aldığı yolların oranı? (a) 3/4 (b) 5/7 (c) 7/9 (d) 9/16 || **(b) 5/7.** $n$. saniyedeki yol $(2n - 1)$ ile orantılı: 3. saniye 5, 4. saniye 7.
+@soru **19.** $v_0$ ve $2v_0$ ile yukarı atılan taşların maksimum yükseklik oranı (hızlı/yavaş)? (a) 2 (b) 4 (c) $\sqrt2$ (d) $1/\sqrt3$ || **(b) 4.** $h = v_0^2/2g$.
+@soru **20.** A sabit 10 m/s, B durgun hâlden 4 m/s² ile, aynı yerden ve anda başlıyor. Kaç s sonra yan yana gelirler? (a) 2 (b) 3 (c) 4 (d) 5 || **(d) 5 s.** $10t = 2t^2 \Rightarrow t = 5$ s.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 2) çözümleri | 35
+> Karaoğlu, Bölüm 2 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitap cevabı köşeli parantezde; verisiyle uyuşmayan cevaplar belirtildi.
+
+## 2.1 Konum, yerdeğiştirme, hız ve ivme
+
+@ornek Problem 2.1 · Yerdeğiştirme ve ortalama hız
+Şekilde: $t_1 = 1$ s'de $x_1 = 2$ m, $t_2 = 2$ s'de $x_2 = 6$ m, $t_3 = 5$ s'de $x_3 = 4$ m. $[t_1, t_2]$ ve $[t_2, t_3]$'te yerdeğiştirme ve ortalama hız? [Kitap: 4 m, −2 m; 4 m/s, −0.67 m/s]
+@cozum
+$\Delta x_{12} = 6 - 2 = 4$ m, $v_{\text{ort}} = 4/1 = 4$ m/s. $\Delta x_{23} = 4 - 6 = -2$ m, $v_{\text{ort}} = -2/3 = -0.67$ m/s.
+@son
+
+@ornek Problem 2.2
+$x = 5t^2$ (m). (a) $t = 1$ ve 3 s'de konum (b) $[1, 3]$ s'de ortalama hız (c) $t = 1$ ve 3 s'de anlık hız. [Kitap: 5 ve 45 m; 20 m/s; 10, 30 m/s]
+@cozum
+(a) $x(1) = 5$ m, $x(3) = 45$ m (kitapta ilk değer "1" diye basılmış; doğrusu 5 m).
+
+(b) $(45 - 5)/2 = 20$ m/s. (c) $v = dx/dt = 10t$: 10 m/s ve 30 m/s.
+@son
+
+@ornek Problem 2.3 · Ortalama ivme
+Şekilde: $t_1 = 1$ s'de $v_1 = 2$ m/s, $t_2 = 2$ s'de $v_2 = 4$ m/s, $t_3 = 5$ s'de $v_3 = -6$ m/s. Ortalama ivmeler? [Kitap: 2 m/s², −3.3 m/s²]
+@cozum
+$a_{12} = (4 - 2)/1 = 2$ m/s². $a_{23} = (-6 - 4)/3 = -3.3$ m/s².
+@son
+
+@ornek Problem 2.4
+$v = 20 - 3t^2$. (a) $[1, 2]$ s'de ortalama ivme (b) $t = 1$ ve 2 s'de anlık ivme. [Kitap: −9; −6, −12 m/s²]
+@cozum
+(a) $v(1) = 17$, $v(2) = 8$: $a_{\text{ort}} = -9$ m/s². (b) $a = dv/dt = -6t$: $-6$ ve $-12$ m/s².
+@son
+
+@ornek Problem 2.5 · Duvardan sekme
+24 m/s ile duvara dik çarpan top aynı süratle geri yansıyor; temas 0.03 s. (a) Hız değişimi (b) ortalama ivme? [Kitap: 48 m/s; 1600 m/s²]
+@cozum
+Duvara doğru yön pozitif: $\Delta v = -24 - 24 = -48$ m/s, büyüklüğü 48 m/s. $a = 48/0.03 = 1600$ m/s², duvardan dışarı yönde. Hız yön değiştirdiği için değişim 0 değil 48 m/s'dir.
+@son
+
+## 2.2 Sabit ivmeli hareket
+
+@ornek Problem 2.6 · Uçağın inişi
+Uçak piste 100 m/s ile değip 5 m/s² ile yavaşlıyor. (a) Durma süresi (b) en kısa pist? [Kitap: 24 s; 1440 m]
+@cozum
+$t = 100/5 = 20$ s, $d = 100^2/(2 \cdot 5) = 1000$ m. **Kitabın cevapları iniş hızı 120 m/s için doğrudur** ($120/5 = 24$ s, $120^2/10 = 1440$ m). Verilen 100 m/s ile doğru sonuç 20 s ve 1000 m'dir.
+@son
+
+@ornek Problem 2.7
+25 m arayla iki noktadan 10 m/s ile girip 15 m/s ile çıkıyor. (a) İvme (b) süre? [Kitap: 2.5 m/s²; 2 s]
+@cozum
+$15^2 = 10^2 + 2a(25) \Rightarrow a = 125/50 = 2.5$ m/s². $t = (15 - 10)/2.5 = 2$ s.
+@son
+
+@ornek Problem 2.8
+10 m'lik mesafeyi 2 s'de geçiyor; ikinci noktada hızı 8 m/s. İvme ve ilk hız? [Kitap: 3 m/s²; 2 m/s]
+@cozum
+$\Delta x = \tfrac12(v_0 + v)t$: $10 = \tfrac12(v_0 + 8)(2) \Rightarrow v_0 = 2$ m/s. $a = (8 - 2)/2 = 3$ m/s².
+@son
+
+@ornek Problem 2.9 · İki istasyon
+12 s boyunca 2 m/s² ile hızlanıyor, 50 s sabit hızla gidiyor, sonra 4 m/s² ile yavaşlayıp duruyor. İstasyonlar arası? [Kitap: 1416 m]
+@cozum
+1. aşama: $v = 24$ m/s, $x_1 = \tfrac12(2)(144) = 144$ m. 2. aşama: $x_2 = 24 \times 50 = 1200$ m. 3. aşama: $x_3 = 24^2/(2 \cdot 4) = 72$ m. Toplam **1416 m**.
+@son
+
+@ornek Problem 2.10 · Jetin pisti
+Jet 4 m/s² ile 80 m/s'ye ulaşıyor; pilot o anda vazgeçip 5 m/s² ile duruyor. En kısa pist? [Kitap: 1440 m]
+@cozum
+Hızlanma: $80^2/(2 \cdot 4) = 800$ m. Durma: $80^2/(2 \cdot 5) = 640$ m. Toplam **1440 m**.
+@son
+
+@ornek Problem 2.11 · En kısa sürede istasyon
+En büyük ivme 8 m/s²; istasyonlar 1800 m; yolun ilk yarısında hızlanıp ikinci yarısında yavaşlıyor. En yüksek hız ve süre? [Kitap: 60 m/s; 15 s]
+@cozum
+Yarı yol 900 m: $v^2 = 2(8)(900) \Rightarrow v = 120$ m/s; yarı süre $120/8 = 15$ s, toplam 30 s. **Kitabın cevabı (60 m/s, 15 s) 450 m'lik mesafeye karşılık gelir**: yarı yol 225 m → $v = 60$ m/s, toplam süre 15 s. Verilen 1800 m ile doğru sonuç 120 m/s ve 30 s'dir.
+@son
+
+@ornek Problem 2.12 · Sollama
+Araba ve 20 m'lik TIR 15 m/s ile gidiyor. Araba sola geçip 5 m/s² ile hızlanıyor ve TIR'ın önüne geçince sollama bitiyor (araba boyu ihmal). (a) Süre (b) gereken boş şerit? [Kitap: 8 s; 140 m]
+@cozum
+TIR'a göre düşün: araba TIR'a göre durgun hâlden 5 m/s² ile hızlanıp 20 m gitmeli.
+$$ 20 = \tfrac12(5)t^2 \ \Rightarrow\ t = 2.83\ \text{s} $$
+Boş şerit, arabanın yere göre aldığı yoldur: $15(2.83) + 20 = 62$ m.
+
+**Kitabın cevabı ($t = 8$ s, 140 m) farklı bir ivmeye karşılık gelir**: $20 = \tfrac12 a(64) \Rightarrow a = 0.625$ m/s²; o zaman yol $15 \times 8 + 20 = 140$ m. Yöntem aynıdır.
+@son
+
+@ornek Problem 2.13 · Kamyona çarpar mı?
+Otomobil 34 m/s, 30 m önündeki kamyon aynı yönde 4 m/s. Otomobil 6 m/s² ile yavaşlıyor. [Kitap: Çarpar]
+@cozum
+Kritik an: otomobilin hızı kamyonunkine (4 m/s) düştüğü an. Süre $t = (34 - 4)/6 = 5$ s. Otomobilin yolu $\tfrac12(34 + 4)(5) = 95$ m. Kamyonun konumu $30 + 4(5) = 50$ m. $95 > 50$: **çarpar**. (Çarpışma 5 s'den önce olur.)
+@son
+
+@ornek Problem 2.14 · Motosiklet ve kamyon
+Motosiklet yeşil ışıkta 5 m/s² ile kalkıyor; aynı anda yanından 8 m/s ile kamyon geçiyor. (a) Ne zaman yetişir (b) kaç m gitmiştir? [Kitap: 3.2 s; 25.6 m]
+@cozum
+$\tfrac12(5)t^2 = 8t \Rightarrow t = 3.2$ s. $x = 8(3.2) = 25.6$ m.
+@son
+
+## 2.3 Serbest düşme
+
+@ornek Problem 2.15
+105 m'lik binadan taş aşağı 20 m/s ile atılıyor. (a) Süre (b) çarpma hızı? [Kitap: 3 s; 50 m/s]
+@cozum
+Aşağı pozitif: $105 = 20t + 5t^2 \Rightarrow t^2 + 4t - 21 = 0 \Rightarrow (t + 7)(t - 3) = 0$, $t = 3$ s. $v = 20 + 10(3) = 50$ m/s.
+@son
+
+@ornek Problem 2.16 · Kuyu ve ses
+Bırakılan taşın suya çarpma sesi 4.5 s sonra duyuluyor; ses 340 m/s. Derinlik? [Kitap: 90 m]
+@cozum
+Düşme süresi $t_1$, sesin süresi $4.5 - t_1$: $h = 5t_1^2 = 340(4.5 - t_1)$.
+$$ 5t_1^2 + 340t_1 - 1530 = 0 \ \Rightarrow\ t_1^2 + 68t_1 - 306 = 0 \ \Rightarrow\ t_1 = \frac{-68 + \sqrt{68^2 + 4(306)}}{2} = 4.24\ \text{s} $$
+$h = 5(4.24)^2 = 90$ m.
+@son
+
+@ornek Problem 2.17 · Pencere
+Çatıdan bırakılan top 1.80 m'lik pencereyi 0.2 s'de geçiyor. Çatı pencerenin üst kenarından ne kadar yukarıda? [Kitap: 3.2 m]
+@cozum
+Üst kenardaki hız $v$: $1.8 = v(0.2) + 5(0.2)^2 \Rightarrow v = 8$ m/s. Çatıdan oraya: $h = v^2/2g = 64/20 = 3.2$ m.
+@son
+
+@ornek Problem 2.18 · Maymun ve kamyonet
+6 m'lik daldaki maymun 20 m/s ile gelen kamyonetin kasasına düşmek istiyor. Kamyonet ne kadar uzaktayken bırakmalı? [Kitap: 22 m]
+@cozum
+Düşme süresi $t = \sqrt{2(6)/10} = 1.10$ s (kasa yüksekliği ihmal). $d = 20 \times 1.10 = 22$ m.
+@son
+
+@ornek Problem 2.19 · Hokkabaz
+Topu attıktan sonra 9 m ötedeki kapıya 5 m/s ile gidip dönüyor ve topu yakalıyor. Atış hızı? [Kitap: 18 m/s]
+@cozum
+Gidiş-dönüş $18/5 = 3.6$ s. Top bu sürede çıkıp inmeli: çıkış 1.8 s, $v_0 = gt = 10(1.8) = 18$ m/s.
+@son
+
+@ornek Problem 2.20 · Tavana ulaşan top
+Top 5 m'lik tavana ancak erişiyor. (a) İlk hız? (b) Top tavandayken ikinci top aynı hızla atılıyor; ne zaman, nerede karşılaşırlar? [Kitap: 10 m/s; 0.5 s, 3.75 m]
+@cozum
+(a) $v_0 = \sqrt{2gh} = \sqrt{100} = 10$ m/s.
+
+(b) İkinci atış anı $t = 0$: 1. top $y_1 = 5 - 5t^2$, 2. top $y_2 = 10t - 5t^2$. Eşitlenince $5 = 10t \Rightarrow t = 0.5$ s, $y = 5 - 1.25 = 3.75$ m.
+@son
+
+=== grafikler-ozet | Grafiklerden hareket okuma ve ünite özeti | 20
+> Eğim ve alan: x–t, v–t ve a–t grafikleri arasında geçiş; değişken ivmede integral; formül özeti ve sınav tipi sorular.
+
+## Eğim ve alan
+
+Hareket grafikleri arasında iki işlemle geçilir:
+- **Eğim** (türev) bir üst grafikten bir alttakine götürür: $x$–$t$ eğimi $v$, $v$–$t$ eğimi $a$.
+- **Alan** (integral) bir alt grafikten bir üsttekine götürür: $v$–$t$ altındaki alan $\Delta x$, $a$–$t$ altındaki alan $\Delta v$.
+
+$$ \Delta x = \int_{t_i}^{t_s} v\,dt, \qquad \Delta v = \int_{t_i}^{t_s} a\,dt $$
+
+@cizim vt-alan | $v = 2 + 1.5t$ hareketinde ilk 4 s'deki yer değiştirme, yamuğun alanıdır: $\tfrac12(2 + 8)(4) = 20$ m.
+
+@dikkat
+Zaman ekseninin altındaki alan **negatif** sayılır (cisim $-x$ yönünde gidiyor). Yer değiştirme için alanlar işaretleriyle toplanır; alınan yol için büyüklükleri toplanır.
+@son
+
+## Değişken ivme
+
+İvme sabit değilse dört denklem **kullanılamaz**; integral almak gerekir. Kural: $\int t^n\,dt = \dfrac{t^{n+1}}{n+1}$.
+
+@ornek Zamanla artan ivme
+Durgun hâlden başlayan bir aracın ivmesi $a(t) = 2t$ (m/s²). $t = 3$ s'de hızı ve aldığı yol nedir?
+@cozum
+$$ v(t) = \int_0^t 2t'\,dt' = t^2 \ \Rightarrow\ v(3) = 9\ \text{m/s} $$
+$$ x(t) = \int_0^t t'^2\,dt' = \frac{t^3}{3} \ \Rightarrow\ x(3) = 9\ \text{m} $$
+Sabit ivme formülü kullanılsaydı, örneğin ortalama ivmeyle, sonuç yanlış çıkardı.
+@son
+
+## Formül özeti
+
+| Kavram | Bağıntı |
+|---|---|
+| Yer değiştirme | $\Delta x = x_s - x_i$ |
+| Ortalama hız | $v_{\text{ort}} = \Delta x / \Delta t$ |
+| Anlık hız ve ivme | $v = dx/dt$, $a = dv/dt$ |
+| Sabit ivme 1 | $v_s = v_i + at$ |
+| Sabit ivme 2 | $\Delta x = v_i t + \tfrac12 at^2$ |
+| Sabit ivme 3 | $v_s^2 = v_i^2 + 2a\Delta x$ |
+| Sabit ivme 4 | $\Delta x = \tfrac12(v_i + v_s)t$ |
+| Serbest düşme | $a = -g$, $h_{\text{maks}} = v_0^2/2g$, $t_{\text{tepe}} = v_0/g$ |
+
+## Sınav tipi sorular
+
+@ornek İki aşamalı hareket
+Bir roket durgun hâlden 4.0 m/s² ivmeyle 10 s boyunca düşey yukarı çıkıyor, sonra yakıtı bitiyor. Roket en fazla kaç m yükselir?
+@cozum
+**1. aşama** (motorlu): $v_1 = 4.0 \times 10 = 40$ m/s, $y_1 = \tfrac12(4.0)(10)^2 = 200$ m.
+
+**2. aşama** (serbest düşme, ilk hız 40 m/s): tepede $v = 0$.
+$$ \Delta y = \frac{v_1^2}{2g} = \frac{1600}{20} = 80\ \text{m} $$
+En büyük yükseklik $200 + 80 = 280$ m. Yakıt bitince roket hemen düşmeye başlamaz; önce yavaşlayarak yükselmeye devam eder.
+@son
+
+@ornek Grafikten yol ve yer değiştirme
+Bir cismin hızı 0–4 s arasında $+6$ m/s, 4–6 s arasında düzgün olarak $+6$ m/s'den $-2$ m/s'ye iniyor ($v = 0$ anı $t = 5.5$ s). 0–6 s arasında yer değiştirmesi ve aldığı yol nedir?
+@cozum
+Alanlar: 0–4 s dikdörtgen $6 \times 4 = 24$ m. 4–5.5 s üçgen $\tfrac12(1.5)(6) = 4.5$ m. 5.5–6 s üçgen (eksenin altında) $\tfrac12(0.5)(2) = 0.5$ m.
+
+Yer değiştirme: $24 + 4.5 - 0.5 = 28$ m. Alınan yol: $24 + 4.5 + 0.5 = 29$ m.
+@son
+
+@soru Durgun hâlden düzgün hızlanan bir araba ilk 2 s'de 8 m yol alıyor. Sonraki 2 s'de kaç m yol alır? || $\tfrac12 a (2)^2 = 8 \Rightarrow a = 4$ m/s². 4 s'de toplam $\tfrac12(4)(16) = 32$ m; sonraki 2 s'de $32 - 8 = 24$ m. (Ardışık eşit sürelerde alınan yollar 1 : 3 : 5 : … oranındadır.)
+@soru Bir taş kuyuya bırakılıyor, 2.5 s sonra suya çarpma sesi duyuluyor. Sesin yolculuk süresini ihmal ederek kuyunun derinliğini bul. || $h = \tfrac12 g t^2 = 5 \times 6.25 = 31.25$ m.
+@soru $a$–$t$ grafiğinde 0–3 s arasında $a = 2$ m/s², 3–5 s arasında $a = -1$ m/s². İlk hız 0 ise $t = 5$ s'deki hız nedir? || Alan: $2 \times 3 - 1 \times 2 = 4$ m/s. $v(5) = 0 + 4 = 4$ m/s.

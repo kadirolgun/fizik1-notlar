@@ -1,0 +1,561 @@
+@unite Newton'un hareket yasaları
+@ozet Karaoğlu, Bölüm 4 · Kuvvet ve kütle, üç hareket yasası, serbest cisim diyagramı, eğik düzlem, ipler ve makaralar, sürtünme ve dairesel harekette dinamik.
+
+=== birinci-yasa | Kuvvet, kütle ve Newton'un birinci yasası | 14
+> Hareketin nedeni ne değildir: eylemsizlik, eylemsiz çerçeve, kuvvetin vektör olarak toplanması ve kütle.
+
+## Kuvvet
+
+**Kuvvet**, bir cismin hareket durumunu değiştirebilen etkidir: iten, çeken, döndüren. Kuvvetler iki gruba ayrılır:
+- **Temas kuvvetleri:** ipteki gerilme, yüzeyin normal kuvveti, sürtünme, itme.
+- **Alan kuvvetleri:** temas olmadan etki eder; yerçekimi, elektrik ve manyetik kuvvet.
+
+Kuvvet bir **vektördür**: birden fazla kuvvet varsa cismin davranışını **net kuvvet** $\sum\vec F$ (vektörel toplam) belirler. Birimi newton'dur: $1\ \text{N} = 1\ \text{kg·m/s}^2$.
+
+## Birinci yasa: eylemsizlik
+
+Aristoteles'ten beri insanlar hareketin sürmesi için bir kuvvet gerektiğini düşündü. Galileo ve Newton bunun tersini gösterdi:
+
+@not Newton'un birinci yasası
+Bir cisme etki eden net kuvvet sıfırsa, cisim duruyorsa durmaya, hareket ediyorsa **sabit hızla düz bir çizgide** hareket etmeye devam eder.
+@son
+
+Yani kuvvet hareketin **nedeni** değil, hareketteki **değişimin** (ivmenin) nedenidir. Buz üzerinde itilen bir disk uzun süre gider; durmasının nedeni bir kuvvetin "bitmesi" değil, sürtünme kuvvetidir. Cismin hareket durumunu koruma eğilimine **eylemsizlik** denir.
+
+$\sum\vec F = 0$ olan ve dolayısıyla ivmesiz hareket eden cisim **dengededir**. Duran kitap da, sabit hızla giden araba da dengededir.
+
+## Eylemsiz çerçeve
+
+Birinci yasa her gözlemci için geçerli değildir. Hızlanan bir otobüsün içinde, hiçbir kuvvet etki etmediği hâlde topun geriye yuvarlandığını görürsün. Birinci yasanın geçerli olduğu çerçevelere **eylemsiz referans çerçevesi** denir. Eylemsiz bir çerçeveye göre sabit hızla giden her çerçeve de eylemsizdir; ivmeli çerçeveler değildir. Yeryüzü, çoğu problem için yeterince iyi bir eylemsiz çerçevedir.
+
+## Kütle
+
+**Kütle**, bir cismin hızındaki değişime karşı gösterdiği direncin, yani eylemsizliğinin ölçüsüdür. Aynı kuvvet uygulandığında kütlesi büyük cisim daha az ivmelenir. Kütle:
+- skalerdir ve SI birimi kilogramdır;
+- cismin kendine ait bir özelliğidir; nerede ölçüldüğüne bağlı değildir;
+- **ağırlıktan farklıdır**: ağırlık bir kuvvettir ve bulunulan yere göre değişir (sonraki bölüm).
+
+@soru Sabit hızla giden bir arabaya etki eden net kuvvet nedir? || Sıfır. Sabit hız ivme olmadığı anlamına gelir; motorun itmesi sürtünme ve hava direncini tam dengeler.
+@soru Uzay boşluğunda motoru kapatılan bir roket ne yapar? || Birinci yasaya göre sabit hızla düz bir çizgide gitmeye devam eder; durmak için bir kuvvete ihtiyaç vardır.
+@soru Ani fren yapan otobüste yolcular neden öne savrulur? || Eylemsizlik: gövdeleri hareket durumunu korur. Otobüs (ivmeli çerçeve) yavaşlarken yolcular yere göre aynı hızla gitmeye devam eder.
+
+=== ikinci-ucuncu | İkinci ve üçüncü yasa; ağırlık ve normal kuvvet | 16
+> F = ma, etki-tepki çiftleri, ağırlık, normal kuvvet ve serbest cisim diyagramı çizme kuralları.
+
+## İkinci yasa
+
+Deney, bir cismin ivmesinin net kuvvetle doğru, kütleyle ters orantılı olduğunu gösterir:
+
+$$ \sum\vec F = m\,\vec a $$
+
+Bu bir vektör denklemidir; bileşenleri ayrı ayrı yazılır:
+
+$$ \sum F_x = m a_x, \qquad \sum F_y = m a_y $$
+
+İvme her zaman **net kuvvetle aynı yöndedir**; hızla aynı yönde olmak zorunda değildir.
+
+## Ağırlık
+
+Dünya'nın bir cisme uyguladığı çekim kuvvetine **ağırlık** denir. Serbest düşen bir cisimde tek kuvvet ağırlıktır ve ivme $g$'dir; ikinci yasa:
+
+$$ F_g = m g $$
+
+70 kg kütleli bir öğrencinin ağırlığı $70 \times 10 = 700$ N'dur. Ay'da kütlesi yine 70 kg'dır ama ağırlığı altıda birine iner ($g_{\text{Ay}} \approx 1.6$ m/s²).
+
+## Üçüncü yasa
+
+@not Newton'un üçüncü yasası
+İki cisim etkileştiğinde, 1. cismin 2. cisme uyguladığı kuvvet, 2. cismin 1. cisme uyguladığı kuvvetle büyüklükçe eşit ve yönce zıttır: $\vec F_{12} = -\vec F_{21}$.
+@son
+
+Bu kuvvetlere **etki-tepki çifti** denir. İki önemli nokta:
+- Etki ve tepki **farklı cisimlere** etki eder; bu yüzden birbirini **dengelemez**.
+- Aynı türdendirler: çekim kuvvetinin tepkisi çekim kuvvetidir, temas kuvvetinin tepkisi temas kuvvetidir.
+
+Masadaki bir kitabı düşün. Kitabın ağırlığı (Dünya'nın kitaba çekimi) ile masanın kitaba normal kuvveti eşit ve zıttır, ama bunlar etki-tepki çifti **değildir**: ikisi de aynı cisme (kitaba) etki eder ve farklı türdendir. Ağırlığın tepkisi, kitabın Dünya'yı yukarı çekmesidir.
+
+## Normal kuvvet
+
+Bir yüzey, üzerindeki cisme yüzeye **dik** bir kuvvet uygular: **normal kuvvet** $\vec N$ (ya da $\vec n$). Normal kuvvet ağırlığa eşit olmak zorunda değildir; ne kadar olacağını ikinci yasa belirler.
+
+@ornek Asansörde tartı
+70 kg kütleli bir kişi asansörde bir banyo tartısının üstünde duruyor. Tartı, kişiye uyguladığı normal kuvveti gösterir. Asansör (a) sabit hızla giderken, (b) 2.0 m/s² ile yukarı hızlanırken, (c) 2.0 m/s² ivmeyle aşağı hızlanırken tartı ne gösterir?
+@cozum
+Kişiye iki kuvvet etki eder: yukarı $N$, aşağı $mg$. Yukarı pozitif, $\sum F_y = N - mg = ma$:
+$$ N = m(g + a) $$
+(a) $a = 0$: $N = 70(10) = 700$ N.
+
+(b) $a = +2.0$: $N = 70(12) = 840$ N. Kişi kendini daha ağır hisseder.
+
+(c) $a = -2.0$: $N = 70(8) = 560$ N. Kendini hafif hisseder. İp koparsa ($a = -g$) $N = 0$: ağırlıksızlık hissi.
+@son
+
+## Serbest cisim diyagramı
+
+Newton yasalarıyla problem çözmenin en önemli adımı **serbest cisim diyagramıdır** (SCD): incelenen cisim tek başına çizilir ve **ona etki eden** bütün kuvvetler oklarla gösterilir.
+
+1. Cismi seç ve çevresinden ayır.
+2. Alan kuvvetini çiz: ağırlık $mg$, aşağı.
+3. Cismin **dokunduğu** her şeyi bul; her temas noktası için bir kuvvet ekle (yüzey: normal ve sürtünme; ip: gerilme, ip boyunca ve cisimden dışarı).
+4. Cismin başka cisimlere uyguladığı kuvvetleri ve "ivme kuvveti" ($ma$) gibi uydurma kuvvetleri **çizme**.
+5. Eksenleri ivme yönüne paralel seç.
+
+@soru 2.0 kg'lık bir cisme 6.0 N doğu ve 8.0 N kuzey yönünde iki kuvvet etki ediyor. İvmesi nedir? || Net kuvvet $\sqrt{36 + 64} = 10$ N; $a = 10/2.0 = 5.0$ m/s², doğunun 53° kuzeyine.
+@soru Bir at arabayı çekiyor. Üçüncü yasaya göre araba da atı aynı kuvvetle geri çekiyorsa sistem nasıl hareket eder? || Etki-tepki farklı cisimlere etki eder. Arabanın hareketini yalnızca arabaya etki eden kuvvetler belirler: atın çekmesi sürtünmeden büyükse araba ivmelenir. Atı ise yerin ona uyguladığı sürtünme ileri iter.
+@soru Asansörde tartı 500 N, kişinin ağırlığı 600 N gösteriyor. Asansörün ivmesi nedir? || $m = 60$ kg; $a = (500 - 600)/60 = -1.67$ m/s², yani aşağı yönde (aşağı hızlanıyor ya da yukarı giderken yavaşlıyor).
+
+=== uygulamalar | Uygulamalar: eğik düzlem, ipler ve makaralar | 22
+> Newton yasalarının standart problem tipleri: eğik düzlem, bağlı cisimler, Atwood makinesi ve masa üstü makara.
+
+## Eğik düzlem
+
+$\theta$ eğimli sürtünmesiz bir düzlemdeki blok için eksenleri **düzleme paralel** ($x$) ve **dik** ($y$) seçmek işi kolaylaştırır. Bu eksenlerde ağırlığın bileşenleri:
+
+$$ mg\sin\theta \ \text{(düzlem boyunca aşağı)}, \qquad mg\cos\theta \ \text{(düzleme dik, içeri)} $$
+
+@cizim egik-duzlem | 30° eğimli düzlemde duran blok. Ağırlık iki bileşene ayrılır (kesikli): düzlem boyunca $mg\sin\theta$ ve düzleme dik $mg\cos\theta$. Normal kuvvet dik bileşeni, statik sürtünme ise paralel bileşeni dengeler.
+
+Düzleme dik yönde ivme yoktur: $N = mg\cos\theta$. Sürtünme yoksa düzlem boyunca:
+
+$$ a = g\sin\theta $$
+
+İvme kütleye bağlı değildir. $\theta = 90°$'de serbest düşme ($a = g$), $\theta = 0$'da hareketsizlik verir.
+
+@ornek Eğik düzlemde kayan kutu
+5.0 kg'lık bir kutu 30° eğimli, 4.0 m uzunluğundaki sürtünmesiz bir rampanın tepesinden serbest bırakılıyor. Normal kuvveti, ivmeyi ve rampanın dibindeki hızı bul.
+@cozum
+$$ N = mg\cos30° = 5.0(10)(0.866) = 43.3\ \text{N} $$
+$$ a = g\sin30° = 5\ \text{m/s}^2 $$
+$$ v^2 = 0 + 2(5)(4.0) = 40 \ \Rightarrow\ v = 6.3\ \text{m/s} $$
+@son
+
+## İpler ve gerilme
+
+Kütlesi ihmal edilen bir ip, her noktasında aynı büyüklükte **gerilme** $T$ taşır ve kuvveti ip boyunca iletir. Sürtünmesiz ve kütlesiz bir makara ipin yönünü değiştirir ama gerilmesini değiştirmez. Birbirine gergin iple bağlı cisimlerin ivmelerinin büyüklüğü aynıdır.
+
+**Bağlı cisimler için yöntem:** Her cisim için ayrı SCD çiz, her biri için ikinci yasayı yaz, denklemleri birlikte çöz. Bilinmeyenler genellikle $a$ ve $T$'dir.
+
+## Atwood makinesi
+
+İki kütle bir makaradan geçen iple asılıdır; $m_2 > m_1$ ise $m_2$ iner, $m_1$ çıkar.
+
+@cizim atwood | Atwood makinesi. İki cisme de aynı gerilme $T$ etki eder; ivmelerin büyüklüğü eşit, yönleri zıttır.
+
+Her cisim için hareket yönü pozitif seçilirse:
+$$ m_1:\ T - m_1 g = m_1 a, \qquad m_2:\ m_2 g - T = m_2 a $$
+Taraf tarafa toplanınca $T$ yok olur:
+
+$$ a = \frac{m_2 - m_1}{m_1 + m_2}\,g, \qquad T = \frac{2m_1m_2}{m_1 + m_2}\,g $$
+
+@ornek Atwood makinesi
+$m_1 = 2.0$ kg, $m_2 = 3.0$ kg. İvmeyi ve ipteki gerilmeyi bul.
+@cozum
+$$ a = \frac{3.0 - 2.0}{5.0}(10) = 2.0\ \text{m/s}^2 $$
+$$ T = \frac{2(2.0)(3.0)}{5.0}(10) = 24\ \text{N} $$
+Kontrol: $T$, $m_1g = 20$ N ile $m_2g = 30$ N arasında olmalı (biri yukarı, diğeri aşağı ivmelenir). ✓
+@son
+
+## Masa üstünde blok, asılı kütle
+
+Sürtünmesiz yatay masadaki $m_1$ bloğu, masanın kenarındaki makaradan geçen iple asılı $m_2$ kütlesine bağlı olsun.
+$$ m_1:\ T = m_1 a, \qquad m_2:\ m_2 g - T = m_2 a \ \Rightarrow\ a = \frac{m_2}{m_1 + m_2}\,g $$
+
+@ornek Masa üstü makara
+$m_1 = 4.0$ kg, $m_2 = 1.0$ kg, masa sürtünmesiz. İvme ve gerilme nedir?
+@cozum
+$$ a = \frac{1.0}{5.0}(10) = 2.0\ \text{m/s}^2, \qquad T = m_1 a = 8.0\ \text{N} $$
+Gerilme, asılı kütlenin ağırlığından (10 N) küçüktür; öyle olmasa $m_2$ ivmelenemezdi.
+@son
+
+@soru Atwood makinesinde kütleler eşitse ne olur? || $a = 0$: sistem durur ya da sabit hızla hareketine devam eder; $T = mg$.
+@soru Sürtünmesiz 37° eğik düzlemde bloğun ivmesi nedir? || $a = g\sin37° = 10(0.60) = 6.0$ m/s².
+@soru Yatay sürtünmesiz zeminde birbirine değen 2 kg ve 3 kg'lık iki blok, 2 kg'lık olana uygulanan 10 N'luk kuvvetle itiliyor. Blokların birbirine uyguladığı kuvvet nedir? || Sistem ivmesi $10/5 = 2$ m/s². Arka bloğun öndekine kuvveti $3 \times 2 = 6$ N.
+
+=== surtunme | Sürtünme kuvveti | 18
+> Statik ve kinetik sürtünme, sürtünme katsayısı, sürtünmeli eğik düzlem ve bağlı cisimler.
+
+## Sürtünmenin iki türü
+
+Bir yüzey üzerindeki cisme, yüzeye paralel ve kaymaya (ya da kayma eğilimine) **karşı** bir **sürtünme kuvveti** etki eder.
+
+**Statik sürtünme** $f_s$: cisim kaymazken etki eder. Büyüklüğü sabit değildir; cismi hareketsiz tutmak için ne gerekiyorsa o kadardır, ama bir üst sınırı vardır:
+
+$$ f_s \le \mu_s N $$
+
+**Kinetik sürtünme** $f_k$: cisim kayarken etki eder; büyüklüğü yaklaşık sabittir:
+
+$$ f_k = \mu_k N $$
+
+$\mu_s$ ve $\mu_k$ boyutsuz **sürtünme katsayılarıdır**; yüzeylerin cinsine bağlıdır. Genellikle $\mu_k < \mu_s$: bir cismi harekete geçirmek, hareket hâlinde tutmaktan zordur.
+
+@cizim surtunme-grafik | Yatay itilen bir kutuda sürtünme kuvveti. Kutu kaymazken statik sürtünme uygulanan kuvvete eşittir ve onunla birlikte artar. $\mu_s N$'ye ulaşınca kutu kaymaya başlar; sürtünme daha küçük ve sabit $\mu_k N$ değerine düşer.
+
+| Yüzeyler | $\mu_s$ | $\mu_k$ |
+|---|---|---|
+| Kuru beton üzerinde lastik | 1.0 | 0.8 |
+| Çelik üzerinde çelik | 0.74 | 0.57 |
+| Buz üzerinde buz | 0.1 | 0.03 |
+| Teflon üzerinde teflon | 0.04 | 0.04 |
+
+@dikkat Normal kuvveti her zaman hesapla
+$N = mg$ yalnızca yatay zeminde ve düşey ek kuvvet yokken geçerlidir. Eğik düzlemde $N = mg\cos\theta$'dır; açılı itme ya da çekmede kuvvetin düşey bileşeni $N$'yi değiştirir.
+@son
+
+## Sürtünmeli yatay hareket
+
+@ornek Kutuyu itmek
+20 kg'lık bir kutu yatay zeminde; $\mu_s = 0.50$, $\mu_k = 0.30$. Kutuya (a) 80 N, (b) 120 N yatay kuvvet uygulanıyor. Her durumda sürtünme kuvveti ve ivme nedir?
+@cozum
+$N = mg = 200$ N. Statik sürtünmenin sınırı $\mu_s N = 100$ N.
+
+(a) 80 N, sınırdan küçük: kutu kımıldamaz. Statik sürtünme tam 80 N'dur (100 N değil!), $a = 0$.
+
+(b) 120 N, sınırı aşar: kutu kayar. Kinetik sürtünme $f_k = 0.30(200) = 60$ N.
+$$ a = \frac{120 - 60}{20} = 3.0\ \text{m/s}^2 $$
+@son
+
+@ornek Fren mesafesi ve sürtünme
+Kuru asfaltta ($\mu_k = 0.70$) kilitli tekerleklerle fren yapan bir araç 25 m/s hızdan ne kadar mesafede durur?
+@cozum
+Tek yatay kuvvet sürtünme: $\mu_k mg = ma \Rightarrow a = \mu_k g = 7.0$ m/s² (yavaşlatıcı).
+$$ d = \frac{v^2}{2a} = \frac{625}{2(7.0)} = 44.6\ \text{m} $$
+Sonuç kütleye bağlı değildir. Islak yolda $\mu_k$ yarıya inerse mesafe iki katına çıkar.
+@son
+
+## Eğik düzlemde sürtünme
+
+Eğik düzlemde duran bir blok için statik sürtünme yukarı doğru $mg\sin\theta$ kadardır. Açı artırıldıkça bu değer büyür; blok, $mg\sin\theta = \mu_s mg\cos\theta$ olduğunda kaymaya başlar:
+
+$$ \tan\theta_c = \mu_s $$
+
+Bu, statik sürtünme katsayısını ölçmenin basit bir yoludur. Kinetik katsayı da benzer biçimde, bloğun **sabit hızla** kaydığı açıdan bulunur: $\tan\theta = \mu_k$.
+
+Bir blok sürtünmeli eğik düzlemde aşağı kayarken ivmesi:
+
+$$ a = g(\sin\theta - \mu_k\cos\theta) $$
+
+## Sürtünmeli bağlı cisimler
+
+@ornek Sürtünmeli masa
+Önceki bölümdeki masa üstü makara sisteminde ($m_1 = 4.0$ kg masada, $m_2 = 1.0$ kg asılı) masa ile blok arasında $\mu_k = 0.20$ olsun. Sistemin ivmesi nedir?
+@cozum
+$m_1$ için: $T - \mu_k m_1 g = m_1 a$. $m_2$ için: $m_2 g - T = m_2 a$. Toplayınca:
+$$ a = \frac{m_2 - \mu_k m_1}{m_1 + m_2}\,g = \frac{1.0 - 0.80}{5.0}(10) = 0.40\ \text{m/s}^2 $$
+Sürtünme ivmeyi 2.0'dan 0.40 m/s²'ye indirdi. $m_2 < \mu_s m_1$ olsaydı sistem hiç harekete geçmezdi.
+@son
+
+@soru Bir blok 25°'lik eğimde kaymaya başlıyor. $\mu_s$ nedir? || $\mu_s = \tan25° = 0.47$.
+@soru 10 kg'lık bir kutuya 50 N'luk kuvvet yatayın 30° üstünden uygulanıyor. Normal kuvvet nedir? || Kuvvetin düşey bileşeni $50\sin30° = 25$ N yukarı. $N = mg - 25 = 100 - 25 = 75$ N.
+@soru Sürtünme kuvveti hareket yönünde olabilir mi? || Evet. Yürürken ayağın yere geriye doğru kuvvet uygular; statik sürtünme seni ileri iter. Kamyon kasasındaki kutuyu da statik sürtünme kamyonla birlikte ileri hızlandırır.
+
+=== dairesel-dinamik | Dairesel harekette Newton yasaları | 18
+> Merkezcil kuvvet ayrı bir kuvvet değildir: düz ve eğimli viraj, düşey çember ve konik sarkaç.
+
+## Merkezcil kuvvet
+
+Ünite 3'te düzgün dairesel harekette ivmenin merkeze doğru ve $v^2/r$ büyüklüğünde olduğunu gördük. İkinci yasaya göre bu ivmeyi bir **net kuvvet** sağlamalıdır:
+
+$$ \sum F_r = m\frac{v^2}{r} \quad \text{(merkeze doğru)} $$
+
+@dikkat Merkezcil kuvvet yeni bir kuvvet değildir
+SCD'ye "merkezcil kuvvet" diye ayrı bir ok çizilmez. Merkezcil kuvvet, var olan kuvvetlerin (gerilme, sürtünme, normal, çekim) merkeze doğru bileşenlerinin **toplamının adıdır**. İpi kesilen taş merkezden uzaklaşmaz, o anki hız yönünde, teğet olarak düz gider.
+@son
+
+## Düz virajda araba
+
+Yatay virajda arabayı merkeze doğru çeken tek kuvvet lastiklerle yol arasındaki **statik sürtünmedir** (tekerlek yana kaymadığı için statik). En büyük güvenli hız, sürtünmenin sınır değerine ulaştığı hızdır:
+
+$$ \mu_s mg = m\frac{v_{\text{maks}}^2}{r} \ \Rightarrow\ v_{\text{maks}} = \sqrt{\mu_s g r} $$
+
+@ornek Güvenli viraj hızı
+Yarıçapı 50 m olan düz bir virajda $\mu_s = 0.60$. En büyük güvenli hız nedir?
+@cozum
+$$ v_{\text{maks}} = \sqrt{0.60(10)(50)} = \sqrt{300} = 17.3\ \text{m/s} \approx 62\ \text{km/sa} $$
+Kütleye bağlı değil: kamyon ve bisiklet için aynı. Buzlu yolda $\mu_s = 0.1$ olursa hız $\sqrt{50} = 7.1$ m/s'ye iner.
+@son
+
+## Eğimli viraj
+
+Viraj $\theta$ açısıyla içe doğru eğimli yapılırsa normal kuvvetin yatay bileşeni de merkeze doğrudur. Sürtünme hiç gerekmeyecek **tasarım hızı** için:
+$$ N\cos\theta = mg, \qquad N\sin\theta = m\frac{v^2}{r} \ \Rightarrow\ \tan\theta = \frac{v^2}{rg} $$
+
+@ornek Eğim açısı
+100 m yarıçaplı bir viraj, 20 m/s (72 km/sa) hızla giden araçların sürtünmesiz dönebileceği şekilde eğimlendirilecek. Açı ne olmalı?
+@cozum
+$$ \tan\theta = \frac{20^2}{100(10)} = 0.40 \ \Rightarrow\ \theta = 21.8° $$
+@son
+
+## Düşey çember
+
+İpin ucunda düşey çember çizen bir kova (ya da lunapark trenindeki bir vagon) için gerilme çemberin farklı noktalarında farklıdır.
+
+**En üst noktada** gerilme ve ağırlık ikisi de aşağı, yani merkeze doğrudur:
+$$ T_{\text{üst}} + mg = m\frac{v^2}{r} $$
+**En alt noktada** gerilme yukarı (merkeze doğru), ağırlık aşağıdır:
+$$ T_{\text{alt}} - mg = m\frac{v^2}{r} $$
+
+İp gevşememesi için üstte $T \ge 0$ olmalı. Bu, en üstteki **en küçük hızı** verir:
+
+$$ v_{\text{min, üst}} = \sqrt{g r} $$
+
+Bu hızda kovadaki su dökülmez: su da kova da tam $g$ ivmesiyle "düşer", su kovanın dibine bastırmaz ama ayrılmaz da.
+
+@ornek Kova
+1.0 m uzunluğundaki ipin ucunda 2.0 kg'lık bir kova düşey çemberde döndürülüyor. (a) Su dökülmemesi için en üstteki en küçük hız nedir? (b) Kova en altta 6.0 m/s ile geçerken ipteki gerilme nedir?
+@cozum
+(a) $v_{\text{min}} = \sqrt{10(1.0)} = 3.2$ m/s.
+
+(b) $T = mg + mv^2/r = 2.0(10) + 2.0(36)/1.0 = 20 + 72 = 92$ N. Gerilme, kovanın ağırlığının 4.6 katıdır.
+@son
+
+## Konik sarkaç
+
+$L$ uzunluğundaki ipin ucundaki cisim, ip düşeyle $\theta$ açısı yapacak biçimde yatay bir çemberde dönüyor olsun. Yarıçap $r = L\sin\theta$.
+$$ T\cos\theta = mg, \qquad T\sin\theta = m\frac{v^2}{r} \ \Rightarrow\ v = \sqrt{r g\tan\theta} $$
+
+@soru Bir otomobil tümsek bir köprünün tepesinden (eğrilik yarıçapı 40 m) geçerken hangi hızda tekerlekleri yerden kesilir? || Tepede $mg - N = mv^2/r$; $N = 0$ için $v = \sqrt{gr} = \sqrt{400} = 20$ m/s.
+@soru Düz virajda araç kaymaya başlarsa hangi yöne gider? || Sürtünme yetersiz kaldığı için gereken merkezcil kuvvet sağlanamaz; araç virajın dışına doğru, daha büyük yarıçaplı bir yola kayar.
+@soru Düşey çemberin en altında ipteki gerilme neden ağırlıktan büyüktür? || Net kuvvet yukarı (merkeze) doğru $mv^2/r$ olmalı: $T = mg + mv^2/r > mg$.
+
+=== kitap-test | Kitap testi (Bölüm 4) | 15
+> Karaoğlu, Bölüm 4 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler (g = 10 m/s²).
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. Kavram sorularında kitabın beklediği cevabı verip gerekirse inceliği ayrıca not ettim.
+
+@soru **1.** Bisiklet ile kamyon kafa kafaya çarpışıyor. Hangisi yanlıştır? (a) Bisiklet üzerindeki kuvvet daha büyük (b) Kamyon üzerindeki kuvvet daha büyük (c) Kuvvetler eşit (d) Hepsi || **(a) ve (b) yanlıştır, (c) doğrudur.** Etki–tepki kuvvetleri eşit büyüklükte, zıt yönlüdür. Bisikletin *ivmesi* büyüktür, kuvveti değil. Tek seçenek istenirse soru büyük olasılıkla "hangisi doğrudur" olacaktı: (c).
+@soru **2.** Düşen topu zeminden tekrar yükselten kuvvet? || **(d) Normal tepki kuvveti.**
+@soru **3.** Hangisi yanlıştır? (a) Duran arabada net kuvvet sıfır (b) Sabit hızlı arabada net kuvvet sıfır (c) Hızlanan arabanın ivmesi sıfır (d) Sabit hızlı arabanın ivmesi sıfır || **(c).**
+@soru **4.** Fren yapan arabayı durduran kuvvet? || **(b) Sürtünme kuvveti** (yolun tekerleklere uyguladığı).
+@soru **5.** Eğik atışta maksimum yükseklikte hangisi doğru? || **(c) Taş üzerinde yerçekimi ivmesi vardır.** Kuvvet sıfır değildir ($mg$), yatay kuvvet yoktur.
+@soru **6.** Sürtünme 6 N; 2 kg cisim yatay 8 N ile çekiliyor. İvme? || **(a) 1 m/s².** $(8 - 6)/2$.
+@soru **7.** Penceresiz trende yerdeki top ileri yuvarlanmaya başlıyor. Hangileri olabilir? I. Tren yavaşlıyor II. Hızlanıyor III. Yokuş yukarı IV. Yokuş aşağı || **(b) I ve IV.** Tren yavaşlarken top eylemsizlikle ileri gider; yokuş aşağıda yerçekimi bileşeni topu ileri yuvarlar.
+@soru **8.** Halat çekmede kim kazanır? || **(c) Yerde sürtünme kuvveti büyük olan.** İp iki kişiye eşit kuvvet uygular; farkı yerin sürtünme kuvveti yaratır.
+@soru **9.** Newton yasaları hangi gözlemciler için geçerli değil? || **(c) İvmeli gözlemciler.**
+@soru **10.** Serbest düşen asansörün tavanından kopan vida, asansördeki gözlemciye göre? || **(c) Havada asılı durur.** Vida ve asansör aynı $g$ ivmesiyle düşer.
+@soru **11.** Hangileri yanlış? I. Uzayda kütle sıfır II. Uzayda ağırlık sıfır III. Ay'da kütle küçük IV. Ay'da ağırlık küçük || **(c) I ve III.** Kütle her yerde aynıdır. Gök cisimlerinden uzakta ağırlık sıfıra yaklaşır; Ay'da ağırlık küçüktür.
+@soru **12.** 1 kg cisim dikey yukarı 4 m/s² ile yükseliyor. $F$? || **(c) 14 N.** $F - mg = ma \Rightarrow F = 1(10 + 4)$.
+@soru **13.** Asansörde bırakılan çanta düşmüyor. Hangileri olabilir? I. Serbest düşme II. Sabit hızla iniyor III. Aşağı $g$ ile hızlanıyor IV. Yukarı $g$ ile hızlanıyor || **(b) I ve III** (ikisi aynı durumdur).
+@soru **14.** Sürtünme kuvveti için hangisi doğru? (a) Her zaman harekete zıt (b) Her zaman $mg$ ile orantılı (c) Her zaman $N$ ile orantılı (d) Her zaman yüzeye dik || **(a)**, kitabın beklediği cevap budur: sürtünme yüzeylerin *bağıl* hareketine ya da hareket eğilimine zıttır. (c) yalnız kinetik sürtünme ve en büyük statik sürtünme için doğrudur; statik sürtünme 0 ile $\mu_sN$ arasında herhangi bir değer alabilir. (d) yanlıştır: sürtünme yüzeye paraleldir.
+@soru **15.** Sürtünmesiz düzlemde dönen topun ipi kopunca? || **(c) Doğru boyunca gider** (koptuğu andaki hız yönünde, teğet).
+@soru **16.** 10 kg, $r = 2$ m, $v = 3$ m/s. Merkezcil kuvvet? || **(d) 45 N.** $10 \cdot 9/2$.
+@soru **17.** Otomobilin virajda dönmesini sağlayanlar? I. Sürtünme II. Kütle III. Hız IV. Normal tepki kuvveti || **(d) I ve IV.** Düz virajda sürtünme, eğimli virajda normal kuvvetin yatay bileşeni merkezcil kuvveti sağlar.
+@soru **18.** $r$ yarıçaplı virajda en çok $v$; $2r$'de? || **(b) $\sqrt2\,v$.** $v_{\max} = \sqrt{\mu g r}$.
+@soru **19.** A: $m$, $r$, $v$; B: $2m$, $2r$, $2v$. $F_B/F_A$? || **(d) 4.** $F_B = 2m(4v^2)/2r = 4mv^2/r$.
+@soru **20.** $r$ uzunluğunda ipte 10 m/s'de kopuyor. Aynı ip $4r$ uzunluğunda? || **(b) 20 m/s.** Kopma gerilmesi aynı: $v^2/r$ sabit, $v \propto \sqrt r$.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 4) çözümleri | 40
+> Karaoğlu, Bölüm 4 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.
+
+## 4.3 Newton yasaları uygulamaları
+
+@ornek Problem 4.1 · Asansörde terazi
+50 kg çocuk. Asansör (a) yukarı (b) aşağı yönde 2 m/s² ile hızlanıyor. Terazi? [Kitap: 600 N; 400 N]
+@cozum
+(a) $N - mg = ma \Rightarrow N = 50(10 + 2) = 600$ N. (b) $mg - N = ma \Rightarrow N = 50(10 - 2) = 400$ N.
+@son
+
+@ornek Problem 4.2 · İki kuvvet ve sürtünme
+$m = 1$ kg; $F_1 = 40$ N yatay itiyor, $F_2 = 20$ N yatayla 60° açıyla bloğa yukarıdan, geriye doğru bastırıyor; $\mu = 0.2$. İvme? [Kitap: 2.5 m/s²]
+@cozum
+$F_2$'nin bileşenleri: geriye $20\cos60° = 10$ N, aşağı $20\sin60° = 17.3$ N.
+$$ N = mg + 17.3 = 27.3\ \text{N}, \qquad f = 0.2(27.3) = 5.5\ \text{N} $$
+$$ a = \frac{40 - 10 - 5.5}{1} = 24.5\ \text{m/s}^2 $$
+**Kitabın cevabı (2.5 m/s²) verilen sayılarla çıkmıyor.** Yöntem: önce $N$'yi düşey denge ile bul, sonra yatayda $\sum F = ma$.
+@son
+
+@ornek Problem 4.3 · Duvara bastırılan blok
+$m = 2$ kg; $F = 30$ N yatayın 53° altından (aşağıdan yukarı doğru) duvara bastırıyor; $\mu = 0.2$. Hareket yönü ve ivme? [Kitap: yukarı, 0.2 m/s²]
+@cozum
+Duvara dik bileşen $30\cos53° = 18$ N, yani $N = 18$ N ve $f_{\max} = 3.6$ N. Yukarı bileşen $30\sin53° = 24$ N.
+
+Sürtünmesiz net yukarı kuvvet: $24 - 20 = 4$ N, sürtünmeyi (3.6 N) yener: blok **yukarı** gider.
+$$ a = \frac{24 - 20 - 3.6}{2} = 0.2\ \text{m/s}^2 $$
+@son
+
+@ornek Problem 4.4 · Masa ve sarkan kütle
+$m_1 = 1$ kg sarkıyor, $m_2 = 2$ kg masada, $\mu = 0.3$. $a$, $T$? [Kitap: 1.3 m/s²; 8.7 N]
+@cozum
+$$ a = \frac{m_1g - \mu m_2g}{m_1 + m_2} = \frac{10 - 6}{3} = 1.33\ \text{m/s}^2, \qquad T = m_1(g - a) = 8.67\ \text{N} $$
+@son
+
+@ornek Problem 4.5 · Üst üste bloklar ve makara
+Üstte $m_1 = 1$ kg, altta $m_2 = 2$ kg; duvardaki makaradan geçen iple bağlı. Alttaki $F = 25$ N ile çekiliyor; yüzeyler sürtünmesiz. $a$, $T$? [Kitap: 3 m/s²; 18 N]
+@cozum
+Alttaki sağa giderken üstteki sola, aynı ivmeyle gider. Üst: $T = m_1a$. Alt: $F - T = m_2a$.
+$$ a = \frac{F}{m_1 + m_2} = \frac{25}{3} = 8.3\ \text{m/s}^2, \qquad T = 8.3\ \text{N} $$
+**Kitabın cevabı (3 m/s², 18 N) tutarsızdır**: alt blok için $25 - 18 = 7 \neq 2(3)$. Sürtünme verilmemiştir.
+@son
+
+@ornek Problem 4.6 · İki eğik düzlem
+$m_1 = 1$ kg 53°'lik, $m_2 = 2$ kg 37°'lik yüzeyde; $\mu = 0.1$. (a) Yön (b) $a$, $T$? [Kitap: $m_2$ aşağı; 0.6 m/s²; 8 N]
+@cozum
+Eğim bileşenleri: $m_2g\sin37° = 12$ N, $m_1g\sin53° = 8$ N. Büyük olan kazanır: $m_2$ aşağı iner.
+
+Sürtünmeler: $0.1(10)(0.6) = 0.6$ N ve $0.1(20)(0.8) = 1.6$ N.
+$$ a = \frac{12 - 8 - 0.6 - 1.6}{3} = 0.6\ \text{m/s}^2 $$
+$m_1$ için: $T - 8 - 0.6 = 1(0.6) \Rightarrow T = 9.2$ N. **Kitaptaki 8 N hatalıdır**: $T = 8$ N, $m_1$'i yukarı hızlandırmaya bile yetmez.
+@son
+
+@ornek Problem 4.7 · Üç blok
+$m_1 = m_2 = m_3 = 1$ kg; $m_1$ sarkıyor, $m_2$ 37°'lik eğimde, $m_3$ yatayda; sürtünme yok. $a$, $T_1$, $T_2$? [Kitap: 1.7 m/s²; 8.3 N; 1.7 N]
+@cozum
+Sürücü kuvvet: $m_1g - m_2g\sin37° = 10 - 6 = 4$ N.
+$$ a = \frac{4}{3} = 1.33\ \text{m/s}^2, \quad T_1 = m_1(g - a) = 8.67\ \text{N}, \quad T_2 = m_3a = 1.33\ \text{N} $$
+**Kitabın cevapları eğim 30° alınarak bulunmuş** ($10 - 5 = 5$ N, $a = 1.67$). 37° ile doğru sonuçlar yukarıdakilerdir.
+@son
+
+@ornek Problem 4.8 · Üç blok yatayda
+$m_1 = 1$, $m_2 = 2$, $m_3 = 3$ kg; $F = 12$ N. [Kitap: 2 m/s²; 10 N; 6 N]
+@cozum
+$a = 12/6 = 2$ m/s². $T_1$ arkadaki iki bloğu çeker: $(2 + 3)(2) = 10$ N. $T_2 = 3(2) = 6$ N.
+@son
+
+@ornek Problem 4.9 · Duvara bağlı üst blok
+Üstte $m_1 = 1$ kg duvara bağlı; altta $m_2 = 3$ kg, $F = 30$ N; her yüzeyde $\mu = 0.4$. [Kitap: 3.3 m/s²; 4 N]
+@cozum
+Üst blok durur: $T = \mu m_1g = 4$ N. Alt blok, üstten 4 N ve yerden $0.4(40) = 16$ N sürtünme alır:
+$$ a = \frac{30 - 4 - 16}{3} = 3.3\ \text{m/s}^2 $$
+@son
+
+@ornek Problem 4.10 · Hareketli makara
+Duvara bağlı ip makaradan dolanıp $m_1 = 1$ kg'a gidiyor; makara $m_2 = 4$ kg'a bağlı, $F = 20$ N; sürtünme yok. [Kitap: $a_1 = 2.5$, $a_2 = 5$ m/s², $T = 10$ N]
+@cozum
+$m_2$ $x$ kadar giderse makara da $x$ gider ve $m_1$ $2x$ gider: $a_1 = 2a_2$. İpteki gerilme $T$ ise makarayı $2T$ çeker.
+
+$m_1$: $T = 1 \cdot a_1 = 2a_2$. $m_2$: $20 - 2T = 4a_2 \Rightarrow 20 - 4a_2 = 4a_2$.
+$$ a_2 = 2.5\ \text{m/s}^2, \quad a_1 = 5\ \text{m/s}^2, \quad T = 5\ \text{N}, \quad 2T = 10\ \text{N} $$
+Kitapta ivmelerin indisleri yer değiştirmiş: **iki kat hızlanan $m_1$'dir.** 10 N makara–$m_2$ ipindeki gerilmedir; $m_1$'in ipinde 5 N vardır.
+@son
+
+@ornek Problem 4.11 · Eğik düzlemde yukarı fırlatma
+37°, $v_0 = 8$ m/s, $\mu = 0.3$. İvme ve yol? [Kitap: 8.4 m/s²; 3.8 m]
+@cozum
+Çıkarken yerçekimi bileşeni ve sürtünme ikisi de aşağı yönlü:
+$$ a = g(\sin37° + \mu\cos37°) = 10(0.6 + 0.24) = 8.4\ \text{m/s}^2, \qquad d = \frac{v_0^2}{2a} = \frac{64}{16.8} = 3.8\ \text{m} $$
+@son
+
+@ornek Problem 4.12 · Farklı sürtünmeli iki blok
+53°; aşağıda $m_1 = 1$ kg ($\mu_1 = 0.1$), yukarıda $m_2 = 2$ kg ($\mu_2 = 0.2$), iple bağlı. [Kitap: 7 m/s²; 0.4 N]
+@cozum
+Tek başlarına: $a_1 = 10(0.8 - 0.06) = 7.4$, $a_2 = 10(0.8 - 0.12) = 6.8$ m/s². Aşağıdaki daha hızlı olduğundan ip gerilir, birlikte hareket ederler:
+$$ a = \frac{24 - 0.6 - 2.4}{3} = 7\ \text{m/s}^2, \qquad m_1:\ 8 - 0.6 - T = 7 \Rightarrow T = 0.4\ \text{N} $$
+@son
+
+## 4.4 Dairesel hareket
+
+@ornek Problem 4.13 · Düz viraj
+$r = 200$ m, $\mu = 0.8$. [Kitap: 40 m/s]
+@cozum
+$\mu mg = mv^2/r \Rightarrow v = \sqrt{\mu gr} = \sqrt{1600} = 40$ m/s.
+@son
+
+@ornek Problem 4.14 · Kuvvet oranı
+A: $m$, $r$, $v$; B: $5m$, $3r$, $2v$. $F_B/F_A$? [Kitap: 6.7]
+@cozum
+$\dfrac{F_B}{F_A} = \dfrac{5 \cdot 4}{3} = 6.7$.
+@son
+
+@ornek Problem 4.15 · Düşey çember
+$r = 40$ m. Tepede en küçük hız? [Kitap: 20 m/s]
+@cozum
+Tepede $N = 0$ sınırı: $mg = mv^2/r \Rightarrow v = \sqrt{gr} = 20$ m/s.
+@son
+
+@ornek Problem 4.16 · Sarkaçta gerilme
+$L = 3$ m, $m = 2$ kg; ip düşeyle 60° iken $v = 10$ m/s. $T$? [Kitap: 77 N]
+@cozum
+İp doğrultusunda (merkeze doğru): $T - mg\cos60° = mv^2/L$.
+$$ T = 10 + \frac{2(100)}{3} = 76.7\ \text{N} $$
+@son
+
+@ornek Problem 4.17 · Konik sarkaç
+$L = 8$ m, $m = 1$ kg, düşeyle 53°. $T$ ve $v$? [Kitap: 16.7 N; 9.2 m/s]
+@cozum
+Düşey: $T\cos53° = mg \Rightarrow T = 10/0.6 = 16.7$ N. Yarıçap $r = 8\sin53° = 6.4$ m.
+
+Yatay: $T\sin53° = mv^2/r \Rightarrow \tan53° = v^2/(rg) \Rightarrow v^2 = 6.4(10)(4/3) = 85.3$, $v = 9.2$ m/s.
+@son
+
+@ornek Problem 4.18 · İki ipli dönen kütle
+İki ip $L = 5$ m, uçları düşey eksende 8 m aralıklı; $m = 4$ kg, $v = 6$ m/s. [Kitap: 65 N; 15 N]
+@cozum
+Geometri: yarı aralık 4 m, yarıçap $r = 3$ m; ipin düşeyle açısı için $\cos = 4/5$, $\sin = 3/5$.
+
+Yatay (merkeze): $(T_1 + T_2)\tfrac35 = \dfrac{4(36)}{3} = 48 \Rightarrow T_1 + T_2 = 80$.
+
+Düşey: $(T_1 - T_2)\tfrac45 = 40 \Rightarrow T_1 - T_2 = 50$. Sonuç: $T_1 = 65$ N (üst ip), $T_2 = 15$ N.
+@son
+
+@ornek Problem 4.19 · Zincirli dönme dolap
+Kol 3 m, zincir 5 m, düşeyle 37°, $m = 50$ kg. $v$, $T$? [Kitap: 6.7 m/s; 625 N]
+@cozum
+$r = 3 + 5\sin37° = 6$ m. Düşey: $T\cos37° = mg \Rightarrow T = 500/0.8 = 625$ N.
+
+Yatay: $\tan37° = v^2/(rg) \Rightarrow v^2 = 0.75(6)(10) = 45$, $v = 6.7$ m/s.
+@son
+
+@ornek Problem 4.20 · Masadaki delik
+$m = 2$ kg, $r = 0.6$ m döner; ipin ucunda $M = 3$ kg dengede. $v$? [Kitap: 3 m/s]
+@cozum
+$T = Mg = 30$ N merkezcil kuvvettir: $30 = 2v^2/0.6 \Rightarrow v^2 = 9$, $v = 3$ m/s.
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 20
+> Newton yasalarının özeti, çözüm stratejisi ve sınavda sık çıkan bileşik problemler.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| İkinci yasa | $\sum\vec F = m\vec a$; bileşenlerle $\sum F_x = ma_x$, $\sum F_y = ma_y$ |
+| Üçüncü yasa | $\vec F_{12} = -\vec F_{21}$ (farklı cisimlere etki eder) |
+| Ağırlık | $F_g = mg$ |
+| Eğik düzlem (sürtünmesiz) | $a = g\sin\theta$, $N = mg\cos\theta$ |
+| Statik sürtünme | $f_s \le \mu_s N$; kaymaya başlama $\tan\theta_c = \mu_s$ |
+| Kinetik sürtünme | $f_k = \mu_k N$ |
+| Atwood | $a = \dfrac{m_2 - m_1}{m_1 + m_2}g$, $T = \dfrac{2m_1m_2}{m_1+m_2}g$ |
+| Dairesel dinamik | $\sum F_r = mv^2/r$ |
+| Düz viraj | $v_{\text{maks}} = \sqrt{\mu_s g r}$ |
+| Eğimli viraj | $\tan\theta = v^2/(rg)$ |
+
+## Çözüm stratejisi
+
+1. Her cisim için ayrı **serbest cisim diyagramı** çiz.
+2. Eksenleri ivme yönünde seç (eğik düzlemde düzleme paralel).
+3. Her cisim ve her eksen için $\sum F = ma$ yaz.
+4. Bağlantı koşullarını ekle (aynı ip → aynı $T$ ve aynı $|a|$).
+5. Bilinmeyen sayısı kadar denklem olduğunu kontrol et, çöz.
+6. Sonucu sınır durumlarla sına ($\theta \to 0$, $m_1 = m_2$, $\mu \to 0$).
+
+## Sınav tipi sorular
+
+@ornek Eğik düzlem ve asılı kütle
+30° eğimli düzlemdeki $m_1 = 5.0$ kg'lık blok, düzlemin tepesindeki makaradan geçen iple asılı $m_2 = 4.0$ kg'lık kütleye bağlı. Düzlem ile blok arasında $\mu_k = 0.20$. Sistem $m_2$ inecek şekilde hareket ediyor. İvme ve gerilme nedir?
+@cozum
+$m_1$ düzlem boyunca yukarı gider; ona etki eden: $T$ (yukarı), $m_1g\sin30° = 25$ N (aşağı), $f_k = 0.20 \times m_1g\cos30° = 0.20 \times 43.3 = 8.7$ N (aşağı, hareketin tersine).
+$$ m_1:\ T - 25 - 8.7 = 5.0a, \qquad m_2:\ 40 - T = 4.0a $$
+Toplayınca: $40 - 33.7 = 9.0a \Rightarrow a = 0.70$ m/s².
+
+$T = 40 - 4.0(0.70) = 37.2$ N.
+@son
+
+@ornek Kamyondaki kutu
+Bir kamyonun kasasında duran kutu ile kasa arasında $\mu_s = 0.40$. Kutunun kaymaması için kamyonun en büyük ivmesi ne olabilir?
+@cozum
+Kutuyu kamyonla birlikte ivmelendiren tek yatay kuvvet statik sürtünmedir: $f_s = ma \le \mu_s mg$.
+$$ a_{\text{maks}} = \mu_s g = 0.40(10) = 4.0\ \text{m/s}^2 $$
+@son
+
+@ornek Döner silindir
+Lunaparktaki döner silindirde (yarıçap 3.0 m) insanlar duvara yaslanıyor, sonra taban aşağı iniyor. $\mu_s = 0.40$ ise insanların düşmemesi için en az kaç tur/dakika gerekir?
+@cozum
+Duvarın normal kuvveti merkezcil kuvveti sağlar: $N = mv^2/r$. Sürtünme ağırlığı taşır: $mg \le \mu_s N = \mu_s mv^2/r$.
+$$ v_{\text{min}} = \sqrt{\frac{gr}{\mu_s}} = \sqrt{\frac{10(3.0)}{0.40}} = 8.7\ \text{m/s} $$
+$T = 2\pi r/v = 2.2$ s, yani dakikada $60/2.2 \approx 28$ tur.
+@son
+
+@soru Bir asansörün ipindeki gerilme 12 000 N, asansörün kütlesi 1000 kg. İvmesi nedir? || $a = (12\,000 - 10\,000)/1000 = 2.0$ m/s², yukarı.
+@soru Bir blok sürtünmeli eğik düzlemde sabit hızla aşağı kayıyor. Net kuvvet nedir? || Sıfır (sabit hız). Bu durumda $\mu_k = \tan\theta$.
+@soru 0.50 kg'lık bir taş 0.80 m'lik ipin ucunda yatay çemberde 4.0 m/s ile döndürülüyor (yerçekimini ihmal et). İpteki gerilme nedir? || $T = mv^2/r = 0.50(16)/0.80 = 10$ N.

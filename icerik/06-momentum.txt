@@ -1,0 +1,550 @@
+@unite İmpuls, momentum ve kütle merkezi
+@ozet Karaoğlu, Bölüm 6 · Doğrusal momentum ve korunumu, impuls (itme), bir ve iki boyutta esnek ve esnek olmayan çarpışmalar, kütle merkezi ve roket hareketi.
+
+=== momentum-korunum | Doğrusal momentum ve korunumu | 14
+> Momentumun tanımı, Newton'un ikinci yasasının momentumla yazılışı ve yalıtılmış sistemde momentumun korunumu.
+
+## Momentum
+
+Kütlesi $m$, hızı $\vec v$ olan bir parçacığın **doğrusal momentumu**:
+
+$$ \vec p = m\vec v $$
+
+Momentum bir vektördür, hızla aynı yöndedir; birimi kg·m/s'dir. Günlük dildeki "durdurulması zor olma" fikrine karşılık gelir: yavaş giden bir kamyon ile hızlı giden bir kurşun büyük momentuma sahip olabilir.
+
+## İkinci yasanın genel hâli
+
+Newton ikinci yasayı aslında momentumla yazmıştı:
+
+$$ \sum\vec F = \frac{d\vec p}{dt} $$
+
+Kütle sabitse $d(m\vec v)/dt = m\,d\vec v/dt = m\vec a$ olur ve tanıdık $\sum\vec F = m\vec a$ elde edilir. Momentum biçimi daha geneldir; kütlesi değişen sistemlerde (roket) de geçerlidir.
+
+## Momentumun korunumu
+
+İki parçacık yalnızca birbiriyle etkileşsin (dış kuvvet yok). Üçüncü yasaya göre $\vec F_{12} = -\vec F_{21}$, dolayısıyla:
+
+$$ \frac{d\vec p_1}{dt} + \frac{d\vec p_2}{dt} = 0 \ \Rightarrow\ \vec p_1 + \vec p_2 = \text{sabit} $$
+
+@not Momentumun korunumu
+Bir sisteme etki eden **net dış kuvvet sıfırsa**, sistemin toplam momentumu sabittir: $\vec p_{\text{toplam},i} = \vec p_{\text{toplam},s}$. Sistemin içindeki kuvvetler (çarpışma, patlama, itişme) momentumu parçalar arasında aktarır ama toplamı değiştirmez.
+@son
+
+Korunum vektöreldir: her bileşen ayrı ayrı korunur. Dış kuvvetin yalnızca bir bileşeni sıfırsa, momentumun yalnızca o bileşeni korunur.
+
+@ornek Buz üzerinde okçu
+Sürtünmesiz buz üzerinde duran 60 kg'lık bir okçu, 0.50 kg'lık bir oku yatay olarak 50 m/s ile atıyor. Okçu hangi hızla geri kayar?
+@cozum
+Sistem (okçu + ok) başta durgun: toplam momentum sıfır. Yatayda dış kuvvet yok, yatay momentum korunur:
+$$ 0 = (0.50)(50) + (60)v \ \Rightarrow\ v = -0.42\ \text{m/s} $$
+Eksi işaret, okçunun okun tersi yönde kaydığını gösterir. Silahın geri tepmesi ve roketin itişi de aynı ilkeye dayanır.
+@son
+
+@ornek Patlayan cisim
+Durgun hâldeki 3.0 kg'lık bir cisim patlayıp iki parçaya ayrılıyor. 1.0 kg'lık parça 12 m/s ile doğuya gidiyor. Diğer parçanın hızı nedir?
+@cozum
+$$ 0 = 1.0(12) + 2.0\,v_2 \ \Rightarrow\ v_2 = -6.0\ \text{m/s} $$
+2.0 kg'lık parça 6.0 m/s ile batıya gider. Kinetik enerji korunmaz (patlama kimyasal enerjiyi kinetik enerjiye çevirir) ama momentum korunur.
+@son
+
+@soru 1500 kg'lık bir otomobil 20 m/s, 3000 kg'lık bir kamyonet 10 m/s ile gidiyor. Hangisinin momentumu büyük? || İkisinin de momentumu $3.0\times10^4$ kg·m/s, eşittir.
+@soru Bir topun momentumu iki katına çıkarsa kinetik enerjisi ne olur? || $K = p^2/2m$ olduğundan 4 katına çıkar.
+@soru Duran bir kayıktan karaya atlayan kişi neden zorlanır? || Momentum korunumu: kişi ileri atılırken kayık geriye kayar; kişi kayığa uyguladığı kuvvetin bir kısmını kayığı itmeye harcar.
+
+=== itme | İmpuls (itme) ve ortalama kuvvet | 14
+> İtme, momentumdaki değişime eşittir; çarpışma süresini uzatmak kuvveti azaltır.
+
+## İtme–momentum teoremi
+
+İkinci yasayı $d\vec p = \sum\vec F\,dt$ biçiminde yazıp bir zaman aralığında integralini alırsak:
+
+$$ \vec J = \int_{t_i}^{t_s}\sum\vec F\,dt = \Delta\vec p $$
+
+$\vec J$'ye **itme** (impuls) denir. Birimi N·s'dir (kg·m/s ile aynı). **İtme, momentumdaki değişime eşittir.**
+
+Çarpışmalarda kuvvet çok kısa sürede büyük değerlere çıkıp iner; nasıl değiştiğini bilmek zordur. Bunun yerine **ortalama kuvvet** tanımlanır: aynı sürede aynı itmeyi verecek sabit kuvvet.
+
+$$ \vec J = \vec F_{\text{ort}}\,\Delta t $$
+
+@cizim itme-grafik | Bir çarpışma sırasında kuvvet–zaman grafiği. Eğrinin altındaki alan itmedir. Kesikli dikdörtgen aynı alana sahip, yani aynı itmeyi veren ortalama kuvveti gösterir; burada 4 ms'de ortalama 5 kN, $J = 20$ N·s.
+
+## Çarpışma süresi ve kuvvet
+
+Aynı momentum değişimi, uzun sürede küçük kuvvetle ya da kısa sürede büyük kuvvetle gerçekleşir: $F_{\text{ort}} = \Delta p / \Delta t$. Hava yastığı, kask içindeki köpük, düşerken dizlerini kırmak, beton yerine kuma atlamak hep **çarpışma süresini uzatarak** kuvveti azaltır.
+
+@ornek Duvara çarpan top
+0.50 kg'lık bir top duvara 10 m/s ile dik çarpıyor ve 8.0 m/s ile geri sekiyor. Temas süresi 0.020 s. İtme ve ortalama kuvvet nedir?
+@cozum
+Duvara doğru yön $+x$ olsun. $v_i = +10$ m/s, $v_s = -8.0$ m/s.
+$$ \Delta p = 0.50(-8.0 - 10) = -9.0\ \text{kg·m/s} $$
+$$ F_{\text{ort}} = \frac{-9.0}{0.020} = -450\ \text{N} $$
+Duvar topa 450 N'luk kuvveti geri yönde uygular. Dikkat: hız 10'dan 8'e değil, $+10$'dan $-8$'e değiştiği için değişim 18 m/s'dir; geri sekme momentum değişimini büyütür.
+@son
+
+@ornek Hava yastığı
+1500 kg'lık bir otomobil 15 m/s ile duvara çarpıp duruyor. Duruş süresi (a) 0.15 s ise, (b) çarpışma bölgesi sayesinde 0.50 s ise ortalama kuvvet nedir?
+@cozum
+$\Delta p = 1500(0 - 15) = -22\,500$ kg·m/s.
+
+(a) $F = 22\,500/0.15 = 1.5\times10^5$ N. (b) $F = 22\,500/0.50 = 4.5\times10^4$ N.
+
+Süre 3.3 kat uzayınca kuvvet 3.3 kat azalır.
+@son
+
+@soru 0.15 kg'lık bir beyzbol topu 40 m/s ile geliyor ve sopayla 50 m/s ile ters yöne gönderiliyor. İtme nedir? || $J = 0.15(50 - (-40)) = 13.5$ N·s, topun yeni hareket yönünde.
+@soru Bir yumurtayı yere değil yastığa düşürmek neden kırılmasını önler? || Momentum değişimi aynı ama yastık durma süresini uzatır, ortalama kuvvet küçülür.
+@soru $F(t) = 200t$ (N) kuvveti 0–0.1 s arasında etki ediyor. İtme nedir? || $J = \int_0^{0.1} 200t\,dt = 100t^2\big|_0^{0.1} = 1.0$ N·s.
+
+=== carpismalar-1b | Bir boyutta çarpışmalar | 20
+> Esnek ve esnek olmayan çarpışma, tamamen esnek olmayan çarpışma, balistik sarkaç ve esnek çarpışma formülleri.
+
+## Çarpışma türleri
+
+Çarpışma süresince çarpışan cisimler arasındaki kuvvetler dış kuvvetlerden çok büyüktür; bu yüzden **çarpışmada momentum her zaman korunur** (yaklaşık olarak). Kinetik enerji ise korunabilir de, korunmayabilir de:
+
+| Tür | Momentum | Kinetik enerji |
+|---|---|---|
+| Esnek | korunur | korunur |
+| Esnek olmayan | korunur | korunmaz (azalır) |
+| Tamamen esnek olmayan | korunur | korunmaz, cisimler yapışıp birlikte gider |
+
+Gerçek çarpışmaların çoğu esnek olmayandır; kinetik enerjinin bir kısmı ses, ısı ve şekil değişimine gider. Bilardo topları ve atomaltı parçacıklar esnek çarpışmaya yakındır.
+
+## Tamamen esnek olmayan çarpışma
+
+Cisimler çarpıştıktan sonra yapışıp ortak $v_s$ hızıyla gider:
+
+$$ m_1 v_{1i} + m_2 v_{2i} = (m_1 + m_2)\,v_s $$
+
+Bu tür çarpışmada kinetik enerji kaybı **en büyüktür**.
+
+@ornek Arkadan çarpma
+Kırmızı ışıkta duran 1800 kg'lık bir otomobile 900 kg'lık bir otomobil 20 m/s ile arkadan çarpıyor ve ikisi birbirine kenetleniyor. (a) Çarpışmadan hemen sonraki ortak hız nedir? (b) Kinetik enerjinin ne kadarı kaybolur?
+@cozum
+(a)
+$$ 900(20) = (900 + 1800)\,v_s \ \Rightarrow\ v_s = 6.67\ \text{m/s} $$
+(b) $K_i = \tfrac12(900)(20)^2 = 1.80\times10^5$ J. $K_s = \tfrac12(2700)(6.67)^2 = 6.0\times10^4$ J.
+
+Kayıp $1.2\times10^5$ J, başlangıç enerjisinin üçte ikisi; bu enerji ezilen saclara, ısıya ve sese gider.
+@son
+
+## Balistik sarkaç
+
+Bir merminin hızını ölçmenin klasik yolu: mermi asılı bir tahta bloğa saplanır, blok sallanarak $h$ kadar yükselir. Çözüm **iki aşamalıdır**:
+1. Çarpışma (tamamen esnek olmayan): **momentum** korunur, enerji korunmaz.
+2. Sallanma: **mekanik enerji** korunur.
+
+@ornek Balistik sarkaç
+10 g'lık bir mermi 2.0 kg'lık asılı bir bloğa saplanıyor; blok 10 cm yükseliyor. Merminin hızı nedir?
+@cozum
+2. aşama (yukarı sallanma): $v_B = \sqrt{2gh} = \sqrt{2(10)(0.10)} = 1.41$ m/s.
+
+1. aşama (çarpışma): $m_1 v_1 = (m_1 + m_2)v_B$.
+$$ v_1 = \frac{0.010 + 2.0}{0.010}(1.41) = 201(1.41) = 284\ \text{m/s} $$
+Tek bir enerji denklemi yazmak ($\tfrac12 m_1v_1^2 = (m_1 + m_2)gh$) yanlış olurdu: çarpışmada enerjinin %99'dan fazlası ısıya döner.
+@son
+
+## Esnek çarpışma
+
+Momentum ve kinetik enerji birlikte korunur. Bir boyutta iki denklem birlikte çözülünce şu kullanışlı sonuç çıkar: **bağıl hız ters döner**,
+
+$$ v_{1i} - v_{2i} = -(v_{1s} - v_{2s}) $$
+
+Hedef başta duruyorsa ($v_{2i} = 0$):
+
+$$ v_{1s} = \frac{m_1 - m_2}{m_1 + m_2}\,v_{1i}, \qquad v_{2s} = \frac{2m_1}{m_1 + m_2}\,v_{1i} $$
+
+@cizim esnek-carpisma | Durgun hedefle esnek çarpışmada son hızların kütle oranına bağlılığı. $m_1 = m_2$'de gelen top durur, hedef onun hızıyla gider. $m_1 \ll m_2$ iken gelen top neredeyse aynı hızla geri seker. $m_1 \gg m_2$ iken hedef, gelen hızın neredeyse iki katıyla fırlar.
+
+Özel durumlar:
+- **Eşit kütleler:** $v_{1s} = 0$, $v_{2s} = v_{1i}$; hızlar takas edilir (bilardo).
+- **Çok ağır hedef** ($m_2 \gg m_1$): $v_{1s} \approx -v_{1i}$; top duvardan geri seker gibi.
+- **Çok hafif hedef** ($m_2 \ll m_1$): $v_{1s} \approx v_{1i}$, $v_{2s} \approx 2v_{1i}$.
+
+@ornek Esnek çarpışma
+2.0 kg'lık bir top 4.0 m/s ile duran 1.0 kg'lık bir topa esnek olarak çarpıyor. Son hızları bul ve enerjinin korunduğunu doğrula.
+@cozum
+$$ v_{1s} = \frac{2.0 - 1.0}{3.0}(4.0) = 1.33\ \text{m/s}, \qquad v_{2s} = \frac{2(2.0)}{3.0}(4.0) = 5.33\ \text{m/s} $$
+Momentum: $2.0(4.0) = 8.0$; sonra $2.0(1.33) + 1.0(5.33) = 8.0$. ✓
+
+Enerji: başta $\tfrac12(2)(16) = 16$ J; sonra $\tfrac12(2)(1.78) + \tfrac12(1)(28.4) = 1.8 + 14.2 = 16$ J. ✓
+@son
+
+@soru Çarpışmada kinetik enerji artabilir mi? || Kendiliğinden artmaz; ancak çarpışma sırasında başka bir enerji (patlama, sıkışmış yay) açığa çıkarsa artar. O zaman olay bir "patlama" gibi davranır.
+@soru 4 kg'lık bir cisim 6 m/s ile duran 2 kg'lık cisme çarpıp yapışıyor. Ortak hız nedir? || $v = 4(6)/6 = 4$ m/s.
+@soru Eşit kütleli iki top, biri 3 m/s, diğeri ters yönde 5 m/s ile kafa kafaya esnek çarpışıyor. Son hızlar nedir? || Eşit kütlelerde esnek çarpışmada hızlar takas edilir: birincisi ters yönde 5 m/s, ikincisi 3 m/s ile döner.
+
+=== carpismalar-2b | İki boyutta çarpışmalar | 16
+> Momentum her bileşende ayrı korunur: kavşakta çarpışma ve bilardo topları.
+
+## Bileşenlerle korunum
+
+İki boyutta momentum korunumu iki skaler denklem verir:
+
+$$ m_1v_{1ix} + m_2v_{2ix} = m_1v_{1sx} + m_2v_{2sx} $$
+$$ m_1v_{1iy} + m_2v_{2iy} = m_1v_{1sy} + m_2v_{2sy} $$
+
+Çarpışma esnekse kinetik enerji denklemi de eklenir (üç denklem). Bilinmeyen sayısı denklem sayısından fazlaysa soruda bir açı ya da hız verilir.
+
+@ornek Kavşakta çarpışma
+1500 kg'lık bir otomobil doğuya 25 m/s ile, 2500 kg'lık bir kamyonet kuzeye 20 m/s ile gidiyor. Kavşakta çarpışıp kenetleniyorlar. Enkazın hızı ve yönü nedir?
+@cozum
+Doğu $+x$, kuzey $+y$.
+$$ p_x = 1500(25) = 37\,500, \qquad p_y = 2500(20) = 50\,000\ \text{kg·m/s} $$
+Çarpışmadan sonra $M = 4000$ kg:
+$$ v_s = \frac{\sqrt{37\,500^2 + 50\,000^2}}{4000} = \frac{62\,500}{4000} = 15.6\ \text{m/s} $$
+$$ \theta = \tan^{-1}\frac{50\,000}{37\,500} = 53.1° \ \text{(doğunun kuzeyi)} $$
+Kaza incelemesinde ters yol izlenir: kayma izlerinin yönü ve uzunluğundan araçların çarpışma öncesi hızları bulunur.
+@son
+
+## Eşit kütleli esnek çarpışma
+
+Duran bir bilardo topuna eşit kütleli bir top esnek olarak ve merkezden kaçık çarpıyorsa, momentum $\vec v_{1i} = \vec v_{1s} + \vec v_{2s}$ ve enerji $v_{1i}^2 = v_{1s}^2 + v_{2s}^2$ verir. Bu iki bağıntı birlikte ancak $\vec v_{1s}$ ile $\vec v_{2s}$ birbirine **dik** olduğunda sağlanır (Pisagor):
+
+@not
+Eşit kütleli iki cisimden biri duruyorsa ve çarpışma esnekse (ve merkezden değilse), cisimler çarpışmadan sonra **birbirine dik** doğrultularda ayrılır.
+@son
+
+@ornek Bilardo
+Bir bilardo topu 3.0 m/s ile duran özdeş bir topa çarpıyor. Çarpışmadan sonra gelen top ilk doğrultusuyla 30° açı yaparak sapıyor. Çarpışma esnek ise iki topun son hızları nedir?
+@cozum
+Toplar dik açıyla ayrılır: ikinci top ilk doğrultuyla $-60°$ yapar. $x$ (ilk doğrultu) ve $y$ bileşenleri:
+$$ 3.0 = v_1\cos30° + v_2\cos60°, \qquad 0 = v_1\sin30° - v_2\sin60° $$
+İkinciden $v_2 = v_1\sin30°/\sin60° = 0.577v_1$. Birinciye konursa $3.0 = v_1(0.866 + 0.289) = 1.155v_1$:
+$$ v_1 = 2.60\ \text{m/s}, \qquad v_2 = 1.50\ \text{m/s} $$
+Kontrol: $2.60^2 + 1.50^2 = 9.0 = 3.0^2$. ✓
+@son
+
+@soru İki boyutlu bir çarpışmada kaç tane skaler momentum denklemi yazılır? || İki tane ($x$ ve $y$); üç boyutta üç tane.
+@soru Duran bir çekirdek iki parçaya bölünüyor. Parçaların hızları neden zıt yönlüdür? || Toplam momentum sıfırdı ve sıfır kalmalı; $m_1\vec v_1 = -m_2\vec v_2$.
+
+=== kutle-merkezi | Kütle merkezi ve sistemlerin hareketi | 16
+> Kütle merkezinin tanımı ve hesabı; sistemin kütle merkezi, dış kuvvet altında tek bir parçacık gibi hareket eder.
+
+## Kütle merkezi
+
+Bir parçacık sisteminin **kütle merkezi** (KM), konumların kütlelerle ağırlıklı ortalamasıdır:
+
+$$ x_{KM} = \frac{\sum m_i x_i}{M}, \qquad y_{KM} = \frac{\sum m_i y_i}{M}, \qquad M = \sum m_i $$
+
+Vektör hâliyle $\vec r_{KM} = \dfrac{1}{M}\sum m_i\vec r_i$. Sürekli bir cisim için toplam integrale dönüşür: $\vec r_{KM} = \dfrac{1}{M}\int\vec r\,dm$.
+
+Simetrik ve düzgün yoğunluklu cisimlerin kütle merkezi simetri merkezindedir: düzgün çubuğun ortası, kürenin merkezi, dikdörtgen levhanın köşegenlerinin kesişimi. Kütle merkezi cismin üzerinde olmak zorunda değildir: bir halkanın kütle merkezi boşluktaki merkezidir.
+
+@cizim kutle-merkezi | Üç noktasal kütle: 1 kg $(0;\,0)$, 2 kg $(4;\,0)$, 3 kg $(2;\,3)$ m. Kütle merkezi ağır kütlelere daha yakındır.
+
+@ornek Üç kütlenin kütle merkezi
+Şekildeki üç kütlenin kütle merkezini bul.
+@cozum
+$M = 6$ kg.
+$$ x_{KM} = \frac{1(0) + 2(4) + 3(2)}{6} = \frac{14}{6} = 2.33\ \text{m}, \qquad y_{KM} = \frac{1(0) + 2(0) + 3(3)}{6} = 1.50\ \text{m} $$
+@son
+
+## Kütle merkezinin hareketi
+
+KM tanımının zamana göre türevi alınınca:
+
+$$ M\vec v_{KM} = \sum m_i\vec v_i = \vec p_{\text{toplam}}, \qquad \sum\vec F_{\text{dış}} = M\vec a_{KM} $$
+
+@not Sistemin hareketi
+Bir sistemin kütle merkezi, bütün kütle orada toplanmış ve bütün dış kuvvetler orada etki ediyormuş gibi hareket eder. İç kuvvetler (patlama, çarpışma) kütle merkezinin hareketini değiştirmez.
+@son
+
+Havada patlayan bir havai fişeğin parçaları her yöne dağılır ama **kütle merkezleri**, patlama olmamış gibi aynı parabolü izlemeye devam eder. Net dış kuvvet sıfırsa KM sabit hızla gider ya da durur; bu, momentumun korunumunun başka bir ifadesidir.
+
+@ornek Kayıkta yürüyen adam
+Durgun suda duran 120 kg'lık bir kayığın bir ucundaki 80 kg'lık adam, kayık boyunca 4.0 m yürüyor. Suyun direnci ihmal edilirse kayık ne kadar kayar?
+@cozum
+Yatayda dış kuvvet yok ve sistem başta durgun: KM yerinden oynamaz. Adam kıyıya göre $d_a$ ileri, kayık $d_k$ geri giderse $80\,d_a = 120\,d_k$ ve $d_a + d_k = 4.0$ m.
+$$ d_k = \frac{80(4.0)}{200} = 1.6\ \text{m}, \qquad d_a = 2.4\ \text{m} $$
+Adam kayığa göre 4.0 m yürüse de kıyıya göre yalnızca 2.4 m ilerler.
+@son
+
+@soru 2 kg ve 6 kg'lık iki küre 8 m arayla duruyor. KM hafif küreden ne kadar uzakta? || $x = 6(8)/8 = 6$ m (ağır küreye 2 m).
+@soru Uzayda bir astronot bir aleti ileri fırlatıyor. Astronot-alet sisteminin KM'si ne yapar? || Dış kuvvet yok; KM önceki hızını korur (başta duruyorsa durmaya devam eder).
+
+=== roket | Roket hareketi | 10
+> Kitapta 6.6: kütlesi değişen sistem, itici kuvvet ve roketin son hızı.
+
+## Roket–yakıt sistemi
+
+Roket, yakıtı kendisine göre $v_{\text{ekz}}$ hızıyla geriye atar. Dış kuvvet yoksa roket + atılan yakıt sisteminin momentumu korunur. $dt$ sürede $|dm|$ kadar yakıt atılırsa:
+
+$$ m\,dv = -v_{\text{ekz}}\,dm \qquad (dm < 0) $$
+
+Her iki taraf $dt$ ile bölünürse Newton'un ikinci yasası biçimi çıkar:
+
+$$ F_{\text{itici}} = -v_{\text{ekz}}\frac{dm}{dt} = v_{\text{ekz}}\left|\frac{dm}{dt}\right| $$
+
+$|dm/dt|$, birim zamanda atılan yakıt kütlesidir. **İtici kuvvet** (thrust) yakıtın atılma hızıyla ve atılma oranıyla orantılıdır.
+
+Yeryüzünden kalkışta ağırlık da hesaba katılır; kalkabilmek için $F_{\text{itici}} > mg$ olmalıdır:
+
+$$ F_{\text{itici}} - mg = ma $$
+
+## Roketin son hızı
+
+$m\,dv = -v_{\text{ekz}}\,dm$ ifadesinin integrali alınırsa ($m_0 \to m$, $v_0 \to v$):
+
+$$ v = v_0 + v_{\text{ekz}}\ln\frac{m_0}{m} $$
+
+Son hız yalnızca yakıtın atılma hızına ve kütle oranına bağlıdır; yakıtın ne kadar hızlı yakıldığına bağlı değildir (uzay boşluğunda). Yerçekimi varsa, $t$ sürelik yanmada $-gt$ terimi eklenir.
+
+@ornek Uzayda roket (Kitap Örnek 6.14)
+80 m/s giden roket, kütlesinin 1/20'si kadar yakıtı kendisine göre 200 m/s ile atıyor. Son hız?
+@cozum
+$m_0/m = 20/19$: $v = 80 + 200\ln(20/19) = 80 + 200(0.0513) = 90$ m/s.
+@son
+
+@ornek Kalkış (Kitap Örnek 6.15)
+1000 kg roket saniyede 10 kg yakıtı 1200 m/s ile atıyor. (a) İtici kuvvet (b) başlangıç ivmesi?
+@cozum
+(a) $F = 1200 \times 10 = 12000$ N. (b) $a = (12000 - 10000)/1000 = 2$ m/s². Kütle azaldıkça ivme artar; bu değer yalnız kalkış anı içindir.
+@son
+
+@soru Yakıt atılma hızı iki katına çıkarsa itici kuvvet ne olur? || İki katına çıkar: $F = v_{\text{ekz}}|dm/dt|$.
+@soru Kütle oranı $m_0/m = e$ ise uzayda hız ne kadar artar? || $\ln e = 1$: hız artışı tam $v_{\text{ekz}}$ kadardır.
+
+=== kitap-test | Kitap testi (Bölüm 6) | 15
+> Karaoğlu, Bölüm 6 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler.
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. Kitap "itme" yerine **impuls** der: $\vec J = \vec F\Delta t = \Delta\vec p$.
+
+@soru **1.** Tüm çarpışmalarda korunan nicelik? || **(d) Momentum vektörü.** Kinetik enerji yalnız esnek çarpışmada korunur.
+@soru **2.** Hangisi yanlış? (a) $K = 0$ ise $p = 0$ (b) $v = 0$ ise $p = 0$ (c) $U = 0$ ise $p = 0$ (d) Hiçbiri || **(c).** Potansiyel enerjinin momentumla ilgisi yoktur.
+@soru **3.** Eşit kütleli iki cisim eşit ve zıt $v$ hızlarıyla çarpışıyor. Toplam momentum? || **(a) 0.**
+@soru **4.** Hız 2, kütle 3 katına çıkıyor. Momentum? || **(b) 6 kat.**
+@soru **5.** İki cisim için hangisi doğru? (a) Momentumlar eşitse kinetik enerjiler de eşit (b) …hızlar da eşit (c) …yönler de aynı (d) …kütleler de eşit || **(c).** Momentum vektördür; eşitlik yön eşitliğini de içerir. $K = p^2/2m$ olduğundan kütleler farklıysa $K$'ler farklıdır.
+@soru **6.** Esnek çarpışmada? || **(c) Hem momentum hem kinetik enerji korunur.**
+@soru **7.** 3 m/s'lik blok duran eşit kütleli bloğa esnek çarpıyor. Gelen bloğun son hızı? || **(a) 0.** Eşit kütleler esnek çarpışmada hızlarını değiş tokuş eder.
+@soru **8.** Kinetik enerjinin momentum cinsinden ifadesi? || **(b) $K = p^2/2m$.**
+@soru **9.** Sürtünmesiz zeminde duran $2m$ kütleli çocuk, $m$ kütleli paketi $+x$ yönünde $v$ ile atıyor. Çocuğun hızı? || **(d) $-v/2$.** $0 = mv + 2mV$.
+@soru **10.** Çarpışıp yapışan kütlelerde? || **(a) Momentum korunur** (kinetik enerji korunmaz).
+@soru **11.** $F$, $t$ sürede $v$ kazandırıyor. $3F$, $3t$ sürede? || **(c) $9v$.** İmpuls $9$ katı: $J = F t = m\Delta v$.
+@soru **12.** Arasında sıkışmış yay olan iki blok serbest bırakılıyor. Hangisi doğru? || **(c) Kütlesi büyük olanın hızı küçük olur.** $m_1v_1 = m_2v_2$.
+@soru **13.** Aynı durum. Hangisi doğru? || **(b) Momentumları eşit ve zıt olur.** Kinetik enerjiler eşit değildir ($K = p^2/2m$, hafif olanınki büyük).
+@soru **14.** Otomobil ve kamyonet çarpışıp kenetleniyor. Hangisi doğru? || **(d) Kamyonetin kaybettiği momentumu otomobil alır.** Kuvvetler eşittir; kinetik enerji korunmaz.
+@soru **15.** Sistemin toplam momentumu sıfır ise hangisi yanlış? (a) Kinetik enerji de sıfır (b) Kütle merkezi hareketsiz (c) Net kuvvet sıfır (d) Hepsi || **(a)**, kitabın beklediği budur: parçalar zıt yönlerde hareket ederken $K > 0$ olabilir (patlama sonrası). Not: momentum yalnız bir an için sıfırsa net kuvvet sıfır olmak zorunda değildir; sürekli sıfırsa (c) doğrudur.
+@soru **16.** Net kuvvet sıfır ise hangileri doğru? (a) İmpuls sıfır (b) Momentum sabit (c) KM düzgün doğrusal hareket yapar (d) Hepsi || **(d) Hepsi.**
+@soru **17.** $m$ kütlesi $x_1 = 0$'da, $2m$ kütlesi $x_2 = 6$'da. $x_{KM}$? || **(d) 4.** $(0 + 2m \cdot 6)/3m$.
+@soru **18.** Eşit kütleler $x_1$ ve $x_2$'de. KM? || **(c) $(x_1 + x_2)/2$.**
+@soru **19.** Tüfek ateşlenince? || **(a) Tüfek ve merminin momentumları eşit ve zıttır.** Kinetik enerjiyi hafif olan mermi alır.
+@soru **20.** Sıkışmış yaylı iki blok serbest bırakılıyor. KM? || **(c) Hareketsiz kalır.** Dış kuvvet yok ve başta durgundu.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 6) çözümleri | 40
+> Karaoğlu, Bölüm 6 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.
+
+## 6.1 İmpuls ve momentum
+
+@ornek Problem 6.1 · Geri vurulan top
+400 g top 30 m/s ile geliyor, aynı doğrultuda 40 m/s ile geri gidiyor; temas 0.04 s. Ortalama kuvvet? [Kitap: 700 N]
+@cozum
+$\Delta p = 0.4(40 - (-30)) = 28$ kg·m/s. $F = 28/0.04 = 700$ N.
+@son
+
+@ornek Problem 6.2 · Korner
+400 g top 30 m/s ile geliyor; geliş doğrultusuna dik 40 m/s ile gönderiliyor; temas 0.05 s. Kuvvet ve yön? [Kitap: 400 N; 53°]
+@cozum
+Gelişi $-x$, gidişi $+y$ al: $\Delta\vec p = 0.4[(0, 40) - (-30, 0)] = (12, 16)$ kg·m/s, büyüklüğü 20.
+
+$F = 20/0.05 = 400$ N; $\tan\theta = 16/12 \Rightarrow \theta = 53°$ ($+x$ ekseniyle, yani geliş yönünün tersiyle).
+@son
+
+@ornek Problem 6.3 · Yerden seken top
+0.5 kg, 5 m'den bırakılıyor, 3.2 m'ye zıplıyor. İmpuls? [Kitap: 9 kg·m/s]
+@cozum
+Çarpma $v_1 = \sqrt{2g(5)} = 10$ m/s aşağı; kalkış $v_2 = \sqrt{2g(3.2)} = 8$ m/s yukarı.
+
+$J = 0.5(8 - (-10)) = 9$ kg·m/s, yukarı.
+@son
+
+## 6.2–6.3 Momentum korunumu, bir boyutlu çarpışmalar
+
+@ornek Problem 6.4 · Esnek çarpışma
+1 kg, 10 m/s; duran 4 kg'a esnek çarpıyor. [Kitap: −6, +4 m/s]
+@cozum
+$$ v_1' = \frac{m_1 - m_2}{m_1 + m_2}v_1 = \frac{-3}{5}(10) = -6\ \text{m/s}, \qquad v_2' = \frac{2m_1}{m_1 + m_2}v_1 = 4\ \text{m/s} $$
+@son
+
+@ornek Problem 6.5 · Kenetlenme
+2 kg 8 m/s, karşıdan 3 kg 6 m/s. [Kitap: −0.4 m/s]
+@cozum
+$2(8) + 3(-6) = 5V \Rightarrow V = -0.4$ m/s (3 kg'ın geldiği yönde).
+@son
+
+@ornek Problem 6.6 · Çarpışınca duran bloklar
+1 kg 30 m/s; karşıdan 4 kg geliyor; ikisi de duruyor. [Kitap: 7.5 m/s]
+@cozum
+Toplam momentum sıfır olmalı: $1(30) = 4v \Rightarrow v = 7.5$ m/s (zıt yönde).
+@son
+
+@ornek Problem 6.7 · Yaylı tahta blok
+950 g blok, $k = 100$ N/m; 50 g mermi saplanıyor; yay 30 cm sıkışıyor. Merminin hızı? [Kitap: 60 m/s]
+@cozum
+Çarpışmadan sonra (1 kg): $\tfrac12(1)V^2 = \tfrac12(100)(0.3)^2 \Rightarrow V = 3$ m/s.
+
+Momentum: $0.05v = 1(3) \Rightarrow v = 60$ m/s. (Çarpışmada momentum, sonrasında enerji korunur.)
+@son
+
+@ornek Problem 6.8 · Masadan düşen blok
+50 g mermi, 950 g bloğa saplanıyor; masa 80 cm; 3 m öteye düşüyor. [Kitap: 150 m/s]
+@cozum
+Düşme süresi $\sqrt{2(0.8)/10} = 0.4$ s; $V = 3/0.4 = 7.5$ m/s. $v = 7.5(1/0.05) = 150$ m/s.
+@son
+
+@ornek Problem 6.9 · Yaylı çarpışma
+2 kg 3 m/s önde (arkasında $k = 100$ N/m yay); 1 kg 6 m/s ile arkadan geliyor. En büyük sıkışma ve o andaki hız? [Kitap: 4 m/s; 24 cm]
+@cozum
+En büyük sıkışmada hızlar eşit: $V = (2 \cdot 3 + 1 \cdot 6)/3 = 4$ m/s.
+
+Enerji: $\tfrac12(2)(9) + \tfrac12(1)(36) = \tfrac12(3)(16) + \tfrac12(100)x^2 \Rightarrow 27 = 24 + 50x^2 \Rightarrow x = 0.245$ m.
+@son
+
+@ornek Problem 6.10 · Çember çizen blok
+50 g mermi, $L = 2$ m ipe bağlı 950 g bloğa saplanıyor. Tam tur için $v$? [Kitap: 200 m/s]
+@cozum
+Tepede $v_t^2 = gL$, altta $V^2 = 5gL = 100 \Rightarrow V = 10$ m/s. $v = 10(1/0.05) = 200$ m/s.
+@son
+
+@ornek Problem 6.11 · Yapışan toplar ve yay
+$m_1 = 3$ kg 3.2 m'den bırakılıyor, B'de duran $m_2 = 1$ kg'a yapışıyor; sonra 1 m yükseklikteki C'ye çıkıp $k = 400$ N/m yayı sıkıştırıyor. [Kitap: 8 m/s; 4 m/s; 40 cm]
+@cozum
+Çarpışmadan önce $v_1 = \sqrt{2g(3.2)} = 8$ m/s. Çarpışmadan **sonra**: $V = 3(8)/4 = 6$ m/s.
+
+C'de: $v_C^2 = 36 - 2(10)(1) = 16 \Rightarrow v_C = 4$ m/s. Yay: $\tfrac12(4)(16) = \tfrac12(400)x^2 \Rightarrow x = 0.4$ m.
+
+**Kitaptaki (a) cevabı (8 m/s) çarpışmadan önceki hızdır**; çarpışmadan hemen sonra 6 m/s'dir. (b) ve (c) cevapları da 6 m/s ile tutarlıdır.
+@son
+
+@ornek Problem 6.12 · İki blok ve mermi
+50 g mermi 400 m/s; $M_1 = 5$ kg'ı delip geçiyor ($M_1$ 3 m/s alıyor), $M_2 = 0.95$ kg'a saplanıyor. [Kitap: 5 m/s]
+@cozum
+$0.05(400) = 5(3) + (0.95 + 0.05)v_2 \Rightarrow 20 = 15 + v_2 \Rightarrow v_2 = 5$ m/s.
+@son
+
+@ornek Problem 6.13 · İki sarkaç
+$m_1 = 3$ kg 53°'den bırakılıyor, $m_2 = 2$ kg'a esnek çarpıyor. $m_2$'nin en büyük açısı? [Kitap: 65°]
+@cozum
+$v_1^2 = 2gL(1 - \cos53°) = 0.8gL$. Esnek çarpışma: $v_2' = \dfrac{2m_1}{m_1 + m_2}v_1 = 1.2v_1$.
+
+Yükseklik: $h = \dfrac{v_2'^2}{2g} = \dfrac{1.44(0.8gL)}{2g} = 0.576L$. $\cos\theta = 1 - 0.576 = 0.424 \Rightarrow \theta = 65°$.
+@son
+
+## 6.4 İki boyutlu çarpışmalar
+
+@ornek Problem 6.14 · Saçılma
+$m_1 = 1$ kg 10 m/s; duran $m_2 = 2$ kg. $m_1$ 60°'ye, $m_2$ −37°'ye saçılıyor. [Kitap: 6.0; 4.4 m/s]
+@cozum
+$x$: $10 = v_1\cos60° + 2v_2\cos37° = 0.5v_1 + 1.6v_2$. $y$: $0 = v_1\sin60° - 2v_2\sin37° \Rightarrow v_2 = 0.722v_1$.
+
+$10 = 1.655v_1 \Rightarrow v_1 = 6.0$ m/s, $v_2 = 4.4$ m/s.
+@son
+
+@ornek Problem 6.15 · Kavşak kazası
+800 kg doğuya, 1200 kg kuzeye; kenetlenip doğuyla 37° yönde 9 m sürükleniyorlar; $\mu = 0.8$. [Kitap: 24; 12 m/s]
+@cozum
+Sürüklenme: $a = \mu g = 8$, $V = \sqrt{2(8)(9)} = 12$ m/s; $p = 2000(12) = 24000$ kg·m/s.
+
+Doğu: $800v_1 = 24000\cos37° = 19200 \Rightarrow v_1 = 24$ m/s. Kuzey: $1200v_2 = 24000\sin37° = 14400 \Rightarrow v_2 = 12$ m/s.
+@son
+
+@ornek Problem 6.16 · İki topun saçılması
+$m_1 = 1$ kg $+x$'te 10 m/s; $m_2 = 2$ kg 5 m/s, bileşenleri (3, 4) m/s. Sonra $m_1$ 45°'de 15 m/s. $m_2$'nin hız bileşenleri? [Kitap: 2.7; −1.3 m/s]
+@cozum
+Önce: $p = (10 + 6,\ 8) = (16, 8)$. $m_1$ sonra: $15(\cos45°, \sin45°) = (10.6, 10.6)$.
+$$ v_{2x}' = \frac{16 - 10.6}{2} = 2.7, \qquad v_{2y}' = \frac{8 - 10.6}{2} = -1.3\ \text{m/s} $$
+@son
+
+## 6.5 Kütle merkezi
+
+@ornek Problem 6.17 · T levha
+Üst parça 4 × 1, gövde 1 × 3 (homojen). $y_{KM}$? [Kitap: 2.6]
+@cozum
+Alanlar kütle yerine geçer: üst parça 4 (merkezi $y = 3.5$), gövde 3 (merkezi $y = 1.5$).
+$$ y_{KM} = \frac{4(3.5) + 3(1.5)}{7} = 2.6 $$
+@son
+
+@ornek Problem 6.18 · Kükürt dioksit
+S–O bağları 0.14 nm, aralarında 120°; $m_S = 2m_O$. KM'nin S'ye uzaklığı? [Kitap: 0.035 nm]
+@cozum
+Her O, düşeyle 60° yapar: $y_O = 0.14\cos60° = 0.07$ nm; $x$ bileşenleri birbirini götürür.
+$$ y_{KM} = \frac{2m_O(0.07)}{2m_O + 2m_O} = 0.035\ \text{nm} $$
+(Kitapta formül "SiO₂" diye basılmış; kükürt dioksit SO₂'dir.)
+@son
+
+## 6.6 Roket hareketi
+
+@ornek Problem 6.19
+120 m/s roket, kütlesinin 1/30'unu kendisine göre 300 m/s ile atıyor. [Kitap: 130 m/s]
+@cozum
+$v = 120 + 300\ln(30/29) = 120 + 300(0.0339) = 130$ m/s.
+@son
+
+@ornek Problem 6.20 · Kalkış
+800 kg roket, dakikada 500 kg yakıtı 1500 m/s ile atıyor. (a) İtici kuvvet (b) başlangıç ivmesi (c) kütlesinin yarısını kaybettiğinde hız? [Kitap: 12500 N; 5.6 m/s²; 832 m/s]
+@cozum
+(a) $|dm/dt| = 500/60 = 8.33$ kg/s; $F = 1500(8.33) = 12500$ N.
+
+(b) $a = (12500 - 8000)/800 = 5.6$ m/s².
+
+(c) 400 kg yakıt $400/8.33 = 48$ s'de biter. Yerçekimi hesaba katılırsa:
+$$ v = 1500\ln2 - g t = 1040 - 480 = 560\ \text{m/s} $$
+Yerçekimi ihmal edilirse 1040 m/s. **Kitabın 832 m/s cevabı bu iki değerle de uyuşmuyor.**
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 18
+> Momentum, itme, çarpışmalar ve kütle merkezinin formülleri; iki aşamalı problemler.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| Momentum | $\vec p = m\vec v$, $K = p^2/2m$ |
+| İkinci yasa | $\sum\vec F = d\vec p/dt$ |
+| İtme | $\vec J = \int\vec F\,dt = \Delta\vec p = \vec F_{\text{ort}}\Delta t$ |
+| Korunum | $\sum\vec F_{\text{dış}} = 0 \Rightarrow \vec p_i = \vec p_s$ |
+| Tamamen esnek olmayan | $m_1v_{1i} + m_2v_{2i} = (m_1 + m_2)v_s$ |
+| Esnek (1B) | $v_{1i} - v_{2i} = -(v_{1s} - v_{2s})$ |
+| Esnek, durgun hedef | $v_{1s} = \dfrac{m_1 - m_2}{m_1 + m_2}v_{1i}$, $v_{2s} = \dfrac{2m_1}{m_1 + m_2}v_{1i}$ |
+| Kütle merkezi | $\vec r_{KM} = \sum m_i\vec r_i / M$ |
+| KM hareketi | $\sum\vec F_{\text{dış}} = M\vec a_{KM}$, $\vec p = M\vec v_{KM}$ |
+
+## Momentum mu, enerji mi?
+
+- **Çarpışma ve patlamada** her zaman momentum korunumu kullan.
+- Kinetik enerjinin korunumunu yalnızca soruda **esnek** dendiğinde kullan.
+- Çarpışmadan önce ya da sonra cisim yükseliyor, yayı sıkıştırıyor, sürtünmeyle duruyorsa o aşamada **enerji** kullan. Çok aşamalı problemi aşamalara böl.
+
+## Sınav tipi sorular
+
+@ornek Çarpışma ve sürtünme
+3.0 kg'lık bir blok 5.0 m/s ile kayarak duran 2.0 kg'lık bloğa çarpıp yapışıyor. Zemin ile bloklar arasında $\mu_k = 0.30$. Bloklar çarpışmadan sonra ne kadar kayar?
+@cozum
+Çarpışma: $3.0(5.0) = 5.0v \Rightarrow v = 3.0$ m/s.
+
+Kayma (enerji): $\tfrac12 Mv^2 = \mu_k Mg\,d$.
+$$ d = \frac{v^2}{2\mu_k g} = \frac{9.0}{2(0.30)(10)} = 1.5\ \text{m} $$
+@son
+
+@ornek Yaya çarpışma
+1.0 kg'lık bir blok 6.0 m/s ile, ucunda $k = 900$ N/m'lik kütlesiz bir yay bulunan ve duran 2.0 kg'lık bloğa çarpıyor (sürtünme yok). Yayın en fazla sıkıştığı anda blokların hızı ve sıkışma miktarı nedir?
+@cozum
+En fazla sıkışmada iki blok aynı hızla gider (bağıl hız sıfır). Momentum:
+$$ 1.0(6.0) = 3.0v \Rightarrow v = 2.0\ \text{m/s} $$
+Enerji (yay korunumlu):
+$$ \tfrac12(1.0)(36) = \tfrac12(3.0)(4.0) + \tfrac12(900)x^2 \ \Rightarrow\ 18 - 6 = 450x^2 \ \Rightarrow\ x = 0.163\ \text{m} $$
+@son
+
+@ornek Sallanan iki top
+Eşit uzunlukta iplerle asılı iki toptan 0.10 kg'lık olan 0.20 m yükseklikten bırakılıyor ve en altta duran 0.30 kg'lık topa esnek olarak çarpıyor. Toplar çarpışmadan sonra ne kadar yükselir?
+@cozum
+Çarpışma öncesi hız: $v = \sqrt{2(10)(0.20)} = 2.0$ m/s.
+$$ v_{1s} = \frac{0.10 - 0.30}{0.40}(2.0) = -1.0\ \text{m/s}, \qquad v_{2s} = \frac{0.20}{0.40}(2.0) = 1.0\ \text{m/s} $$
+Her ikisi de $h = v^2/2g = 1.0/20 = 0.050$ m = 5.0 cm yükselir (biri geri, diğeri ileri).
+@son
+
+@soru 50 g'lık bir top 20 m yükseklikten düşüp yerden 5 m yükseğe sıçrıyor. Yerin topa verdiği itme nedir? || Çarpma hızı $\sqrt{2g(20)} = 20$ m/s aşağı, kalkış hızı $\sqrt{2g(5)} = 10$ m/s yukarı. $J = 0.05(10 + 20) = 1.5$ N·s, yukarı.
+@soru 60 kg'lık bir kaykaycı 4 m/s ile giderken 20 kg'lık durgun bir kaykaya atlıyor. Birlikte hangi hızla giderler? || $60(4) = 80v \Rightarrow v = 3$ m/s.
+@soru Tamamen esnek olmayan çarpışmada eşit kütleli iki cisimden biri duruyorsa kinetik enerjinin ne kadarı kaybolur? || Ortak hız $v/2$; $K_s = \tfrac12(2m)(v/2)^2 = \tfrac14 mv^2$, yani başlangıç enerjisinin yarısı kaybolur.

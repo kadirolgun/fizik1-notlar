@@ -1,0 +1,587 @@
+@unite Birimler ve vektörler
+@ozet Karaoğlu, Bölüm 1 · Ölçme, SI birimleri, boyut analizi, anlamlı rakamlar ve vektör cebiri: fiziğin geri kalanının dili.
+
+=== si-birimleri | Fiziksel nicelikler ve SI birim sistemi | 12
+> Temel ve türetilmiş nicelikler, SI'nin yedi temel birimi, ön ekler ve büyüklük mertebesi.
+
+## Fizik neden ölçmeyle başlar
+
+Fizik, doğadaki olayları **ölçülebilir niceliklerle** anlatır. "Araba hızlı gidiyor" bir gözlemdir; "araba 25 m/s ile gidiyor" fiziktir. Bir niceliği ölçmek, onu seçilmiş bir **birimle** karşılaştırmak demektir: 25 m/s, aracın her saniyede bir metrenin 25 katı yol aldığını söyler.
+
+Her fiziksel nicelik iki parçadan oluşur: **sayı** ve **birim**. Birimi yazılmamış bir sonuç ("hız = 25") fizikte yanlış sayılır, çünkü 25 m/s ile 25 km/sa arasında yaklaşık yedi kat fark vardır.
+
+## Temel ve türetilmiş nicelikler
+
+Bütün nicelikleri birbirinden bağımsız tanımlamaya gerek yoktur. Az sayıda **temel nicelik** seçilir, geri kalanlar bunlardan **türetilir**. Mekanikte üç temel nicelik yeter: **uzunluk**, **kütle** ve **zaman**. Hız (uzunluk/zaman), ivme (uzunluk/zaman²), kuvvet (kütle × uzunluk/zaman²) bu üçünden türer.
+
+Uluslararası Birim Sistemi (SI) yedi temel birim kullanır:
+
+| Nicelik | Birim | Sembol |
+|---|---|---|
+| Uzunluk | metre | m |
+| Kütle | kilogram | kg |
+| Zaman | saniye | s |
+| Elektrik akımı | amper | A |
+| Sıcaklık | kelvin | K |
+| Madde miktarı | mol | mol |
+| Işık şiddeti | kandela | cd |
+
+Fizik 1'de ilk üçüyle çalışacağız. 2019'dan beri bu birimlerin hepsi doğa sabitlerine bağlanarak tanımlanır: örneğin metre, ışığın boşlukta $1/299\,792\,458$ saniyede aldığı yoldur; kilogram ise Planck sabitinin değeri sabitlenerek tanımlanır.
+
+## Türetilmiş birimler
+
+Türetilmiş birimler temel birimlerin çarpım ve bölümleridir. Sık kullanılanların bir kısmına özel ad verilmiştir:
+
+| Nicelik | Birim | Temel birimlerle |
+|---|---|---|
+| Kuvvet | newton (N) | $\mathrm{kg\cdot m/s^2}$ |
+| Enerji, iş | joule (J) | $\mathrm{N\cdot m = kg\cdot m^2/s^2}$ |
+| Güç | watt (W) | $\mathrm{J/s = kg\cdot m^2/s^3}$ |
+| Basınç | pascal (Pa) | $\mathrm{N/m^2 = kg/(m\cdot s^2)}$ |
+| Frekans | hertz (Hz) | $\mathrm{1/s}$ |
+
+Bir birimin temel birimlerle karşılığını bilmek işe yarar: bir formülün doğru olup olmadığını çoğu zaman yalnızca birimlerine bakarak anlayabilirsin (2. bölüm).
+
+## Ön ekler ve bilimsel gösterim
+
+Fizikte çok büyük ve çok küçük sayılar sık çıkar: Dünya'nın kütlesi yaklaşık $5.97\times10^{24}$ kg, bir elektronun kütlesi $9.11\times10^{-31}$ kg. Bu yüzden sayılar **bilimsel gösterimle** ($a\times10^n$, $1\le a<10$) yazılır ve onluk kuvvetler için **ön ekler** kullanılır:
+
+| Ön ek | Sembol | Çarpan | Ön ek | Sembol | Çarpan |
+|---|---|---|---|---|---|
+| giga | G | $10^{9}$ | mili | m | $10^{-3}$ |
+| mega | M | $10^{6}$ | mikro | μ | $10^{-6}$ |
+| kilo | k | $10^{3}$ | nano | n | $10^{-9}$ |
+| santi | c | $10^{-2}$ | piko | p | $10^{-12}$ |
+
+@dikkat
+"m" hem metre hem de mili ön ekidir; "mm" milimetre, "ms" milisaniyedir. Büyük M (mega) ile küçük m (mili) arasında $10^9$ kat fark vardır.
+@son
+
+## Büyüklük mertebesi
+
+Bir niceliğin **büyüklük mertebesi**, ona en yakın onluk kuvvettir. Mertebe tahmini, uzun bir hesaba girmeden sonucun makul olup olmadığını kontrol etmeyi sağlar. Örneğin 70 kg'lık bir insanın kütlesinin mertebesi $10^2$ kg'dır (70, 10'dan çok 100'e yakındır). Bir sınıftaki havanın kütlesi de şaşırtıcı biçimde aynı mertebededir: 10 m × 8 m × 3 m = 240 m³ hava, yoğunluk yaklaşık 1.2 kg/m³, toplam yaklaşık 290 kg.
+
+@ornek Mertebe tahmini
+Bir insan kalbi ömrü boyunca kaç kez atar? Mertebesini bul.
+@cozum
+Dakikada yaklaşık 70 atım, ömür yaklaşık 75 yıl alalım.
+$$ N \approx 70\,\frac{\text{atım}}{\text{dk}} \times 60\,\frac{\text{dk}}{\text{sa}} \times 24\,\frac{\text{sa}}{\text{gün}} \times 365\,\frac{\text{gün}}{\text{yıl}} \times 75\ \text{yıl} \approx 2.8\times10^{9} $$
+Büyüklük mertebesi $10^9$: bir insan kalbi ömrü boyunca birkaç milyar kez atar.
+@son
+
+@soru Kuvvetin SI birimi olan newton'u temel birimlerle yaz. || $1\ \mathrm{N} = 1\ \mathrm{kg\cdot m/s^2}$. Newton'un ikinci yasasından ($F = ma$) gelir: kütle (kg) × ivme (m/s²).
+@soru 3.2 GHz frekansı hertz cinsinden bilimsel gösterimle yaz. || Giga $10^9$ demek: $3.2\ \text{GHz} = 3.2\times10^{9}\ \text{Hz}$.
+@soru 0.000 045 m uzunluğunu uygun bir ön ekle yaz. || $4.5\times10^{-5}\ \text{m} = 45\times10^{-6}\ \text{m} = 45\ \mu\text{m}$.
+
+=== boyut-analizi | Boyut analizi, hata payı ve anlamlı hane sayısı | 18
+> Kitapta 1.1–1.2: bir formülün boyutça tutarlılığı, birim dönüşümü, anlamlı hane sayısı ve hata payının hesaplanması.
+
+## Boyut nedir
+
+Bir niceliğin **boyutu**, onun hangi temel niceliklerden oluştuğunu gösterir; hangi birimle ölçüldüğünden bağımsızdır. Mekanikte üç boyut sembolü kullanılır: uzunluk **L**, kütle **M**, zaman **T**. Köşeli parantez "boyutu" anlamına gelir:
+
+| Nicelik | Boyut |
+|---|---|
+| Alan | $[A] = \mathrm{L^2}$ |
+| Hız | $[v] = \mathrm{L/T}$ |
+| İvme | $[a] = \mathrm{L/T^2}$ |
+| Kuvvet | $[F] = \mathrm{ML/T^2}$ |
+| Enerji | $[E] = \mathrm{ML^2/T^2}$ |
+
+## Boyut analizi: formül denetimi
+
+Temel kural: **yalnızca aynı boyuttaki nicelikler toplanabilir, çıkarılabilir ve eşitlenebilir.** Elmayla armut toplanmaz; metreyle saniye de toplanmaz. Bu kural bir denklemin her teriminin aynı boyutta olmasını gerektirir.
+
+@ornek Bir formülü denetlemek
+Sabit ivmeli harekette $x = v_0 t + \tfrac12 a t^2$ bağıntısının boyutça tutarlı olduğunu göster.
+@cozum
+Her terimin boyutunu ayrı yaz:
+$$ [x] = \mathrm{L}, \qquad [v_0 t] = \frac{\mathrm{L}}{\mathrm{T}}\cdot \mathrm{T} = \mathrm{L}, \qquad [a t^2] = \frac{\mathrm{L}}{\mathrm{T^2}}\cdot\mathrm{T^2} = \mathrm{L} $$
+Üç terim de uzunluk boyutunda, denklem tutarlı. ($\tfrac12$ boyutsuz bir sayıdır; boyut analizi bu tür sabitleri bulamaz.)
+@son
+
+Boyut analizi **bir formülün yanlış olduğunu kesin olarak gösterebilir** ama doğru olduğunu kanıtlayamaz: $x = v_0 t + a t^2$ de boyutça tutarlıdır ama $\tfrac12$ eksik olduğu için yanlıştır.
+
+## Boyut analiziyle bağıntı bulmak
+
+Bir niceliğin hangi değişkenlere bağlı olduğunu biliyorsak, üsleri boyut analiziyle bulabiliriz.
+
+@ornek Sarkacın periyodu
+Basit bir sarkacın periyodu $T$'nin ip uzunluğu $L$, kütle $m$ ve yerçekimi ivmesi $g$'ye bağlı olduğu düşünülüyor: $T = C\, L^a m^b g^c$ ($C$ boyutsuz). Üsleri bul.
+@cozum
+Boyutları eşitle:
+$$ \mathrm{T}^1 = \mathrm{L}^a\,\mathrm{M}^b\,\left(\frac{\mathrm{L}}{\mathrm{T}^2}\right)^c = \mathrm{L}^{a+c}\,\mathrm{M}^b\,\mathrm{T}^{-2c} $$
+Her temel boyutun üssü iki tarafta eşit olmalı:
+- M: $b = 0$ (periyot kütleye bağlı değil),
+- T: $-2c = 1 \Rightarrow c = -\tfrac12$,
+- L: $a + c = 0 \Rightarrow a = \tfrac12$.
+
+Sonuç $T = C\sqrt{L/g}$. Tam çözüm (Ünite 9) $C = 2\pi$ verir.
+@son
+
+## Birim dönüşümü
+
+Birimler cebirsel nicelikler gibi çarpılıp sadeleştirilir. Dönüşüm için değeri 1 olan bir kesirle çarparız; örneğin $\dfrac{1000\ \text{m}}{1\ \text{km}} = 1$.
+
+@ornek km/sa'den m/s'ye
+Otoyolda hız sınırı 120 km/sa. Bunu m/s cinsinden yaz.
+@cozum
+$$ 120\ \frac{\text{km}}{\text{sa}} \times \frac{1000\ \text{m}}{1\ \text{km}} \times \frac{1\ \text{sa}}{3600\ \text{s}} = 33.3\ \text{m/s} $$
+Pratik kural: km/sa'den m/s'ye geçmek için 3.6'ya böl; tersine 3.6 ile çarp.
+@son
+
+@dikkat
+Alan ve hacimde dönüşüm çarpanının da karesi ya da küpü alınır: $1\ \text{m}^2 = (100\ \text{cm})^2 = 10^4\ \text{cm}^2$, $1\ \text{m}^3 = 10^6\ \text{cm}^3 = 1000\ \text{L}$.
+@son
+
+## Anlamlı rakamlar
+
+Her ölçümün bir belirsizliği vardır. Bir sonucu yazarken kullandığımız basamak sayısı bu belirsizliği yansıtmalıdır. **Anlamlı rakamlar**, güvenilir bilinen rakamlar ile ilk belirsiz rakamdır.
+
+Sayma kuralları:
+- Sıfır olmayan rakamların hepsi anlamlıdır: 3.14 → 3 anlamlı rakam.
+- Baştaki sıfırlar anlamlı değildir: 0.0052 → 2 anlamlı rakam.
+- Ondalık virgülden sonraki sondaki sıfırlar anlamlıdır: 2.50 → 3 anlamlı rakam.
+- Virgülsüz sayının sonundaki sıfırlar belirsizdir; bilimsel gösterim belirsizliği kaldırır: 1500 m, $1.5\times10^3$ m (2 anlamlı) ya da $1.500\times10^3$ m (4 anlamlı) olabilir.
+
+İşlem kuralları:
+- **Çarpma ve bölmede** sonuç, en az anlamlı rakamlı sayı kadar anlamlı rakamla yazılır.
+- **Toplama ve çıkarmada** sonuç, en az ondalık basamaklı sayı kadar ondalık basamakla yazılır.
+
+@ornek Dikdörtgenin alanı
+Bir dikdörtgenin kenarları 16.3 cm ve 4.5 cm ölçülüyor. Alanı ve çevreyi doğru basamakla yaz.
+@cozum
+Alan: $16.3 \times 4.5 = 73.35\ \text{cm}^2$. Çarpmada en az anlamlı rakam 2 (4.5), sonuç $73\ \text{cm}^2$.
+
+Çevre: $2(16.3 + 4.5) = 41.6\ \text{cm}$. Toplamada en az ondalık basamak 1, sonuç $41.6\ \text{cm}$. (2 tam sayıdır, belirsizliği yoktur.)
+@son
+
+## Hata payı ve bağıl hata
+
+Kitabın 1.2 bölümü ölçüm sonuçlarını **hata payıyla** yazmayı ister: $x = \bar x \pm \Delta x$. Burada $\Delta x$ mutlak hata (hata payı), $\Delta x/\bar x$ ise **bağıl hatadır** (yüzde olarak da yazılır). Hesaplanan bir niceliğin hatası şu kurallarla bulunur:
+
+| İşlem | Sonucun hatası |
+|---|---|
+| Toplama, çıkarma: $z = x \pm y$ | **mutlak hatalar toplanır**: $\Delta z = \Delta x + \Delta y$ |
+| Çarpma, bölme: $z = xy$ ya da $x/y$ | **bağıl hatalar toplanır**: $\dfrac{\Delta z}{z} = \dfrac{\Delta x}{x} + \dfrac{\Delta y}{y}$ |
+| Kuvvet: $z = x^n$ | bağıl hata $n$ ile çarpılır: $\dfrac{\Delta z}{z} = n\dfrac{\Delta x}{x}$ |
+| Sabitle çarpma: $z = cx$ | bağıl hata değişmez, $\Delta z = c\,\Delta x$ |
+
+Hata payı genellikle **tek anlamlı rakamla** yazılır ve sonuç da o basamağa yuvarlanır: $(531 \pm 33)$ yerine $(530 \pm 30)$.
+
+@ornek Küpün hacmi
+Bir küpün kenarı $(2.00 \pm 0.02)$ cm ölçülüyor. Hacmi hata payıyla yaz.
+@cozum
+Kenarın bağıl hatası $0.02/2.00 = 0.01$ (%1). Hacim $V = a^3$ olduğundan bağıl hata $3 \times 0.01 = 0.03$ (%3).
+$$ V = 8.00\ \text{cm}^3, \qquad \Delta V = 0.03 \times 8.00 = 0.24\ \text{cm}^3 \ \Rightarrow\ V = (8.0 \pm 0.2)\ \text{cm}^3 $$
+@son
+
+@soru $E = mc^2$ bağıntısının iki tarafının aynı boyutta olduğunu göster. || $[mc^2] = \mathrm{M}\cdot(\mathrm{L/T})^2 = \mathrm{ML^2/T^2}$, enerjinin boyutuyla aynı.
+@soru $v^2 = v_0^2 + 2ax$ ve $v = v_0 + ax^2$ bağıntılarından hangisi boyutça tutarsızdır? || İkincisi. $[ax^2] = (\mathrm{L/T^2})\cdot\mathrm{L^2} = \mathrm{L^3/T^2}$, hızın boyutu $\mathrm{L/T}$ ile aynı değil.
+@soru 2.0 m³ kaç litredir, kaç cm³'tür? || $1\ \text{m}^3 = 1000\ \text{L} = 10^6\ \text{cm}^3$; dolayısıyla 2.0 m³ = 2000 L = $2.0\times10^6$ cm³.
+@soru 3.0 s'de 12.45 m yol alan bir cismin ortalama sürati doğru basamakla nedir? || $12.45/3.0 = 4.15$; 3.0 iki anlamlı rakamlı olduğu için sonuç 4.2 m/s.
+
+=== vektorler | Vektörler: toplama, bileşenler ve birim vektörler | 18
+> Skaler ve vektör nicelikler, grafik ve bileşenlerle toplama, birim vektör gösterimi.
+
+## Skaler ve vektör
+
+**Skaler** nicelik yalnızca büyüklükle (sayı + birim) tam olarak belirtilir: kütle, sıcaklık, zaman, enerji. **Vektör** nicelik büyüklük ve **yön** ister: yer değiştirme, hız, ivme, kuvvet. "5 km yürüdüm" yerinizi söylemez; "kuzeye 5 km yürüdüm" söyler.
+
+Vektörler kalın harfle ($\mathbf{A}$) ya da üstü oklu harfle ($\vec A$) gösterilir. Büyüklüğü $|\vec A|$ ya da kısaca $A$ ile yazılır; büyüklük her zaman pozitiftir.
+
+Vektörlerin temel özellikleri:
+- Aynı büyüklükte ve aynı yönde iki vektör **eşittir**; nerede çizildikleri önemli değildir. Vektörü kendine paralel kaydırmak onu değiştirmez.
+- $-\vec A$, $\vec A$ ile aynı büyüklükte, ters yönde vektördür.
+- Bir vektörü pozitif bir sayıyla çarpmak yönünü korur, büyüklüğünü o sayıyla çarpar; negatif sayı yönü ters çevirir.
+
+## Grafik yöntemle toplama
+
+İki vektörü toplamak için **uç uca ekleme** yapılır: $\vec B$'nin kuyruğu $\vec A$'nın ucuna konur; bileşke $\vec R = \vec A + \vec B$, $\vec A$'nın kuyruğundan $\vec B$'nin ucuna çizilen vektördür. Aynı sonucu **paralelkenar yöntemi** de verir: iki vektör aynı noktadan çizilir, kurulan paralelkenarın köşegeni bileşkedir.
+
+@cizim vektor-toplama | $\vec A = (3, 1)$ ve $\vec B = (1;\,2.5)$ birimlik iki vektörün toplamı. Uç uca ekleme (a) ve paralelkenar (b) aynı $\vec R = (4;\,3.5)$ bileşkesini verir.
+
+Vektör toplamı **değişmeli** ($\vec A + \vec B = \vec B + \vec A$) ve **birleşmelidir** ($(\vec A+\vec B)+\vec C = \vec A+(\vec B+\vec C)$). Çıkarma, tersini eklemektir: $\vec A - \vec B = \vec A + (-\vec B)$.
+
+## Bileşenler
+
+Grafik yöntem fikir verir ama hesap için **bileşenler** kullanılır. $x$ ekseniyle $\theta$ açısı yapan $\vec A$ vektörünün $x$ ve $y$ eksenleri üzerindeki izdüşümleri:
+
+$$ A_x = A\cos\theta, \qquad A_y = A\sin\theta $$
+
+@cizim vektor-bilesen | Büyüklüğü 5 birim, $x$ ekseniyle $\theta = 36.9°$ açı yapan vektör: $A_x = 4$, $A_y = 3$. Bileşenler uç uca eklenince yine $\vec A$'yı verir.
+
+Ters yönde, bileşenlerden büyüklük ve yön bulunur:
+
+$$ A = \sqrt{A_x^2 + A_y^2}, \qquad \tan\theta = \frac{A_y}{A_x} $$
+
+@dikkat Açının hangi bölgede olduğu
+$\tan^{-1}$ hesap makinesinde yalnızca $-90°$ ile $+90°$ arasında sonuç verir. $A_x$ negatifse (vektör 2. ya da 3. bölgedeyse) bulduğun açıya $180°$ ekle. Örneğin $\vec A = (-3, 4)$ için $\tan^{-1}(4/-3) = -53.1°$ çıkar, doğru açı $-53.1° + 180° = 126.9°$'dir.
+@son
+
+## Birim vektörler
+
+**Birim vektör**, büyüklüğü tam olarak 1 olan ve yalnızca yön gösteren boyutsuz vektördür. Kartezyen eksenler için $\hat\imath$, $\hat\jmath$, $\hat k$ sırasıyla $x$, $y$, $z$ yönlerini gösterir. Her vektör bunlarla yazılabilir:
+
+$$ \vec A = A_x\,\hat\imath + A_y\,\hat\jmath + A_z\,\hat k $$
+
+Bileşenlerle toplama çok kolaydır: aynı yöndeki bileşenler toplanır.
+
+$$ \vec R = \vec A + \vec B = (A_x + B_x)\,\hat\imath + (A_y + B_y)\,\hat\jmath + (A_z + B_z)\,\hat k $$
+
+@ornek Yürüyüş
+Bir yürüyüşçü önce doğuya 25.0 km, sonra kuzeydoğuya (doğudan 60° kuzeye) 40.0 km yürüyor. Toplam yer değiştirmesinin büyüklüğü ve yönü nedir? Doğu $+x$, kuzey $+y$ olsun.
+@cozum
+Birinci yer değiştirme: $\vec A = 25.0\,\hat\imath$ km.
+
+İkinci: $B_x = 40.0\cos60° = 20.0$ km, $B_y = 40.0\sin60° = 34.6$ km.
+
+Bileşke: $R_x = 25.0 + 20.0 = 45.0$ km, $R_y = 34.6$ km.
+$$ R = \sqrt{45.0^2 + 34.6^2} = 56.8\ \text{km}, \qquad \theta = \tan^{-1}\frac{34.6}{45.0} = 37.6° $$
+Yürüyüşçü başlangıç noktasından doğunun 37.6° kuzeyinde, 56.8 km uzaktadır. Yürünen toplam yol 65 km olsa da yer değiştirme 56.8 km'dir.
+@son
+
+@soru Büyüklükleri 3 ve 4 birim olan iki vektörün toplamının büyüklüğü en az ve en çok kaç olabilir? || Aynı yöndeyse 7 (en çok), zıt yöndeyse 1 (en az). Aradaki her değer, aradaki açıya göre mümkündür; dik olduklarında 5 olur.
+@soru $\vec A = 2\hat\imath - 3\hat\jmath$ ve $\vec B = -\hat\imath + 5\hat\jmath$ için $\vec A - 2\vec B$ nedir? || $\vec A - 2\vec B = (2 + 2)\hat\imath + (-3 - 10)\hat\jmath = 4\hat\imath - 13\hat\jmath$.
+@soru $\vec C = -4\hat\imath - 4\hat\jmath$ vektörünün büyüklüğü ve $+x$ ekseniyle yaptığı açı nedir? || $C = \sqrt{16+16} = 5.66$. $\tan^{-1}(-4/-4) = 45°$ verir, ama vektör 3. bölgede: $\theta = 45° + 180° = 225°$.
+
+=== vektor-carpimi | Skaler ve vektörel çarpım | 18
+> İki vektörün skaler (nokta) çarpımı, vektörel (çapraz) çarpımı ve sağ el kuralı.
+
+## İki tür çarpım
+
+İki vektörü çarpmanın iki yolu vardır. **Skaler çarpım** ($\vec A\cdot\vec B$) bir sayı verir ve iş (Ünite 5) gibi niceliklerde çıkar. **Vektörel çarpım** ($\vec A\times\vec B$) bir vektör verir ve tork, açısal momentum (Ünite 7) gibi niceliklerde çıkar.
+
+## Skaler çarpım
+
+$$ \vec A\cdot\vec B = AB\cos\theta $$
+
+Burada $\theta$, iki vektör aynı noktadan çizildiğinde aralarındaki açıdır ($0 \le \theta \le 180°$). Geometrik anlamı: $B\cos\theta$, $\vec B$'nin $\vec A$ doğrultusundaki **izdüşümüdür**; skaler çarpım bu izdüşümle $A$'nın çarpımıdır.
+
+@cizim skaler-carpim | $\vec B$'nin $\vec A$ üzerindeki izdüşümü $B\cos\theta$ (yeşil). Skaler çarpım, $A$ ile bu izdüşümün çarpımıdır.
+
+İşaretine bakarak açı hakkında bilgi edinilir:
+- $\theta < 90°$ ise $\vec A\cdot\vec B > 0$,
+- $\theta = 90°$ ise $\vec A\cdot\vec B = 0$ (**dik vektörlerin skaler çarpımı sıfırdır**),
+- $\theta > 90°$ ise $\vec A\cdot\vec B < 0$.
+
+Birim vektörler birbirine dik, kendileriyle paraleldir: $\hat\imath\cdot\hat\imath = \hat\jmath\cdot\hat\jmath = \hat k\cdot\hat k = 1$ ve $\hat\imath\cdot\hat\jmath = \hat\jmath\cdot\hat k = \hat k\cdot\hat\imath = 0$. Bu yüzden bileşenlerle:
+
+$$ \vec A\cdot\vec B = A_xB_x + A_yB_y + A_zB_z $$
+
+İki formül birlikte kullanılınca iki vektör arasındaki açı bulunur: $\cos\theta = \dfrac{\vec A\cdot\vec B}{AB}$.
+
+@ornek İki vektör arasındaki açı
+$\vec A = 2\hat\imath + 3\hat\jmath$ ve $\vec B = -\hat\imath + 2\hat\jmath$ arasındaki açıyı bul.
+@cozum
+$$ \vec A\cdot\vec B = (2)(-1) + (3)(2) = 4 $$
+$$ A = \sqrt{4+9} = \sqrt{13}, \qquad B = \sqrt{1+4} = \sqrt5 $$
+$$ \cos\theta = \frac{4}{\sqrt{13}\sqrt5} = \frac{4}{\sqrt{65}} = 0.496 \ \Rightarrow\ \theta = 60.3° $$
+@son
+
+## Vektörel çarpım
+
+$\vec C = \vec A\times\vec B$ bir vektördür:
+- **Büyüklüğü** $C = AB\sin\theta$; bu, $\vec A$ ve $\vec B$'nin kurduğu paralelkenarın alanıdır.
+- **Doğrultusu**, $\vec A$ ve $\vec B$'nin bulunduğu düzleme diktir.
+- **Yönü sağ el kuralıyla** bulunur: sağ elin parmakları $\vec A$ yönünü gösterecek şekilde tutulup $\vec B$'ye doğru (küçük açı üzerinden) kıvrılır; başparmak $\vec C$'nin yönünü gösterir.
+
+$$ |\vec A\times\vec B| = AB\sin\theta $$
+
+Önemli özellikler:
+- **Değişmeli değildir**: $\vec B\times\vec A = -\,\vec A\times\vec B$. Sıra değişince yön ters döner.
+- Paralel ya da zıt paralel vektörlerin vektörel çarpımı sıfırdır ($\sin0 = \sin180° = 0$); özellikle $\vec A\times\vec A = 0$.
+- Dik vektörlerde büyüklük en fazladır: $AB$.
+
+Birim vektörler için döngüsel sıra $\hat\imath\to\hat\jmath\to\hat k\to\hat\imath$ akılda tutulur:
+
+$$ \hat\imath\times\hat\jmath = \hat k, \quad \hat\jmath\times\hat k = \hat\imath, \quad \hat k\times\hat\imath = \hat\jmath, \qquad \hat\jmath\times\hat\imath = -\hat k \ \text{(ters sıra eksi)} $$
+
+## Bileşenlerle vektörel çarpım
+
+Determinant biçimi hesapta en kullanışlı yoldur:
+
+$$ \vec A\times\vec B = \begin{vmatrix} \hat\imath & \hat\jmath & \hat k \\ A_x & A_y & A_z \\ B_x & B_y & B_z \end{vmatrix} = (A_yB_z - A_zB_y)\,\hat\imath - (A_xB_z - A_zB_x)\,\hat\jmath + (A_xB_y - A_yB_x)\,\hat k $$
+
+@ornek Vektörel çarpım
+$\vec A = 2\hat\imath + 3\hat\jmath$ ve $\vec B = -\hat\imath + 2\hat\jmath$ için $\vec A\times\vec B$'yi bul ve sonucun her iki vektöre dik olduğunu doğrula.
+@cozum
+$A_z = B_z = 0$ olduğundan yalnızca $\hat k$ bileşeni kalır:
+$$ \vec A\times\vec B = (A_xB_y - A_yB_x)\,\hat k = \big(2\cdot2 - 3\cdot(-1)\big)\hat k = 7\,\hat k $$
+Sonuç $z$ yönünde; $\vec A$ ve $\vec B$ ise $xy$ düzleminde. $7\hat k\cdot\vec A = 0$ ve $7\hat k\cdot\vec B = 0$, yani sonuç ikisine de dik.
+
+Kontrol: önceki örnekte $\theta = 60.3°$ bulmuştuk. $AB\sin\theta = \sqrt{65}\,\sin60.3° = 8.06\times0.869 = 7.0$. ✓
+@son
+
+@soru $\vec A\cdot\vec B = 0$ ve $\vec A\times\vec B = 0$ aynı anda sağlanıyorsa ne söylenebilir? || İki vektör aynı anda hem dik hem paralel olamaz; bu ancak vektörlerden en az biri sıfır vektörse mümkündür.
+@soru $\hat k\times\hat\jmath$ nedir? || Döngüsel sıra $\hat\jmath\times\hat k = \hat\imath$; ters sırada eksi gelir: $\hat k\times\hat\jmath = -\hat\imath$.
+@soru Büyüklükleri 6 ve 4 olan, aralarında 30° açı bulunan iki vektörün skaler ve vektörel çarpımlarının büyüklüğünü bul. || $\vec A\cdot\vec B = 24\cos30° = 20.8$; $|\vec A\times\vec B| = 24\sin30° = 12$.
+
+=== kitap-test | Kitap testi (Bölüm 1) | 15
+> Karaoğlu, Bölüm 1 sonundaki 20 test sorusu: her birinin cevabı ve kısa gerekçesi. Önce kendin işaretle, sonra cevaba bak.
+
+## Nasıl kullanılır
+
+Soruların numaraları kitaptakiyle aynıdır. Soru metinleri kısaltıldı; şekilli sorularda şekil yazıyla anlatıldı. Cevabı görmek için "Cevabı göster"e bas.
+
+@soru **1.** 0.003804 sayısında kaç anlamlı hane vardır? (a) 2 (b) 3 (c) 4 (d) 5 || **(c) 4.** Baştaki sıfırlar anlamlı değildir; 3, 8, 0, 4 anlamlıdır (aradaki sıfır anlamlıdır).
+@soru **2.** $1.2 + 0.222 = ?$ nasıl yazılmalı? (a) 1.2 (b) 1.42 (c) 1.4 (d) 1.422 || **(c) 1.4.** Toplamada en az ondalık basamaklı sayıya (1.2, bir basamak) göre yuvarlanır: 1.422 → 1.4.
+@soru **3.** Bir madeni liranın kütlesi $(8.2 \pm 0.1)$ g. İki liranın kütlesi? (a) 16.4 (b) $16.4 \pm 0.2$ (c) 16.6 (d) $16 \pm 0.1$ || **(b) $16.4 \pm 0.2$ g.** Toplamada mutlak hatalar toplanır: $0.1 + 0.1 = 0.2$.
+@soru **4.** Küpün kenarının ölçümünde bağıl hata %1. Hacmin bağıl hatası? (a) %1 (b) %2 (c) %3 (d) %4 || **(c) %3.** $V = a^3$: bağıl hata 3 ile çarpılır.
+@soru **5.** Kütle 8.888 g, hacim 2.0 cm³. Yoğunluk kaç g/cm³? (a) 4 (b) 4.4 (c) 4.44 (d) 4.444 || **(b) 4.4.** Bölmede en az anlamlı haneli sayı (2.0, iki hane) belirler: 4.444 → 4.4.
+@soru **6.** Hangisi vektörel nicelik değildir? (a) Hız (b) Kuvvet (c) Elektrik alan (d) Hacim || **(d) Hacim.** Hacmin yönü yoktur, skalerdir.
+@soru **7.** İki vektör birbirine dik ise hangisi kesin doğrudur? (a) şiddetleri aynı (b) skaler çarpımları sıfır (c) vektörel çarpımları sıfır (d) bileşenleri eşit || **(b).** $\vec A\cdot\vec B = AB\cos90° = 0$. Vektörel çarpım ise bu durumda en büyük değerdedir.
+@soru **8.** Diyagram 1: $\vec a$ sol alt köşeden tepeye, $\vec c$ tepeden sağ köşeye, $\vec b$ sol alt köşeden sağ köşeye gidiyor. Hangisi doğru? (a) $\vec a = \vec b + \vec c$ (b) $\vec b = \vec a + \vec c$ (c) $\vec c = \vec a + \vec b$ (d) Hiçbiri || **(b).** $\vec a$ ile $\vec c$ uç uca eklenmiş; başlangıçtan sona giden $\vec b$ bileşkedir.
+@soru **9.** Diyagram 2: $\vec a$ sağ köşeden sol üst köşeye, $\vec c$ sağ köşeden alt köşeye, $\vec b$ alt köşeden sol üst köşeye gidiyor. Hangi fark doğru? (a) $\vec a = \vec b - \vec c$ (b) $\vec b = \vec a - \vec c$ (c) $\vec c = \vec a - \vec b$ (d) Hiçbiri || **(b).** Uç uca: $\vec c + \vec b = \vec a$, dolayısıyla $\vec b = \vec a - \vec c$.
+@soru **10.** Diyagram 3: $\vec a$, $\vec b$, $\vec c$ kapalı bir üçgen oluşturuyor (her vektörün ucu bir sonrakinin kuyruğunda). Hangisi doğru? (a) $\vec c = \vec a + \vec b$ (b) $\vec a - \vec b = \vec c$ (c) $\vec a + \vec b + \vec c = 0$ (d) $\vec b = \vec a + \vec c$ || **(c).** Kapalı üçgende başlangıç ve bitiş noktası aynıdır; toplam sıfırdır.
+@soru **11.** İki vektörün vektörel çarpımı sıfırsa? (a) paraleldir (b) diktir (c) şiddetleri eşittir || **(a) Paraleldir** (ya da zıt paralel): $\sin0° = \sin180° = 0$.
+@soru **12.** $\vec A\cdot\vec A$ neye eşittir? (a) sıfır (b) şiddetine (c) şiddetinin karesine || **(c).** $\vec A\cdot\vec A = A^2\cos0° = A^2$.
+@soru **13.** Hangisi doğrudur? (a) $\vec A\cdot\vec B = \vec B\cdot\vec A$ (b) $\vec A\times\vec B = -\vec B\times\vec A$ (c) $\vec A\times\vec A = 0$ (d) Hepsi || **(d) Hepsi.** Skaler çarpım değişmelidir, vektörel çarpım sıra değişince işaret değiştirir, bir vektörün kendisiyle vektörel çarpımı sıfırdır.
+@soru **14.** $a = 5$, $b = 3$ birim. $|\vec a + \vec b|$ hangisi olamaz? (a) 1 (b) 3 (c) 5 (d) 7 || **(a) 1.** Bileşke $5 - 3 = 2$ ile $5 + 3 = 8$ arasında olmalıdır.
+@soru **15.** Hangisi doğrudur? (a) Boyları farklı iki vektörün toplamı sıfır olabilir (b) Vektörün boyu dik bileşenlerinden büyüktür (c) $\hat\imath + \hat\jmath$ birim vektördür (d) $\vec a = \vec b + \vec c$ ise $a > b$ ve $a > c$ || **(b).** $A = \sqrt{A_x^2 + A_y^2}$ her bileşenden büyüktür (vektör bir eksen üzerindeyse eşittir). (a) yanlış: toplamın sıfır olması için boylar eşit olmalı. (c) yanlış: boyu $\sqrt2$. (d) yanlış: bileşke bileşenlerden küçük olabilir.
+@soru **16.** Hangi işlem kurallara uygun değildir? (a) $\vec A\cdot(\vec B\times\vec C)$ (b) $\vec A\times(\vec B + \vec C)$ (c) $\vec A\times(\vec B\cdot\vec C)$ (d) $\vec A\times(\vec B\times\vec C)$ || **(c).** $\vec B\cdot\vec C$ bir sayıdır; bir vektörle sayının vektörel çarpımı tanımsızdır.
+@soru **17.** Hangisi yanlıştır? (a) $\vec A\cdot(\vec B + \vec C) = \vec A\cdot\vec B + \vec A\cdot\vec C$ (b) $\vec A\times(\vec B + \vec C) = \vec A\times\vec B + \vec A\times\vec C$ (c) $\vec A\cdot(\vec A\times\vec B) = 0$ (d) $\vec A\cdot(\vec B\times\vec B) = B^2\vec A$ || **(d).** $\vec B\times\vec B = 0$ olduğundan sonuç sıfırdır; ayrıca skaler çarpımın sonucu vektör olamaz. (c) doğrudur: $\vec A\times\vec B$, $\vec A$'ya diktir.
+@soru **18.** Üç vektörün toplamı sıfırsa? (a) üçü aynı düzlemdedir (b) birbirine diktir (c) eşit boydadır (d) toplamları sıfır olamaz || **(a).** Uç uca eklenince kapalı bir üçgen oluştururlar; üçgen bir düzlemdedir.
+@soru **19.** İki vektörün skaler çarpımı negatifse? (a) eşit ve zıt yönlüdür (b) aralarındaki açı geniş açıdır (c) diktir || **(b).** $\cos\theta < 0$ ancak $90° < \theta \le 180°$ için olur.
+@soru **20.** $\vec a\cdot\vec b = \vec a\cdot\vec c$ ise? (a) $\vec b = \vec c$ (b) aynı yönlüdür (c) diktir (d) $\vec b$ ile $\vec c$'nin $\vec a$ yönündeki izdüşümleri eşittir || **(d).** $a(b\cos\theta_b) = a(c\cos\theta_c)$; eşit olan, $\vec a$ doğrultusundaki izdüşümlerdir.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 1) çözümleri | 35
+> Karaoğlu, Bölüm 1 sonundaki 20 problemin adım adım çözümü. Kitaptaki cevap köşeli parantezde; cevapta hata olan yerler belirtildi.
+
+## 1.1 Boyutlar ve birimler
+
+@ornek Problem 1.1 · Yakıt tüketimi
+60.0 mil/galonu km/litreye çevir (1 mil = 1.609 km, 1 galon = 3.788 L). [Kitap: 25.5 km/L]
+@cozum
+$$ 60.0\,\frac{\text{mil}}{\text{galon}} \times \frac{1.609\ \text{km}}{1\ \text{mil}} \times \frac{1\ \text{galon}}{3.788\ \text{L}} = 25.5\ \text{km/L} $$
+@son
+
+@ornek Problem 1.2 · Işık-yılı
+Işık-yılı, ışığın ($c = 2.998\times10^8$ m/s) bir yılda aldığı yol; 1 AB = $1.50\times10^8$ km. (a) 1 ışık-yılı kaç m? (b) Kaç AB? [Kitap: $9.46\times10^{15}$ m; $6.31\times10^4$ AB]
+@cozum
+(a) 1 yıl $= 365.25 \times 24 \times 3600 = 3.156\times10^7$ s.
+$$ 1\ \text{ışık-yılı} = (2.998\times10^8)(3.156\times10^7) = 9.46\times10^{15}\ \text{m} $$
+(b) 1 AB $= 1.50\times10^{11}$ m:
+$$ \frac{9.46\times10^{15}}{1.50\times10^{11}} = 6.31\times10^4\ \text{AB} $$
+@son
+
+@ornek Problem 1.3 · Boya kalınlığı
+1.0 L boya 6.0 m² duvarı kaplıyor. Boya kalınlığı? [Kitap: 0.17 mm]
+@cozum
+Hacim = alan × kalınlık. $1.0\ \text{L} = 1.0\times10^{-3}$ m³:
+$$ d = \frac{1.0\times10^{-3}\ \text{m}^3}{6.0\ \text{m}^2} = 1.7\times10^{-4}\ \text{m} = 0.17\ \text{mm} $$
+@son
+
+@ornek Problem 1.4 · Ön ekler
+$3\times10^{-9}$ m, $8\times10^{13}$ bayt, $5\times10^{-6}$ s'yi ön eklerle yaz. [Kitap: 3 nm, 80 terabayt, 5 μs]
+@cozum
+$10^{-9}$ = nano: **3 nm**. $8\times10^{13} = 80\times10^{12}$, $10^{12}$ = tera: **80 terabayt**. $10^{-6}$ = mikro: **5 μs** (kitapta "5 μm" diye basılmış; birim saniye olmalı).
+@son
+
+## 1.2 Hata payı ve anlamlı hane sayısı
+
+@ornek Problem 1.5 · Kürenin yüzölçümü ve hacmi
+Yarıçap $r = (6.5 \pm 0.2)$ cm. $A = 4\pi r^2$ ve $V = \tfrac43\pi r^3$'ü hata payıyla bul. [Kitap: $(531 \pm 30)$ cm², $(1150 \pm 100)$ cm³]
+@cozum
+Yarıçapın bağıl hatası $0.2/6.5 = 0.031$.
+$$ A = 4\pi(6.5)^2 = 531\ \text{cm}^2, \qquad \frac{\Delta A}{A} = 2(0.031) = 0.062 \Rightarrow \Delta A = 33 \approx 30\ \text{cm}^2 $$
+$$ V = \tfrac43\pi(6.5)^3 = 1150\ \text{cm}^3, \qquad \frac{\Delta V}{V} = 3(0.031) = 0.092 \Rightarrow \Delta V = 106 \approx 100\ \text{cm}^3 $$
+@son
+
+@ornek Problem 1.6 · Saatin hatası
+Bir saat yılda 8 s hata yapıyor. (a) Bağıl hata? (b) 90 dakikalık maçta hata? [Kitap: $3\times10^{-7}$; 0.001 s]
+@cozum
+(a) 1 yıl $= 3.15\times10^7$ s: $\dfrac{8}{3.15\times10^7} = 2.5\times10^{-7} \approx 3\times10^{-7}$.
+
+(b) 90 dk = 5400 s: $5400 \times 2.5\times10^{-7} = 1.4\times10^{-3}\ \text{s} \approx 0.001$ s.
+@son
+
+@ornek Problem 1.7 · Levhanın alanı
+Boy milimetrik cetvelle 18 mm (hata ±1 mm), en mikrometreyle 3.5 mm (hata ±0.1 mm). (a) Bağıl hatalar? (b) Alanı hata payıyla yaz. [Kitap: 0.05, 0.03; $(63 \pm 5)$ mm²]
+@cozum
+(a) Boy: $1/18 = 0.056 \approx 0.05$. En: $0.1/3.5 = 0.029 \approx 0.03$. (Her aletin hatası, okuyabildiği en küçük bölme kadar alınır.)
+
+(b) $A = 18 \times 3.5 = 63$ mm². Çarpımda bağıl hatalar toplanır: $0.056 + 0.029 = 0.085$, $\Delta A = 0.085 \times 63 = 5.4 \approx 5$ mm². Sonuç $(63 \pm 5)$ mm².
+@son
+
+@ornek Problem 1.8 · Futbol sahası
+En 64–75 m, boy 100–110 m arasında olmalı. (a) Bağıl hatalar? (b) Alanı hata payıyla hesapla. [Kitap: %8, %5; $7280 \pm 950$ m²]
+@cozum
+Aralığın ortası değer, yarı genişliği hata payıdır.
+
+(a) En: $69.5 \pm 5.5$ m, bağıl hata $5.5/69.5 = 0.079 \approx$ %8. Boy: $105 \pm 5$ m, $5/105 = 0.048 \approx$ %5.
+
+(b) $A = 69.5 \times 105 = 7300$ m², bağıl hata $0.079 + 0.048 = 0.127$, $\Delta A = 930$ m². Sonuç yaklaşık $(7300 \pm 900)$ m²; kitap yuvarlamayla $7280 \pm 950$ m² veriyor.
+@son
+
+## 1.3 Vektörler
+
+@ornek Problem 1.9 · Grafikle toplama
+Milimetrik kâğıttaki vektörler (şekilden okunan yaklaşık bileşenler): $\vec a = (2;\,1)$, $\vec b = (-2;\,6)$, $\vec c \approx (3;\,-2)$. $\vec a + \vec b$, $\vec b + \vec c$, $\vec a + \vec c$'yi üçgen kuralıyla bul.
+@cozum
+Üçgen kuralı: ikinci vektörün kuyruğunu birincinin ucuna koy, başlangıçtan son uca çiz. Bileşenlerle kontrol:
+- $\vec a + \vec b = (0;\,7)$, yani $7\hat\jmath$: tam $+y$ yönünde, 7 birim.
+- $\vec b + \vec c = (1;\,4)$: boyu $\sqrt{17} = 4.1$.
+- $\vec a + \vec c = (5;\,-1)$: boyu $\sqrt{26} = 5.1$.
+
+Sınavda çizim istenirse ölçekli çizip bileşkenin boyunu cetvelle, açısını açıölçerle ölç; bileşenlerle bulduğun sonuçla karşılaştır.
+@son
+
+@ornek Problem 1.10 · Bileşenler
+(a) 33 m/s, 60°; (b) 128 m/s, 150°; (c) 22 m/s, −145° (açılar $+x$'ten). Bileşenleri bul. [Kitap: (a) 27, 29 (b) −111, 64 (c) −19, −13]
+@cozum
+$v_x = v\cos\theta$, $v_y = v\sin\theta$:
+- (a) $33\cos60° = 16.5 \approx 17$, $33\sin60° = 28.6 \approx 29$ m/s. **Kitapta 27 yazıyor; doğrusu 17'dir** (kontrol: $\sqrt{17^2 + 29^2} = 33.6$).
+- (b) $128\cos150° = -111$, $128\sin150° = 64$ m/s.
+- (c) $22\cos(-145°) = -18.0$, $22\sin(-145°) = -12.6$ m/s (kitap $-19$, $-13$ diye yuvarlamış).
+@son
+
+@ornek Problem 1.11 · Şekildeki üç vektör
+$\vec A$: 60 birim, $+x$'ten 30° yukarı. $\vec B$: 40 birim, $-x$'ten 53° yukarı (2. bölge). $\vec C$: 30 birim, $-y$ yönünde. Bileşenleri bul. [Kitap: $A_x = 52$, $A_y = 30$, $B_x = -24$, $B_y = 32$, $C_x = 0$, $C_y = -30$]
+@cozum
+$$ A_x = 60\cos30° = 52, \quad A_y = 60\sin30° = 30 $$
+$$ B_x = -40\cos53° = -24, \quad B_y = 40\sin53° = 32 \qquad (\cos53° = 0.6,\ \sin53° = 0.8) $$
+$$ C_x = 0, \quad C_y = -30 $$
+@son
+
+@ornek Problem 1.12 · Bileşenden boy ve yön
+$\vec a = (5;\,12)$, $\vec b = (-4;\,-3)$, $\vec c = (-3;\,1)$. Boy ve $x$ ekseniyle açı? [Kitap: 13, 67°; 5, −143°; $\sqrt{10}$, 162°]
+@cozum
+- $a = \sqrt{25 + 144} = 13$, $\theta = \tan^{-1}(12/5) = 67°$.
+- $b = 5$. $\tan^{-1}(3/4) = 37°$, ama vektör 3. bölgede: $\theta = -180° + 37° = -143°$ (ya da 217°).
+- $c = \sqrt{10} = 3.16$. $\tan^{-1}(1/-3) = -18°$; 2. bölgede: $\theta = 180° - 18° = 162°$.
+@son
+
+@ornek Problem 1.13 · İki vektörün birleşimi
+$\vec A$: 40 birim, $+x$'ten 53° yukarı. $\vec B$: 20 birim, $-x$'ten 30° aşağı (3. bölge). (a) Birim vektörlerle yaz. (b) $\vec C = 2\vec A - 3\vec B$. (c) $\vec C$'nin şiddeti ve yönü? [Kitap: $\vec A = 24\hat\imath + 32\hat\jmath$, $\vec B = -17\hat\imath - 10\hat\jmath$, $\vec C = 99\hat\imath + 94\hat\jmath$, $C = 137$, 44°]
+@cozum
+(a) $\vec A = 40\cos53°\,\hat\imath + 40\sin53°\,\hat\jmath = 24\hat\imath + 32\hat\jmath$. $\vec B = -20\cos30°\,\hat\imath - 20\sin30°\,\hat\jmath = -17.3\hat\imath - 10\hat\jmath$.
+
+(b) $\vec C = (48 + 51.9)\hat\imath + (64 + 30)\hat\jmath = 99.9\hat\imath + 94\hat\jmath$ (kitap $B_x$'i 17'ye yuvarladığı için 99).
+
+(c) $C = \sqrt{99.9^2 + 94^2} = 137$, $\theta = \tan^{-1}(94/99.9) = 43° \approx 44°$.
+@son
+
+@ornek Problem 1.14 · Üç boyutlu vektörler
+$\vec F = -2\hat\imath + 3\hat\jmath + 6\hat k$, $\vec G = 4\hat\imath - 7\hat\jmath - 4\hat k$. (a) Boylar? (b) $\vec F - \vec G$? [Kitap: 7 ve 9; $-6\hat\imath + 10\hat\jmath + 10\hat k$]
+@cozum
+$F = \sqrt{4 + 9 + 36} = 7$, $G = \sqrt{16 + 49 + 16} = 9$. $\vec F - \vec G = (-2-4)\hat\imath + (3+7)\hat\jmath + (6+4)\hat k = -6\hat\imath + 10\hat\jmath + 10\hat k$.
+@son
+
+@ornek Problem 1.15 · Skaler çarpım ve açı
+$\vec A = 2\hat\imath - 2\hat\jmath + \hat k$, $\vec B = 6\hat\imath + 2\hat\jmath - 3\hat k$. Şiddetler, skaler çarpım, açı? [Kitap: 3 ve 7; 5; 76°]
+@cozum
+$A = \sqrt{4+4+1} = 3$, $B = \sqrt{36+4+9} = 7$. $\vec A\cdot\vec B = 12 - 4 - 3 = 5$.
+$$ \cos\theta = \frac{5}{3 \times 7} = 0.238 \ \Rightarrow\ \theta = 76° $$
+@son
+
+@ornek Problem 1.16
+$\vec a = 2\hat\imath - 5\hat k$, $\vec b = 3\hat\jmath - 4\hat k$, $\vec c = 5\hat\imath + 2\hat\jmath$. $\vec a\cdot(\vec b - \vec c)$? [Kitap: 10]
+@cozum
+$\vec b - \vec c = -5\hat\imath + \hat\jmath - 4\hat k$. $\vec a\cdot(\vec b - \vec c) = 2(-5) + 0(1) + (-5)(-4) = -10 + 20 = 10$.
+@son
+
+@ornek Problem 1.17 · Dik vektör
+$\vec a = 3\hat\imath - 5\hat\jmath$'ye dik, $b_x = 4$ olan $\vec b$? [Kitap: $4\hat\imath + 2.4\hat\jmath$]
+@cozum
+$\vec a\cdot\vec b = 3(4) - 5b_y = 0 \Rightarrow b_y = 2.4$. $\vec b = 4\hat\imath + 2.4\hat\jmath$.
+@son
+
+@ornek Problem 1.18 · Küp üzerindeki vektörler
+Eksenler: $x$ okura doğru, $y$ sağa, $z$ yukarı. Şekilden okunan yönler: $\vec a = -\hat\imath$ (üst sol kenar, geriye), $\vec b = +\hat\jmath$, $\vec c = -\hat\jmath$, $\vec d = -\hat\imath$, $\vec e = +\hat k$, $\vec f = +\hat\jmath$, $\vec g = +\hat k$, $\vec h = -\hat\imath$. $\vec a\times\vec b$, $\vec c\times\vec d$, $\vec e\times\vec f$, $\vec g\times\vec h$'nin yönleri?
+@cozum
+Döngü kuralı $\hat\imath\times\hat\jmath = \hat k$, $\hat\jmath\times\hat k = \hat\imath$, $\hat k\times\hat\imath = \hat\jmath$:
+- $\vec a\times\vec b = (-\hat\imath)\times\hat\jmath = -\hat k$: **aşağı**.
+- $\vec c\times\vec d = (-\hat\jmath)\times(-\hat\imath) = \hat\jmath\times\hat\imath = -\hat k$: **aşağı**.
+- $\vec e\times\vec f = \hat k\times\hat\jmath = -\hat\imath$: **geriye** (okurdan uzağa).
+- $\vec g\times\vec h = \hat k\times(-\hat\imath) = -\hat\jmath$: **sola**.
+
+Şekildeki okların yönünü kitaptan kontrol et; bir vektör ters okunursa sonucun yönü de ters döner.
+@son
+
+@ornek Problem 1.19 · Vektörel çarpımdan açı
+$A = 1.2$, $B = 5$, $\vec A\times\vec B = 3\hat\imath - 4\hat\jmath$. Aradaki açı? [Kitap: 53°]
+@cozum
+$|\vec A\times\vec B| = \sqrt{9 + 16} = 5 = AB\sin\theta$:
+$$ \sin\theta = \frac{5}{1.2 \times 5} = 0.833 \ \Rightarrow\ \theta = 56° $$
+**Kitaptaki 53° cevabı $A = 1.25$ için çıkar** ($\sin\theta = 0.8$). Verilen $A = 1.2$ ile doğru sonuç 56°'dir (ya da 124°).
+@son
+
+@ornek Problem 1.20 · Vektörel çarpım ve açı
+$\vec A = 2\hat\imath + 2\hat\jmath - \hat k$, $\vec B = 4\hat\imath + 4\hat\jmath + 7\hat k$. (a) Şiddetler (b) $\vec C = \vec A\times\vec B$ (c) $C$ (d) açı. [Kitap: 3, 9; $(18;\,-18;\,0)$; $18\sqrt2$; 71°]
+@cozum
+(a) $A = \sqrt{4+4+1} = 3$, $B = \sqrt{16+16+49} = 9$.
+
+(b)
+$$ C_x = A_yB_z - A_zB_y = 2(7) - (-1)(4) = 18, \quad C_y = A_zB_x - A_xB_z = (-1)(4) - 2(7) = -18, \quad C_z = A_xB_y - A_yB_x = 8 - 8 = 0 $$
+(c) $C = \sqrt{18^2 + 18^2} = 18\sqrt2 = 25.5$.
+
+(d) $\vec A\cdot\vec B = 8 + 8 - 7 = 9$, $\cos\theta = 9/27 = 1/3 \Rightarrow \theta = 70.5° \approx 71°$. (Kontrol: $\sin\theta = 25.5/27 = 0.943$ ✓.)
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 20
+> Ünite 1'in bütün formülleri tek tabloda ve sınavda çıkabilecek tipte çözümlü sorular.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| Bileşenler | $A_x = A\cos\theta,\ A_y = A\sin\theta$ |
+| Büyüklük ve yön | $A = \sqrt{A_x^2 + A_y^2},\ \tan\theta = A_y/A_x$ |
+| Birim vektör gösterimi | $\vec A = A_x\hat\imath + A_y\hat\jmath + A_z\hat k$ |
+| Skaler çarpım | $\vec A\cdot\vec B = AB\cos\theta = A_xB_x + A_yB_y + A_zB_z$ |
+| Vektörel çarpım büyüklüğü | $|\vec A\times\vec B| = AB\sin\theta$ |
+| Birim vektörlerin çarpımı | $\hat\imath\times\hat\jmath = \hat k,\ \hat\jmath\times\hat k = \hat\imath,\ \hat k\times\hat\imath = \hat\jmath$ |
+| Boyutlar | $[v] = \mathrm{L/T},\ [a] = \mathrm{L/T^2},\ [F] = \mathrm{ML/T^2},\ [E] = \mathrm{ML^2/T^2}$ |
+
+## Sık yapılan hatalar
+
+- Sonucu birimsiz yazmak ya da yanlış birimle yazmak.
+- $\tan^{-1}$ ile açı bulurken vektörün hangi bölgede olduğuna bakmamak.
+- Vektörlerin büyüklüklerini doğrudan toplamak: $|\vec A + \vec B| \ne A + B$ (aynı yönde olmadıkça).
+- $\vec A\times\vec B$ ile $\vec B\times\vec A$'yı aynı sanmak.
+- Alan ve hacim dönüşümünde çarpanın karesini/küpünü almayı unutmak.
+
+## Sınav tipi sorular
+
+@ornek Üç vektörün bileşkesi
+$\vec A$: 10 birim, $+x$ yönünde. $\vec B$: 8 birim, $+x$ ekseninden 120°. $\vec C$: 6 birim, $-y$ yönünde. $\vec R = \vec A + \vec B + \vec C$'nin büyüklüğünü ve yönünü bul.
+@cozum
+Bileşenleri tabloda topla:
+
+| | $x$ bileşeni | $y$ bileşeni |
+|---|---|---|
+| $\vec A$ | 10 | 0 |
+| $\vec B$ | $8\cos120° = -4.00$ | $8\sin120° = 6.93$ |
+| $\vec C$ | 0 | $-6$ |
+| $\vec R$ | 6.00 | 0.93 |
+
+$$ R = \sqrt{6.00^2 + 0.93^2} = 6.07, \qquad \theta = \tan^{-1}\frac{0.93}{6.00} = 8.8° $$
+Bileşke 6.07 birim, $+x$ ekseninden 8.8° yukarıda.
+@son
+
+@ornek Paralelkenarın alanı
+Köşeleri orijin, $\vec A = 3\hat\imath + \hat\jmath$, $\vec B = \hat\imath + 2\hat\jmath$ ve $\vec A + \vec B$ olan paralelkenarın alanını bul.
+@cozum
+Alan, vektörel çarpımın büyüklüğüdür:
+$$ \vec A\times\vec B = (3\cdot2 - 1\cdot1)\,\hat k = 5\,\hat k \ \Rightarrow\ \text{Alan} = 5 \text{ birim}^2 $$
+@son
+
+@ornek Boyut analizi
+Bir cisme etki eden sürüklenme kuvveti $F = k\,\rho\, v^2 A$ biçiminde yazılıyor ($\rho$: yoğunluk, kg/m³; $v$: hız; $A$: alan). $k$'nın boyutunu bul.
+@cozum
+$$ [\rho v^2 A] = \frac{\mathrm{M}}{\mathrm{L^3}}\cdot\frac{\mathrm{L^2}}{\mathrm{T^2}}\cdot\mathrm{L^2} = \frac{\mathrm{ML}}{\mathrm{T^2}} = [F] $$
+Sağ taraf zaten kuvvet boyutunda; demek ki $k$ **boyutsuzdur**.
+@son
+
+@ornek Dik vektör bulma
+$\vec A = 4\hat\imath - 2\hat\jmath$ vektörüne dik ve $y$ bileşeni 6 olan $\vec B$ vektörünü bul.
+@cozum
+$\vec B = B_x\hat\imath + 6\hat\jmath$. Diklik koşulu:
+$$ \vec A\cdot\vec B = 4B_x - 2\cdot6 = 0 \ \Rightarrow\ B_x = 3 $$
+$\vec B = 3\hat\imath + 6\hat\jmath$.
+@son
+
+@soru Kuzeye 300 m, sonra batıya 400 m yürüyen birinin yer değiştirmesi nedir? || $\sqrt{300^2 + 400^2} = 500$ m. Yön: $\tan^{-1}(300/400) = 36.9°$, yani batının 36.9° kuzeyi.
+@soru $\vec A = \hat\imath + 2\hat\jmath + 3\hat k$ ve $\vec B = 4\hat\imath - 5\hat\jmath + 2\hat k$ dik midir? || $\vec A\cdot\vec B = 4 - 10 + 6 = 0$. Evet, diktirler.
+@soru Bir öğrenci $v = \sqrt{2gh}$ yerine $v = 2gh$ yazıyor. Boyut analizi hatayı yakalar mı? || Evet. $[2gh] = (\mathrm{L/T^2})\mathrm{L} = \mathrm{L^2/T^2}$, hız boyutu değil (hızın karesinin boyutu). Karekök alınınca $\mathrm{L/T}$ olur.

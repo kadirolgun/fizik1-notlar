@@ -1,0 +1,529 @@
+@unite Katı cisimlerin dönme hareketi
+@ozet Karaoğlu, Bölüm 7 · Açısal kinematik, eylemsizlik momenti, tork ve Στ = Iα, dönme enerjisi, kaymadan yuvarlanma, açısal momentum ve korunumu.
+
+=== acisal-kinematik | Açısal konum, hız ve ivme | 16
+> Dönmeyi anlatan büyüklükler, sabit açısal ivmeli dönme ve açısal–doğrusal büyüklüklerin ilişkisi.
+
+## Katı cisim ve dönme
+
+**Katı cisim**, parçacıkları arasındaki uzaklıklar değişmeyen (şekli bozulmayan) cisimdir. Sabit bir eksen etrafında dönen katı cismin her noktası, eksen etrafında bir çember çizer ve **hepsi aynı açıyı aynı sürede tarar**. Bu yüzden dönme, tek bir açıyla anlatılabilir.
+
+## Açısal konum, hız ve ivme
+
+**Açısal konum** $\theta$, cisim üzerindeki bir referans çizgisinin sabit bir doğrultuyla yaptığı açıdır. Fizikte açılar **radyan** cinsinden ölçülür: $r$ yarıçaplı çemberde $s$ uzunluğundaki yayı gören açı
+
+$$ \theta = \frac{s}{r} \quad (\text{rad}), \qquad 360° = 2\pi\ \text{rad}, \quad 1\ \text{rad} = 57.3° $$
+
+Açısal büyüklükler doğrusal hareketteki karşılıklarıyla aynı şekilde tanımlanır:
+
+$$ \omega = \frac{d\theta}{dt}\ (\text{rad/s}), \qquad \alpha = \frac{d\omega}{dt}\ (\text{rad/s}^2) $$
+
+Sağ elin parmakları dönme yönünde kıvrılınca başparmak $\vec\omega$'nın yönünü gösterir; saat yönünün tersi dönme genellikle pozitif alınır. Devir sayısı da sık kullanılır: $1\ \text{dev/dk} = 2\pi/60$ rad/s.
+
+## Sabit açısal ivmeyle dönme
+
+Doğrusal hareketin dört denklemi, $x \to \theta$, $v \to \omega$, $a \to \alpha$ yazılarak aynen geçerlidir:
+
+| Doğrusal | Açısal |
+|---|---|
+| $v = v_i + at$ | $\omega = \omega_i + \alpha t$ |
+| $x = x_i + v_it + \tfrac12 at^2$ | $\theta = \theta_i + \omega_it + \tfrac12\alpha t^2$ |
+| $v^2 = v_i^2 + 2a\Delta x$ | $\omega^2 = \omega_i^2 + 2\alpha\Delta\theta$ |
+| $\Delta x = \tfrac12(v_i + v)t$ | $\Delta\theta = \tfrac12(\omega_i + \omega)t$ |
+
+@ornek Yavaşlayan vantilatör
+1200 dev/dk ile dönen bir vantilatör kapatılıyor ve düzgün yavaşlayarak 30 s'de duruyor. Açısal ivmesi nedir? Durana kadar kaç tur atar?
+@cozum
+$\omega_i = 1200(2\pi/60) = 125.7$ rad/s.
+$$ \alpha = \frac{0 - 125.7}{30} = -4.19\ \text{rad/s}^2 $$
+$$ \Delta\theta = \tfrac12(125.7 + 0)(30) = 1885\ \text{rad} = \frac{1885}{2\pi} = 300\ \text{tur} $$
+@son
+
+## Açısal ve doğrusal büyüklükler
+
+Eksenden $r$ uzaklıktaki bir noktanın doğrusal büyüklükleri açısal büyüklüklerden çıkar:
+
+$$ s = r\theta, \qquad v = r\omega, \qquad a_t = r\alpha, \qquad a_r = \frac{v^2}{r} = r\omega^2 $$
+
+@cizim acisal-dogrusal | Eksenden $r$ uzaklıktaki bir nokta $\theta$ açısı kadar dönünce $s = r\theta$ yayını alır. Hızı teğet ve $r\omega$; teğetsel ivmesi $r\alpha$, merkezcil ivmesi $r\omega^2$.
+
+Bütün noktaların açısal hızı aynıdır ama **doğrusal hızı eksenden uzaklıkla artar**: dönen bir platformun kenarındaki çocuk, merkeze yakın olandan daha hızlı gider.
+
+@dikkat
+Bu bağıntılar yalnızca açı **radyan** cinsindeyken geçerlidir. Dev/dk ya da derece ile verilmiş değerleri önce rad/s'ye, radyana çevir.
+@son
+
+@soru Saatin yelkovanının açısal hızı nedir? || 1 saatte bir tur: $\omega = 2\pi/3600 = 1.75\times10^{-3}$ rad/s.
+@soru Bir tekerlek durgun hâlden 2 rad/s² ile hızlanıyor. 5 s sonra açısal hızı ve dönme açısı nedir? || $\omega = 10$ rad/s; $\theta = \tfrac12(2)(25) = 25$ rad (yaklaşık 4 tur).
+@soru 0.30 m yarıçaplı bir tekerlek 20 rad/s ile dönüyor. Kenardaki bir noktanın sürati ve merkezcil ivmesi nedir? || $v = 0.30(20) = 6.0$ m/s; $a_r = 0.30(400) = 120$ m/s².
+
+=== eylemsizlik-momenti | Dönme kinetik enerjisi ve eylemsizlik momenti | 18
+> Dönen cismin enerjisi, eylemsizlik momentinin anlamı, yaygın cisimlerin I değerleri ve paralel eksen teoremi.
+
+## Dönme kinetik enerjisi
+
+Dönen bir cismin her parçacığı $v_i = r_i\omega$ ile hareket eder. Kinetik enerjilerin toplamı:
+
+$$ K_R = \sum\tfrac12 m_i r_i^2\omega^2 = \tfrac12\left(\sum m_i r_i^2\right)\omega^2 = \tfrac12 I\omega^2 $$
+
+## Eylemsizlik momenti
+
+$$ I = \sum m_i r_i^2 \qquad \text{ya da sürekli cisim için} \qquad I = \int r^2\,dm $$
+
+**Eylemsizlik momenti**, dönmedeki eylemsizliğin ölçüsüdür; doğrusal hareketteki kütlenin karşılığıdır. Birimi kg·m²'dir. Kütleden farklı olarak $I$ yalnızca kütleye değil, **kütlenin eksene göre nasıl dağıldığına** da bağlıdır: kütle eksenden uzaktaysa $I$ büyüktür. Aynı cisim farklı eksenler etrafında farklı $I$ değerlerine sahiptir.
+
+| Cisim (kütle $M$) | Eksen | $I$ |
+|---|---|---|
+| İnce halka, yarıçap $R$ | merkezden, düzleme dik | $MR^2$ |
+| Dolu disk ya da silindir | merkezden, simetri ekseni | $\tfrac12 MR^2$ |
+| Dolu küre | merkezden | $\tfrac25 MR^2$ |
+| İnce küresel kabuk | merkezden | $\tfrac23 MR^2$ |
+| İnce çubuk, uzunluk $L$ | ortasından, çubuğa dik | $\tfrac{1}{12}ML^2$ |
+| İnce çubuk, uzunluk $L$ | ucundan, çubuğa dik | $\tfrac13 ML^2$ |
+
+## Paralel eksen teoremi
+
+Kütle merkezinden geçen eksene göre eylemsizlik momenti $I_{KM}$ biliniyorsa, ona paralel ve $d$ uzaklıktaki bir eksene göre:
+
+$$ I = I_{KM} + M d^2 $$
+
+Kontrol: çubuğun ucu, ortasından $L/2$ uzaktadır: $\tfrac{1}{12}ML^2 + M(L/2)^2 = \tfrac13 ML^2$. ✓ Kütle merkezinden geçen eksen, paralel eksenler arasında **en küçük** eylemsizlik momentini verir.
+
+@ornek Noktasal kütleler
+Kütlesi ihmal edilen 1.0 m uzunluğunda bir çubuğun iki ucunda 2.0 kg'lık birer küre var. Eylemsizlik momentini (a) çubuğun ortasından, (b) bir ucundan geçen dik eksene göre bul.
+@cozum
+(a) İki küre de eksenden 0.50 m uzakta: $I = 2(2.0)(0.50)^2 = 1.0$ kg·m².
+
+(b) Bir küre eksen üzerinde ($r = 0$), diğeri 1.0 m uzakta: $I = 2.0(1.0)^2 = 2.0$ kg·m².
+
+Paralel eksen teoremiyle kontrol: $1.0 + 4.0(0.50)^2 = 2.0$. ✓
+@son
+
+@ornek Volan
+Kütlesi 50 kg, yarıçapı 0.40 m olan dolu disk şeklindeki bir volan 300 rad/s ile dönüyor. Ne kadar enerji depolar?
+@cozum
+$$ I = \tfrac12(50)(0.40)^2 = 4.0\ \text{kg·m}^2, \qquad K = \tfrac12(4.0)(300)^2 = 1.8\times10^5\ \text{J} $$
+Bu, 1000 kg'lık bir otomobilin 19 m/s'deki kinetik enerjisine denktir.
+@son
+
+@soru Aynı kütle ve yarıçaplı bir halka ile bir diskten hangisini döndürmek daha zordur? || Halka. Bütün kütlesi eksenden $R$ uzakta: $I = MR^2$, diskin iki katı.
+@soru 3 kg kütleli, 2 m uzunluğundaki çubuğun ucundan geçen dik eksene göre $I$ nedir? || $\tfrac13(3)(4) = 4$ kg·m².
+@soru Eylemsizlik momenti $I_{KM} = 0.5$ kg·m² olan 2 kg'lık bir cisim, KM'den 0.5 m uzaktaki paralel eksen etrafında döndürülüyor. $I$ nedir? || $0.5 + 2(0.25) = 1.0$ kg·m².
+
+=== tork | Tork ve dönme için Newton'un ikinci yasası | 18
+> Kuvvetin döndürme etkisi, moment kolu, Στ = Iα, makara problemleri ve dönmede iş ve güç.
+
+## Tork
+
+Bir kapıyı menteşeye yakın yerden itmek zordur, kolundan itmek kolaydır; kapıya paralel itmek ise hiç işe yaramaz. Kuvvetin döndürme etkisine **tork** (kuvvet momenti) denir:
+
+$$ \tau = r F\sin\phi = F d $$
+
+$r$, dönme ekseninden kuvvetin uygulandığı noktaya uzaklık; $\phi$, $\vec r$ ile $\vec F$ arasındaki açı. $d = r\sin\phi$ ise **moment koludur**: eksenden kuvvetin **etki çizgisine** dik uzaklık.
+
+@cizim tork | O noktası etrafında dönebilen çubuğun ucuna $\phi$ açısıyla uygulanan kuvvet. Döndürme etkisi, O'dan etki çizgisine olan dik uzaklık $d = r\sin\phi$ ile kuvvetin çarpımıdır.
+
+Vektör olarak tork bir vektörel çarpımdır (Ünite 1):
+
+$$ \vec\tau = \vec r\times\vec F $$
+
+Birimi N·m'dir (enerji birimiyle aynı ama tork için joule denmez). İşaret: saat yönünün tersine döndüren tork pozitif, saat yönünde döndüren negatif alınır. Etki çizgisi eksenden geçen kuvvetin torku sıfırdır.
+
+## Dönme için ikinci yasa
+
+Sabit bir eksen etrafında dönen katı cisim için:
+
+$$ \sum\tau = I\alpha $$
+
+Bu, $\sum F = ma$'nın dönmedeki karşılığıdır: tork kuvvetin, eylemsizlik momenti kütlenin, açısal ivme ivmenin yerini alır.
+
+| Öteleme | Dönme |
+|---|---|
+| $x$, $v$, $a$ | $\theta$, $\omega$, $\alpha$ |
+| kütle $m$ | eylemsizlik momenti $I$ |
+| kuvvet $F$ | tork $\tau$ |
+| $\sum F = ma$ | $\sum\tau = I\alpha$ |
+| $K = \tfrac12 mv^2$ | $K_R = \tfrac12 I\omega^2$ |
+| $W = \int F\,dx$ | $W = \int\tau\,d\theta$ |
+| $P = Fv$ | $P = \tau\omega$ |
+| $p = mv$ | $L = I\omega$ |
+
+## Kütleli makara
+
+Ünite 4'te makaraları kütlesiz saymıştık. Makaranın kütlesi varsa onu döndürmek için tork gerekir; bu yüzden **ipin iki yanındaki gerilmeler farklıdır**. İp kaymıyorsa makaranın kenarı ip ile aynı hızda gider: $a = R\alpha$.
+
+@ornek İpe asılı kütle ve disk makara
+Kütlesi $M = 2.0$ kg, yarıçapı $R = 0.30$ m olan dolu disk şeklindeki bir makaraya sarılı ipin ucunda $m = 1.0$ kg'lık bir kütle asılı. Kütle serbest bırakılıyor. İvmeyi, ipteki gerilmeyi ve makaranın açısal ivmesini bul.
+@cozum
+Asılı kütle (aşağı pozitif): $mg - T = ma$.
+
+Makara: $TR = I\alpha = \tfrac12 MR^2 \cdot \dfrac{a}{R} \Rightarrow T = \tfrac12 Ma$.
+
+Birleştirince:
+$$ a = \frac{mg}{m + M/2} = \frac{10}{1.0 + 1.0} = 5.0\ \text{m/s}^2 $$
+$$ T = \tfrac12(2.0)(5.0) = 5.0\ \text{N}, \qquad \alpha = \frac{a}{R} = 16.7\ \text{rad/s}^2 $$
+Makara kütlesiz olsaydı kütle serbest düşerdi ($a = g$). Makaranın eylemsizliği, sanki sisteme $M/2$ kadar kütle eklemiş gibi davranır.
+@son
+
+## Dönmede iş, güç ve enerji
+
+Tork bir $d\theta$ açısı boyunca $dW = \tau\,d\theta$ iş yapar; güç $P = \tau\omega$'dır. İş–enerji teoremi dönmede de geçerlidir: $W_{\text{net}} = \Delta(\tfrac12 I\omega^2)$. Mekanik enerjinin korunumu da dönme enerjisi eklenerek kullanılır.
+
+@ornek Düşen çubuk
+$L$ uzunluğunda, $M$ kütleli düzgün bir çubuk bir ucundan menteşeli; yatay konumdan serbest bırakılıyor. En alt (düşey) konumdaki açısal hızı ve ucunun sürati nedir?
+@cozum
+Kütle merkezi $L/2$ kadar alçalır; bu potansiyel enerji dönme enerjisine dönüşür. Uç etrafında $I = \tfrac13 ML^2$:
+$$ Mg\frac{L}{2} = \tfrac12\left(\tfrac13 ML^2\right)\omega^2 \ \Rightarrow\ \omega = \sqrt{\frac{3g}{L}} $$
+Ucun sürati $v = L\omega = \sqrt{3gL}$. Bu, $L$ yüksekliğinden serbest düşen bir cismin hızından ($\sqrt{2gL}$) büyüktür!
+@son
+
+@soru 30 cm'lik bir anahtarın ucuna, anahtara dik 40 N kuvvet uygulanıyor. Tork nedir? || $\tau = 0.30 \times 40 = 12$ N·m.
+@soru Aynı kuvvet anahtara 30° açıyla uygulanırsa tork nedir? || $\tau = 0.30(40)\sin30° = 6.0$ N·m.
+@soru $I = 2.0$ kg·m² olan bir tekerleğe 10 N·m'lik net tork uygulanıyor. Açısal ivmesi nedir? || $\alpha = 10/2.0 = 5.0$ rad/s².
+
+=== yuvarlanma | Yuvarlanma hareketi | 16
+> Kaymadan yuvarlanma koşulu, öteleme ve dönmenin birleşimi, eğik düzlemde yarış.
+
+## Kaymadan yuvarlanma
+
+Yerde kaymadan yuvarlanan bir tekerlek bir tur attığında, merkezi çevre uzunluğu $2\pi R$ kadar ilerler. Bu yüzden kütle merkezinin hızı ve ivmesi açısal büyüklüklere bağlıdır:
+
+$$ v_{KM} = R\omega, \qquad a_{KM} = R\alpha $$
+
+Yuvarlanma, **kütle merkezinin ötelemesi** ile **kütle merkezi etrafında dönmenin** birleşimidir. Her noktanın hızı bu iki hızın vektör toplamıdır.
+
+@cizim yuvarlanma-hiz | Kaymadan yuvarlanan tekerlekte kenar noktalarının hızları. Merkez $v_{KM}$ ile gider; en üst nokta $2v_{KM}$ ile en hızlıdır; yere değen nokta o anda **durgundur**. Her noktanın hızı, temas noktasından o noktaya çizilen çizgiye diktir.
+
+Temas noktası anlık olarak durduğu için ona etki eden statik sürtünme **iş yapmaz**; kaymadan yuvarlanmada mekanik enerji korunur.
+
+## Yuvarlanan cismin kinetik enerjisi
+
+$$ K = \tfrac12 M v_{KM}^2 + \tfrac12 I_{KM}\,\omega^2 $$
+
+$\omega = v_{KM}/R$ yazınca $K = \tfrac12\left(M + \dfrac{I_{KM}}{R^2}\right)v_{KM}^2$.
+
+## Eğik düzlemde yuvarlanma
+
+$h$ yüksekliğinden durgun hâlden kaymadan yuvarlanan bir cisim için enerji korunumu:
+
+$$ Mgh = \tfrac12\left(M + \frac{I_{KM}}{R^2}\right)v^2 \ \Rightarrow\ v = \sqrt{\frac{2gh}{1 + I_{KM}/MR^2}} $$
+
+İvme de aynı paydayla küçülür: $a = \dfrac{g\sin\theta}{1 + I_{KM}/MR^2}$.
+
+| Cisim | $I_{KM}/MR^2$ | $h = 1$ m'den sonra $v$ |
+|---|---|---|
+| Kayan blok (sürtünmesiz) | 0 | 4.47 m/s |
+| Dolu küre | 2/5 | 3.78 m/s |
+| Dolu silindir | 1/2 | 3.65 m/s |
+| Küresel kabuk | 2/3 | 3.46 m/s |
+| Halka | 1 | 3.16 m/s |
+
+Sonuç kütleye ve yarıçapa bağlı değildir, yalnızca **şekle** bağlıdır. Yarışı her zaman dolu küre kazanır, halka sona kalır: enerjisinin daha büyük kısmını dönmeye harcayan cisim daha yavaş ilerler.
+
+@ornek Yuvarlanan top
+Bir bovling topu (dolu küre) 2.0 m yükseklikteki bir rampadan kaymadan yuvarlanıyor. Rampanın dibindeki hızı nedir? Kinetik enerjisinin ne kadarı dönme enerjisidir?
+@cozum
+$$ v = \sqrt{\frac{2(10)(2.0)}{1 + 2/5}} = \sqrt{28.6} = 5.3\ \text{m/s} $$
+Dönme enerjisinin toplam kinetik enerjiye oranı:
+$$ \frac{\tfrac12\cdot\tfrac25 MR^2\omega^2}{\tfrac12(1 + \tfrac25)Mv^2} = \frac{2/5}{7/5} = \frac27 \approx \%29 $$
+@son
+
+@soru Kaymadan yuvarlanan bir tekerlekte hangi nokta en hızlı gider? || En üst nokta: $2v_{KM}$.
+@soru Aynı rampada aynı yükseklikten bırakılan dolu silindir ile halkadan hangisi önce iner? || Dolu silindir. $I/MR^2$ değeri daha küçük olduğu için ivmesi daha büyüktür.
+@soru Kaymadan yuvarlanan 2 kg'lık bir halkanın KM hızı 3 m/s. Toplam kinetik enerjisi nedir? || Halkada $I = MR^2$: $K = \tfrac12 Mv^2 + \tfrac12 Mv^2 = Mv^2 = 18$ J.
+
+=== acisal-momentum | Açısal momentum ve korunumu | 16
+> Parçacığın ve katı cismin açısal momentumu, tork ile ilişkisi ve korunumu: patenci, dönen platform.
+
+## Açısal momentum
+
+Bir parçacığın, bir O noktasına göre **açısal momentumu**:
+
+$$ \vec L = \vec r\times\vec p = m\,\vec r\times\vec v, \qquad L = mvr\sin\phi $$
+
+Sabit bir eksen etrafında dönen katı cisim için bütün parçacıkların açısal momentumları toplanınca:
+
+$$ L = I\omega $$
+
+Birimi kg·m²/s'dir. Doğrusal momentumla ikinci yasa arasındaki ilişkinin dönmedeki karşılığı:
+
+$$ \sum\vec\tau_{\text{dış}} = \frac{d\vec L}{dt} $$
+
+## Açısal momentumun korunumu
+
+@not Açısal momentumun korunumu
+Bir sisteme etki eden **net dış tork sıfırsa**, sistemin toplam açısal momentumu sabittir: $I_i\omega_i = I_s\omega_s$.
+@son
+
+Sistem şeklini değiştirip eylemsizlik momentini küçültürse daha hızlı döner. Patenci kollarını kendine çekince hızlanır, açınca yavaşlar. Dalgıçlar ve jimnastikçiler takla atarken bedenlerini toplayarak dönüşü hızlandırır. Çöken bir yıldız (nötron yıldızı) saniyede yüzlerce tur atacak kadar hızlanır.
+
+@ornek Patenci
+Bir patencinin kolları açıkken eylemsizlik momenti 3.5 kg·m², toplanmışken 1.0 kg·m². Kolları açıkken saniyede 1.0 tur atıyor. Kollarını topladığında kaç tur atar? Kinetik enerjisi ne olur?
+@cozum
+Buz sürtünmesiz sayılırsa dış tork yok:
+$$ 3.5(1.0) = 1.0\,f_s \ \Rightarrow\ f_s = 3.5\ \text{tur/s} $$
+Kinetik enerji $K = L^2/2I$; $L$ sabit, $I$ 3.5 kat azaldı: $K$ **3.5 katına çıkar**. Ek enerjiyi patencinin kaslarının kollarını içeri çekerken yaptığı iş sağlar. Açısal momentum korunur, kinetik enerji korunmaz.
+@son
+
+@ornek Dönen platform
+Kütlesi 100 kg, yarıçapı 2.0 m olan bir disk platform (dönme dolap) 2.0 rad/s ile dönüyor. Kenarında duran 60 kg'lık bir çocuk merkeze yürüyor. Platformun son açısal hızı nedir?
+@cozum
+Platform: $I_p = \tfrac12(100)(2.0)^2 = 200$ kg·m². Çocuk kenardayken $mR^2 = 60(4.0) = 240$ kg·m², merkezdeyken 0.
+$$ (200 + 240)(2.0) = 200\,\omega_s \ \Rightarrow\ \omega_s = 4.4\ \text{rad/s} $$
+@son
+
+@soru Bir parçacık düz bir çizgide sabit hızla gidiyor. Çizginin dışındaki bir noktaya göre açısal momentumu sabit midir? || Evet. Net kuvvet (ve dolayısıyla tork) sıfır; $L = mvd$ ($d$: noktanın çizgiye dik uzaklığı) sabittir.
+@soru Dünya'nın yarıçapı küçülseydi gün uzar mı, kısalır mı? || $I$ azalır, $L$ korunur, $\omega$ artar: gün kısalırdı.
+@soru $I = 4$ kg·m² olan bir disk 6 rad/s ile dönerken üstüne, $I = 2$ kg·m² olan durgun bir disk düşüp yapışıyor. Ortak açısal hız nedir? || $4(6) = 6\omega \Rightarrow \omega = 4$ rad/s.
+
+=== kitap-test | Kitap testi (Bölüm 7) | 15
+> Karaoğlu, Bölüm 7 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler.
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. Kitap torka **kuvvet momenti** de der.
+
+@soru **1.** Hangi bağıntı yanlış? (a) $v = r\omega$ (b) $a_t = r\alpha$ (c) $a_r = r\omega^2$ (d) $L = I\omega^2$ || **(d).** Doğrusu $L = I\omega$.
+@soru **2.** Diskin kütlesi 2, yarıçapı 3 katına çıkıyor. Eylemsizlik momenti? || **(d) 18 kat.** $I \propto MR^2 = 2 \times 9$.
+@soru **3.** Torkun tanımı için hangisi yanlış? (a) Kuvvet × moment kolu (b) Uzaklık × kuvvetin dik bileşeni (c) Kuvvet × uzaklık || **(c).** Yalnız kuvvet uzaklığa dik olduğunda doğrudur.
+@soru **4.** Teğetsel $F$ ($R$'de), $2F$ ($3R$'de), $3F$ ($2R$'de). En küçük tork? || **(a) $F$.** Torklar $FR$, $6FR$, $6FR$.
+@soru **5.** Hangisi doğru? || **(c) Net tork sıfırsa cisim dönmez veya sabit açısal hızla döner.**
+@soru **6.** Dört eşit parçalı çubuk, O ilk bölmede. 6 N (sol uç, yukarı), 7 N (ikinci bölme, aşağı), 4 N (üçüncü bölme, yukarı), 8 N (sağ uçta, çubuk boyunca). En büyük tork? || **(a) 4 N.** Bir bölme $d$ ise: $6d$, $7d$, $4(2d) = 8d$, 8 N'nin torku sıfır (çubuk doğrultusunda).
+@soru **7.** Eylemsizlik momenti için hangisi yanlış? || **(d) Hız arttıkça artar.** $I$ yalnız kütleye ve kütlenin eksene göre dağılımına bağlıdır.
+@soru **8.** Açısal ivme sıfırsa hangileri yanlış? I. Net tork sıfır II. Açısal hız sıfır III. Merkezcil ivme sıfır IV. Teğetsel ivme sıfır || **(c) II ve III.** Cisim sabit $\omega$ ile dönebilir; o zaman merkezcil ivme $r\omega^2 \neq 0$.
+@soru **9.** $m$ kütlesi $R$'de, $2m$ kütlesi $R/2$'de. Hangisinin $I$'sı büyük? || **(a) $m$.** $mR^2$ ile $2m(R/2)^2 = mR^2/2$.
+@soru **10.** Eşit kütle ve yarıçaplı halka ve diske aynı teğetsel $F$. Hangisi çabuk hızlanır? || **(b) Disk.** $I$'sı küçük ($\tfrac12MR^2 < MR^2$), $\alpha = \tau/I$ büyük.
+@soru **11.** $\omega$ 2, $I$ 3 katına çıkıyor. Kinetik enerji? || **(c) 12 kat.** $K = \tfrac12I\omega^2$.
+@soru **12.** Aynı durumda açısal momentum? || **(b) 6 kat.** $L = I\omega$.
+@soru **13.** Kutuplardaki buzlar erirse Dünya'nın dönme hızı? || **(b) Azalır.** Su ekvatora doğru yayılır, $I$ artar; $L$ korunduğundan $\omega$ azalır (gün uzar).
+@soru **14.** Tekerlekte merkezden 1 cm ve 2 cm uzaktaki A, B noktaları için? || **(d) Açısal hızları aynıdır.** Çizgisel hız ve ivmeler $r$ ile orantılıdır.
+@soru **15.** 3 kg, $I_{KM} = 5$ kg·m², 2 m uzaktaki paralel eksen? || **(c) 17 kg·m².** $I = I_{KM} + Md^2 = 5 + 12$.
+@soru **16.** Hangisinin $I$'sı büyük? A: iki $m$, $r$'de; B: $7m$, $r$'de; C: $2m$, $2r$'de; D: iki $3m$, $r$'de || **(c) C.** A: $2mr^2$, B: $7mr^2$, C: $8mr^2$, D: $6mr^2$.
+@soru **17.** Yuvarlanan cisim için hangisi yanlış? (a) Her noktanın çizgisel hızı farklı (b) Yere değen noktanın hızı sıfır (c) Sürtünme kuvveti yoktur || **(c).** Kaymadan yuvarlanmayı statik sürtünme sağlar. (Yatayda sabit hızla yuvarlanmada sürtünme sıfır olabilir; ama genel ifade yanlıştır.)
+@soru **18.** Eşit kütle ve yarıçaplı dolu ve boş silindir aynı yükseklikten yuvarlanıyor. Hangisi önce varır? || **(a) Dolu silindir.** $I$'sı küçük olduğundan enerjinin daha büyük kısmı ötelemeye gider: $v^2 = \dfrac{2gh}{1 + I/MR^2}$.
+@soru **19.** Net tork sıfırsa hangisi yanlış? || **(c) Açısal momentum düzgün artar.** Net tork sıfırsa $L$ sabittir.
+@soru **20.** Yuvarlanan cisim için hangisi doğru? (a) Dönme ekseni kütle merkezidir (b) Dönme ekseni yere değen noktadır (c) Öteleme kinetik enerjisi sıfır (d) Dönme kinetik enerjisi sıfır || **(b)**: her an yere değen nokta etrafında saf dönme yapar (anlık dönme ekseni). Hareketi "KM'nin ötelenmesi + KM etrafında dönme" diye ayırmak da doğrudur; o bakışta (a) da savunulabilir. (c) ve (d) kesin yanlıştır.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 7) çözümleri | 45
+> Karaoğlu, Bölüm 7 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.
+
+## 7.1 Açısal kinematik
+
+Dönüşüm: $1\ \text{dev/dk} = 2\pi/60$ rad/s; 1 devir $= 2\pi$ rad.
+
+@ornek Problem 7.1
+Durgun hâlden 3 s'de 54 dev/dk'ya. $\alpha$ ve devir sayısı? [Kitap: $0.6\pi$ rad/s²; 1.4 devir]
+@cozum
+$\omega = 54(2\pi/60) = 1.8\pi$ rad/s; $\alpha = 1.8\pi/3 = 0.6\pi$ rad/s².
+
+$\theta = \tfrac12\alpha t^2 = 0.3\pi(9) = 2.7\pi$ rad $= 1.35$ devir.
+@son
+
+@ornek Problem 7.2
+90 dev/dk'dan 6 devirde duruyor. $\alpha$ ve süre? [Kitap: −0.38 rad/s²; 8 s]
+@cozum
+$\omega_0 = 3\pi$ rad/s, $\theta = 12\pi$ rad. $t = 2\theta/\omega_0 = 8$ s.
+
+$\alpha = -\omega_0/t = -3\pi/8 = -0.375\pi = -1.18$ rad/s². **Kitapta "$-0.38$" yazılmış ama yanında $\pi$ unutulmuş**: doğrusu $-0.38\pi$ rad/s², yani −1.18 rad/s².
+@son
+
+@ornek Problem 7.3
+2 s'de 3 devir yapıp 120 dev/dk'ya ulaşıyor. $\alpha$ ve $\omega_0$? [Kitap: $0.5\pi$ rad/s²; $3\pi$ rad/s]
+@cozum
+$\omega = 4\pi$ rad/s, $\theta = 6\pi$ rad. $\theta = \tfrac12(\omega_0 + \omega)t \Rightarrow 6\pi = (\omega_0 + 4\pi) \Rightarrow \omega_0 = 2\pi$ rad/s (60 dev/dk).
+
+$\alpha = (4\pi - 2\pi)/2 = \pi$ rad/s².
+
+**Kitabın cevapları tutarsız**: $\omega_0 = 3\pi$, $\alpha = 0.5\pi$ alınırsa 2 s'de $7\pi$ rad = 3.5 devir eder, 3 değil.
+@son
+
+@ornek Problem 7.4
+$r = 30$ cm, $\alpha = 20$ rad/s², 45 dev/dk'ya ulaşıyor. $v$, $a_t$, $a_r$? [Kitap: $0.45\pi$ m/s; 6; 6.8 m/s²]
+@cozum
+$\omega = 1.5\pi$ rad/s. $v = r\omega = 0.45\pi = 1.41$ m/s. $a_t = r\alpha = 6$ m/s². $a_r = r\omega^2 = 0.3(1.5\pi)^2 = 6.7$ m/s².
+@son
+
+@ornek Problem 7.5
+$R = 80$ cm, çevre hızı 24 m/s; 5 s'de duruyor. (a) $\alpha$, devir (b) başlangıçta $a_t$, $a_r$? [Kitap: −6 rad/s², 6 devir; −4.8; 720 m/s²]
+@cozum
+$\omega_0 = 24/0.8 = 30$ rad/s; $\alpha = -30/5 = -6$ rad/s².
+
+$\theta = \tfrac12(30)(5) = 75$ rad $= 75/2\pi = 11.9$ devir. **Kitaptaki "6 devir" hatalı; doğrusu yaklaşık 12 devir.**
+
+$a_t = R\alpha = -4.8$ m/s², $a_r = R\omega_0^2 = 0.8(900) = 720$ m/s².
+@son
+
+@ornek Problem 7.6 · Bisiklet zinciri
+Pedal dişlisi 10 cm, arka dişli 5 cm. Pedal 2 s'de 30 dev/dk'ya. (a) $\alpha_1$ (b) $\omega_2$, $\alpha_2$ (c) merkezcil ivmeler? [Kitap: 1.57; $\omega_2 = 3.14$, $\alpha_2 = 6.28$; 0.99; 1.97 m/s²]
+@cozum
+(a) $\omega_1 = \pi$ rad/s, $\alpha_1 = \pi/2 = 1.57$ rad/s².
+
+(b) Zincir hızı ortak: $\omega_1R_1 = \omega_2R_2 \Rightarrow \omega_2 = 2\omega_1 = 2\pi = 6.28$ rad/s; aynı şekilde $\alpha_2 = 2\alpha_1 = 3.14$ rad/s². **Kitapta bu iki değer yer değiştirmiş.**
+
+(c) $a_{1r} = 0.1\pi^2 = 0.99$ m/s², $a_{2r} = 0.05(2\pi)^2 = 1.97$ m/s² (bu değer $\omega_2 = 2\pi$ ile tutarlıdır).
+@son
+
+## 7.2–7.4 Tork ve dönme dinamiği
+
+@ornek Problem 7.7 · Beş kuvvet
+Hepsi 10 N; O'nun 1 m solunda $F_3$ yukarı, O'da $F_4$ aşağı, 1 m sağda $F_5$ çubukla 37° aşağı-sağa, 2 m sağda $F_2$ yukarı, 3 m sağda $F_1$ çubuk boyunca. $I_O = 5$ kg·m². [Kitap: saat ibresinin tersine 0.8 rad/s²]
+@cozum
+Saat ibresinin tersi pozitif. $\tau = x F_y$:
+
+$F_3$: $(-1)(10) = -10$; $F_4$: 0 (O'dan geçer); $F_5$: $F_y = -10\sin37° = -6$, $\tau = -6$; $F_2$: $+20$; $F_1$: 0 (doğrultusu O'dan geçer).
+$$ \tau_{\text{net}} = 4\ \text{N·m}, \qquad \alpha = 4/5 = 0.8\ \text{rad/s}^2 \text{ (saat ibresinin tersine)} $$
+@son
+
+@ornek Problem 7.8 · Ağır makara
+$R = 10$ cm, $I = 0.1$ kg·m², $m_1 = 1$, $m_2 = 2$ kg. [Kitap: 7.7 rad/s²; 0.77 m/s²; 11 N; 19 N]
+@cozum
+$$ a = \frac{(m_2 - m_1)g}{m_1 + m_2 + I/R^2} = \frac{10}{3 + 10} = 0.77\ \text{m/s}^2, \qquad \alpha = a/R = 7.7\ \text{rad/s}^2 $$
+$T_1 = m_1(g + a) = 10.8$ N, $T_2 = m_2(g - a) = 18.5$ N. Makara ağır olduğu için gerilmeler eşit değildir.
+@son
+
+@ornek Problem 7.9 · Kare levha
+1 m kenarlı kare, $I_O = 7$ kg·m². $F_1 = 10$ N sol alt köşeden sağa; $F_2 = 20$ N sağ alt köşeden, düşeyle 37° sağa-yukarı; $F_3 = 30$ N sağ üst köşeden, düşeyle 60° sağa-aşağı. [Kitap: 5 rad/s²]
+@cozum
+O merkezde; $\tau = xF_y - yF_x$ (saat ibresinin tersi +):
+
+$F_1$: $(-0.5, -0.5)$, $(10, 0)$: $\tau = +5$. $F_2$: $(0.5, -0.5)$, $(12, 16)$: $\tau = 8 + 6 = +14$. $F_3$: $(0.5, 0.5)$, $(26, -15)$: $\tau = -7.5 - 13 = -20.5$.
+$$ \tau_{\text{net}} = -1.5\ \text{N·m}, \qquad \alpha = 0.21\ \text{rad/s}^2 \text{ (saat ibresi yönünde)} $$
+**Kitabın cevabı (5 rad/s²) şekildeki yönlerle uyuşmuyor.** Yöntemi bil: her kuvvetin torkunu işaretiyle bul, topla, $I$'ya böl.
+@son
+
+@ornek Problem 7.10 · Eğik düzlem ve makara
+$R = 20$ cm, $I = 0.4$ kg·m², 37°, $\mu = 0.2$, $m = 1$ kg. [Kitap: 2 rad/s²; 0.4 m/s²; 4 N]
+@cozum
+Blok: $mg\sin37° - \mu mg\cos37° - T = ma$; makara: $TR = I a/R$.
+$$ a = \frac{6 - 1.6}{1 + I/R^2} = \frac{4.4}{11} = 0.4\ \text{m/s}^2, \quad \alpha = 2\ \text{rad/s}^2, \quad T = \frac{Ia}{R^2} = 4\ \text{N} $$
+@son
+
+@ornek Problem 7.11 · Basamaklı makara
+$I = 0.45$ kg·m²; $R_1 = 10$ cm'deki ip $\mu = 0.4$ zeminde $m_1 = 1$ kg'a, $R_2 = 20$ cm'deki ip sarkan $m_2 = 2$ kg'a. [Kitap: 7.2 rad/s²; 0.7; 1.4 m/s²; 4.7 N; 17 N]
+@cozum
+$a_1 = 0.1\alpha$, $a_2 = 0.2\alpha$. $m_1$: $T_1 - 4 = 0.1\alpha$. $m_2$: $20 - T_2 = 0.4\alpha$. Makara: $0.2T_2 - 0.1T_1 = 0.45\alpha$.
+$$ 0.2(20 - 0.4\alpha) - 0.1(4 + 0.1\alpha) = 0.45\alpha \ \Rightarrow\ 3.6 = 0.54\alpha \ \Rightarrow\ \alpha = 6.7\ \text{rad/s}^2 $$
+$a_1 = 0.67$, $a_2 = 1.33$ m/s², $T_1 = 4.7$ N, $T_2 = 17.3$ N. Kitabın $\alpha$'sı biraz farklı; gerilmeler aynı çıkıyor.
+@son
+
+@ornek Problem 7.12 · İki eğim, ağır makara
+30°'de $m_1 = 1$ kg, 53°'de $m_2 = 2$ kg; $R = 0.5$ m, $I = 2$ kg·m²; sürtünme yok. [Kitap: 2 rad/s²; 1 m/s²; 6 N; 14 N]
+@cozum
+$$ a = \frac{m_2g\sin53° - m_1g\sin30°}{m_1 + m_2 + I/R^2} = \frac{16 - 5}{3 + 8} = 1\ \text{m/s}^2, \quad \alpha = 2\ \text{rad/s}^2 $$
+$T_1 = m_1(a + g\sin30°) = 6$ N, $T_2 = m_2(g\sin53° - a) = 14$ N.
+@son
+
+@ornek Problem 7.13 · İki makara
+$I_1 = 0.1$, $R_1 = 0.1$ m; $I_2 = 0.2$, $R_2 = 0.2$ m; $m = 5$ kg. [Kitap: 2.5 m/s²; 25; 12.5 rad/s²; 25 N; 37.5 N]
+@cozum
+İp hızı ortak: $a = \alpha_1R_1 = \alpha_2R_2$.
+
+Makara 1: $T_1R_1 = I_1a/R_1 \Rightarrow T_1 = 10a$. Makara 2: $(T_2 - T_1)R_2 = I_2a/R_2 \Rightarrow T_2 - T_1 = 5a$. Kütle: $50 - T_2 = 5a$.
+
+Toplam: $50 = 20a \Rightarrow a = 2.5$ m/s², $\alpha_1 = 25$, $\alpha_2 = 12.5$ rad/s², $T_1 = 25$ N, $T_2 = 37.5$ N.
+@son
+
+@ornek Problem 7.14 · Kâğıt havlu rulosu
+$R = 10$ cm, $I = 0.2$ kg·m²; duvara 37°'lik iple bağlı; duvarla $\mu = 0.3$; teğet ve aşağı $F = 10$ N. $\alpha$? [Kitap: 3.5 rad/s²]
+@cozum
+Rulonun ağırlığı ihmal edilir (kütle verilmemiş). Merkezin dengesi: yatay $N = T\sin37°$; düşey $T\cos37° = F + f$, $f = \mu N = 0.18T$.
+$$ T(0.8 - 0.18) = 10 \Rightarrow T = 16.1\ \text{N}, \quad f = 2.9\ \text{N} $$
+Merkeze göre tork: $(F - f)R = I\alpha \Rightarrow \alpha = \dfrac{(10 - 2.9)(0.1)}{0.2} = 3.5$ rad/s².
+@son
+
+## 7.5 Yuvarlanma hareketi
+
+Yuvarlanma problemlerinde kolay yol: **yere değen nokta P'ye göre tork al**; $I_P = I_{KM} + MR^2$ (paralel eksen). Sürtünme ve normal kuvvet P'den geçtiği için torkları sıfırdır.
+
+@ornek Problem 7.15 · İple çekilen tekerlek
+$m = 1$ kg, $R_2 = 20$ cm, $I = 0.2$ kg·m²; $R_1 = 10$ cm'ye sarılı ip dikey yukarı $F = 8$ N ile çekiliyor. [Kitap: 3.3 rad/s²; 0.67 m/s²]
+@cozum
+$F$'nin P'ye göre kolu yatay uzaklık $R_1$: $\tau_P = 8(0.1) = 0.8$ N·m. $I_P = 0.2 + 1(0.2)^2 = 0.24$ kg·m².
+$$ \alpha = 0.8/0.24 = 3.3\ \text{rad/s}^2, \qquad a_{KM} = \alpha R_2 = 0.67\ \text{m/s}^2 $$
+@son
+
+@ornek Problem 7.16 · Küre rampaya çıkıyor
+Küre 7 m/s ile yuvarlanıp 2.8 m yükseklikteki düzlüğe çıkıyor. Son hız? [Kitap: 3 m/s]
+@cozum
+Kürede $K = \tfrac12mv^2 + \tfrac12(\tfrac25mR^2)(v/R)^2 = \tfrac{7}{10}mv^2$.
+$$ 0.7(49) = 0.7v'^2 + 10(2.8) \Rightarrow v'^2 = 9 \Rightarrow v' = 3\ \text{m/s} $$
+@son
+
+@ornek Problem 7.17 · Eğik düzlemde iple çekilen tekerlek
+$m = 1$ kg, $R_2 = 20$ cm, $I = 0.4$ kg·m², 37°; $R_1 = 10$ cm'den eğime paralel yukarı $F = 15$ N. [Kitap: 7.5 rad/s²; 1.5 m/s²]
+@cozum
+P'ye göre: $F$'nin kolu $R_2 + R_1 = 0.3$ m (ip, iç çemberin üstünden çıkar); $mg\sin37° = 6$ N, kolu $R_2 = 0.2$ m, ters yönde.
+$$ \tau_P = 15(0.3) - 6(0.2) = 3.3\ \text{N·m}, \quad I_P = 0.4 + 0.04 = 0.44, \quad \alpha = 7.5\ \text{rad/s}^2, \quad a = 1.5\ \text{m/s}^2 $$
+@son
+
+## 7.6 Açısal momentum ve korunumu
+
+@ornek Problem 7.18 · Kenetlenen diskler
+$I_1 = 2$, $\omega_1 = 8$ rad/s; $I_2 = 3$, ters yönde 6 rad/s. [Kitap: −0.4 rad/s]
+@cozum
+$\omega = \dfrac{2(8) + 3(-6)}{5} = -0.4$ rad/s (ikinci diskin yönünde).
+@son
+
+@ornek Problem 7.19 · Çubuğa saplanan mermi
+Çubuk $M = 10$ kg, $L = 1$ m, üstten menteşeli; 100 g mermi 100 m/s ile alt uca saplanıyor. (a) $\omega$ (b) merminin yükselmesi? [Kitap: 2.9 rad/s; 0.29 m]
+@cozum
+Çarpışmada menteşeye göre açısal momentum korunur: $mvL = (\tfrac13ML^2 + mL^2)\omega$.
+$$ 0.1(100)(1) = (3.33 + 0.1)\omega \Rightarrow \omega = 2.9\ \text{rad/s} $$
+Sonra enerji: $\tfrac12(3.43)(2.9)^2 = 14.6$ J $= mgh + Mg(h/2) = (1 + 50)h \Rightarrow h = 0.29$ m.
+@son
+
+@ornek Problem 7.20 · Delikten çekilen ip
+$m = 1$ kg, $r = 60$ cm, $\omega = 5$ rad/s. (a) $F$ (b) $r = 30$ cm'de $\omega'$? [Kitap: 15 N; 20 rad/s]
+@cozum
+(a) $F = m\omega^2r = 25(0.6) = 15$ N. (b) $mr^2\omega$ korunur: $\omega' = \omega(r/r')^2 = 4\omega = 20$ rad/s.
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 18
+> Dönme hareketinin bütün bağıntıları ve öteleme–dönme birleşik problemleri.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| Açısal hız ve ivme | $\omega = d\theta/dt$, $\alpha = d\omega/dt$ |
+| Sabit açısal ivme | $\omega = \omega_i + \alpha t$, $\theta = \omega_it + \tfrac12\alpha t^2$, $\omega^2 = \omega_i^2 + 2\alpha\theta$ |
+| Açısal–doğrusal | $s = r\theta$, $v = r\omega$, $a_t = r\alpha$, $a_r = r\omega^2$ |
+| Eylemsizlik momenti | $I = \sum m_ir_i^2$; paralel eksen $I = I_{KM} + Md^2$ |
+| Dönme enerjisi | $K_R = \tfrac12 I\omega^2$ |
+| Tork | $\tau = rF\sin\phi = Fd$, $\vec\tau = \vec r\times\vec F$ |
+| İkinci yasa | $\sum\tau = I\alpha$ |
+| Güç | $P = \tau\omega$ |
+| Yuvarlanma | $v_{KM} = R\omega$, $K = \tfrac12 Mv_{KM}^2 + \tfrac12 I_{KM}\omega^2$ |
+| Eğimde yuvarlanma | $v = \sqrt{2gh/(1 + I_{KM}/MR^2)}$ |
+| Açısal momentum | $L = I\omega$, $\vec L = \vec r\times\vec p$, $\sum\tau = dL/dt$ |
+| Korunum | $\sum\tau_{\text{dış}} = 0 \Rightarrow I_i\omega_i = I_s\omega_s$ |
+
+## Sınav tipi sorular
+
+@ornek Kütleli makaralı Atwood
+Kütlesi 4.0 kg, yarıçapı 0.20 m olan dolu disk makaranın iki yanında 3.0 kg ve 5.0 kg'lık kütleler asılı; ip kaymıyor. Sistemin ivmesi ve iki taraftaki gerilmeler nedir?
+@cozum
+$5.0$ kg iner. Kütleler: $5.0g - T_2 = 5.0a$; $T_1 - 3.0g = 3.0a$. Makara: $(T_2 - T_1)R = \tfrac12 MR^2(a/R) \Rightarrow T_2 - T_1 = 2.0a$.
+
+Üçü toplanınca: $2.0g = (5.0 + 3.0 + 2.0)a$:
+$$ a = \frac{2.0(10)}{10} = 2.0\ \text{m/s}^2 $$
+$T_1 = 3.0(10 + 2.0) = 36$ N, $T_2 = 5.0(10 - 2.0) = 40$ N. Farkları $4.0$ N, makarayı döndüren torku sağlar.
+@son
+
+@ornek Yo-yo
+Kütlesi $M$, yarıçapı $R$ olan dolu disk şeklindeki bir yo-yonun ipi tavana bağlı; yo-yo serbest bırakılıyor. İvmesini bul.
+@cozum
+Öteleme: $Mg - T = Ma$. Dönme (KM etrafında): $TR = \tfrac12 MR^2\alpha$ ve $a = R\alpha \Rightarrow T = \tfrac12 Ma$.
+$$ Mg = \tfrac32 Ma \ \Rightarrow\ a = \tfrac23 g = 6.5\ \text{m/s}^2 $$
+@son
+
+@ornek Diske çarpan kil
+$I = 0.50$ kg·m² olan yatay bir disk duruyor. Kütlesi 0.20 kg olan bir kil parçası, diskin merkezinden 0.40 m uzaktaki bir noktaya, yarıçapa dik doğrultuda 5.0 m/s ile çarpıp yapışıyor. Diskin açısal hızı ne olur?
+@cozum
+Kilin eksene göre açısal momentumu $L = mvr = 0.20(5.0)(0.40) = 0.40$ kg·m²/s. Çarpışmadan sonra $I = 0.50 + 0.20(0.40)^2 = 0.532$ kg·m².
+$$ \omega = \frac{0.40}{0.532} = 0.75\ \text{rad/s} $$
+@son
+
+@soru Bir tekerleğin açısal hızı 4 s'de 10 rad/s'den 30 rad/s'ye düzgün çıkıyor. Bu sürede kaç radyan döner? || $\Delta\theta = \tfrac12(10 + 30)(4) = 80$ rad.
+@soru 0.5 kg·m²'lik bir tekerlek 40 rad/s ile dönüyor. Sabit 2 N·m'lik sürtünme torku onu ne kadar sürede durdurur? || $\alpha = -2/0.5 = -4$ rad/s²; $t = 40/4 = 10$ s.
+@soru Aynı yükseklikten kaymadan yuvarlanan dolu küre ile kayan (sürtünmesiz) bir blok yarışıyor. Hangisi önce iner? || Blok. Bütün potansiyel enerjisi ötelemeye gider; kürenin %29'u dönmeye gider.

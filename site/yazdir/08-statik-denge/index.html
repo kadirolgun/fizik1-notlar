@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="description" content="Karaoğlu, Bölüm 8 · Katı cismin dengede kalma koşulları, ağırlık merkezi, kiriş, merdiven ve menteşe problemleri. Ek olarak (kitapta yok) gerilme, zorlanma ve esneklik modülleri.">
+<title>Ünite 8: Statik denge · yazdır · Fizik 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="../../stil.css">
+<script defer src="../../site.js"></script>
+</head><body class="baski">
+<header class="serit"><a class="ad" href="../../">Fizik 1<small>Mekanik · çalışma notları</small></a><nav aria-label="Ana menü"><a href="../../">Dersler</a><a href="../../yazdir/" aria-current="page">Yazdır</a></nav></header>
+<div class="baski-arac"><button type="button" onclick="window.print()">Yazdır / PDF olarak kaydet</button><span>Tarayıcının yazdırma penceresinde <b>Hedef: PDF olarak kaydet</b>, kâğıt A4, <b>Arka plan grafikleri</b> açık seçin.</span></div><section class="kapak">
+<div class="ust">Fizik 1 · Mekanik · çalışma notu</div>
+<div class="kapak-no">Ünite 8</div>
+<h1>Statik denge</h1>
+<p>Karaoğlu, Bölüm 8 · Katı cismin dengede kalma koşulları, ağırlık merkezi, kiriş, merdiven ve menteşe problemleri. Ek olarak (kitapta yok) gerilme, zorlanma ve esneklik modülleri.</p>
+<ol><li>Denge koşulları ve ağırlık merkezi</li><li>Denge problemlerinde yöntem: kirişler</li><li>Merdiven, menteşe ve kablo problemleri</li><li>Ek konu: esneklik (kitapta yok)</li><li>Kitap problemleri (Bölüm 8) çözümleri</li><li>Ünite özeti ve sınav tipi sorular</li></ol>
+<p class="kapak-alt">Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> Bölüm 8 esas alınarak hazırlanmış kişisel çalışma notudur; hoca onayından geçmemiştir. Kitaptaki gibi g = 10 m/s² alınmıştır.</p>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 8 · Bölüm 1</div>
+<h1>Denge koşulları ve ağırlık merkezi</h1><p class="oz">Bir katı cismin dengede olması için iki koşul gerekir; ağırlık merkezi ve tork ekseninin serbest seçimi.</p>
+<div class="metin"><h2 id="i-ki-kosul"><span class="bno">1.</span>İki koşul</h2>
+<p>Noktasal bir parçacık için denge, net kuvvetin sıfır olmasıdır. Katı cisim ise hem ötelenebilir hem dönebilir; dengede kalması için <strong>iki koşul</strong> birlikte sağlanmalıdır:</p>
+<div class="formul">\[\sum\vec F_{\text{dış}} = 0 \qquad \text{(öteleme dengesi: } a_{KM} = 0)\]</div>
+<div class="formul">\[\sum\vec\tau_{\text{dış}} = 0 \qquad \text{(dönme dengesi: } \alpha = 0)\]</div>
+<p>Hem hareketsiz hem de dönmeyen cisim <strong>statik dengededir</strong>. Net kuvvetin sıfır olması yetmez: bir direksiyonu iki elle zıt yönde çevirdiğinde net kuvvet sıfırdır ama net tork sıfır değildir, direksiyon döner. Böyle eşit büyüklükte, zıt yönlü ve farklı etki çizgili iki kuvvete <strong>kuvvet çifti</strong> denir.</p>
+<p>Düzlemde (bütün kuvvetler $xy$ düzleminde) bu koşullar üç skaler denklem verir:</p>
+<div class="formul">\[\sum F_x = 0, \qquad \sum F_y = 0, \qquad \sum\tau_z = 0\]</div>
+<p>Dolayısıyla düzlemsel bir denge probleminde en fazla <strong>üç bilinmeyen</strong> bulunabilir.</p>
+<h2 id="tork-ekseni-istedigin-yerde-olabilir"><span class="bno">2.</span>Tork ekseni istediğin yerde olabilir</h2>
+<p>Cisim dengedeyse ($\sum\vec F = 0$), net tork <strong>her noktaya göre</strong> sıfırdır; tork için dönme ekseni olarak herhangi bir nokta seçilebilir. Bu büyük bir kolaylıktır:</p>
+<div class="not"><div class="kutu-bas">Eksen seçimi</div>
+<p>Torkları, <strong>bilinmeyen kuvvetlerin en çoğunun etki ettiği noktaya</strong> göre al. O noktadan geçen kuvvetlerin torku sıfır olur ve denklemde görünmez; böylece tek bilinmeyenli bir denklem kalır.</p>
+</div>
+<h2 id="agirlik-merkezi"><span class="bno">3.</span>Ağırlık merkezi</h2>
+<p>Bir cismin her parçasına ağırlık etki eder. Torklar hesaplanırken bu kuvvetlerin hepsinin yerine, toplam ağırlığın tek bir noktaya, <strong>ağırlık merkezine</strong> etki ettiği düşünülebilir. $g$ cisim boyunca sabitse (Fizik 1'deki bütün cisimler için) ağırlık merkezi <strong>kütle merkezi</strong> ile aynı noktadır (Ünite 6).</p>
+<p>Asılı bir cisim, ağırlık merkezi asılma noktasının tam altına gelecek şekilde durur. Bu, düzensiz şekilli bir levhanın ağırlık merkezini bulmanın deneysel yoludur: iki farklı noktadan asılıp her seferinde düşey doğrular çizilir, kesişim noktası ağırlık merkezidir.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Tahterevalli</div>
+<p>Uzunluğu 4.0 m olan düzgün bir tahterevalli ortasından desteklenmiş, kütlesi 20 kg. Bir uçta 30 kg'lık bir çocuk oturuyor. 40 kg'lık çocuk dengenin sağlanması için destekten ne kadar uzağa oturmalı? Desteğin tahtaya uyguladığı kuvvet nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Torkları destek noktasına göre al (tahtanın ağırlığı ve destek kuvvetinin torku sıfır):</p>
+<div class="formul">\[30g(2.0) = 40g\,x \ \Rightarrow\ x = 1.5\ \text{m}\]</div>
+<p>Düşey denge: $N = (30 + 40 + 20)g = 90(10) = 900$ N.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir cisme etki eden net kuvvet sıfırsa cisim mutlaka dengede midir?</li><li>Dengedeki bir cisim için kaç tane bağımsız denklem yazılabilir (düzlemde)?</li><li>Ağırlık merkezi ile kütle merkezi ne zaman farklı olur?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Hayır. Net tork sıfır değilse cisim dönmeye başlar (kuvvet çifti örneği).</li><li>Üç: $\sum F_x = 0$, $\sum F_y = 0$, $\sum\tau = 0$.</li><li>$g$'nin cisim boyunca değiştiği çok büyük cisimlerde (örneğin çok yüksek bir binada ihmal edilebilecek kadar küçük bir fark). Fizik 1'de aynı kabul edilir.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 8 · Bölüm 2</div>
+<h1>Denge problemlerinde yöntem: kirişler</h1><p class="oz">Adım adım çözüm yöntemi; iki desteğe oturan kiriş ve sarkan yük.</p>
+<div class="metin"><h2 id="cozum-yontemi"><span class="bno">1.</span>Çözüm yöntemi</h2>
+<ol><li>Dengedeki cismi seç ve <strong>serbest cisim diyagramını</strong> çiz. Her kuvveti uygulandığı noktada göster; ağırlığı ağırlık merkezine koy.</li><li>Bilinmeyen kuvvetlerin yönünü tahmin et. Yanlış tahmin edersen sonuç eksi çıkar; bu sorun değildir.</li><li>Bir eksen takımı seç; $\sum F_x = 0$ ve $\sum F_y = 0$ yaz.</li><li>Tork için bir nokta seç (bilinmeyenlerin kesiştiği yer); her kuvvetin moment kolunu bul, işaretleriyle $\sum\tau = 0$ yaz.</li><li>Denklemleri çöz, sonucun makul olup olmadığını kontrol et.</li></ol>
+<h2 id="i-ki-destege-oturan-kiris"><span class="bno">2.</span>İki desteğe oturan kiriş</h2>
+<figure class="cizim"><svg class="cz" viewBox="0 0 480 271" width="480" xmlns="http://www.w3.org/2000/svg" role="img"><title>İki desteğe oturan yüklü kiriş</title><polygon points="55.3,141.5 424.7,141.5 424.7,130.4 55.3,130.4" class="k0 a9" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="55.3,141.5 39.9,169.2 70.7,169.2" class="k0 beyaz" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="424.7,141.5 409.3,169.2 440.1,169.2" class="k0 beyaz" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="310.8,130.4 353.9,130.4 353.9,96.5 310.8,96.5" class="k0 beyaz" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="240.0" y1="135.9" x2="240.0" y2="176.7" class="k2" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="240.0,185.2 234.5,175.2 245.5,175.2" class="d2"/>
+<line x1="332.4" y1="113.8" x2="332.4" y2="226.0" class="k2" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="332.4,234.5 326.9,224.5 337.9,224.5" class="d2"/>
+<line x1="55.3" y1="218.4" x2="55.3" y2="177.7" class="k1" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="55.3,169.2 60.8,179.2 49.8,179.2" class="d1"/>
+<line x1="424.7" y1="267.7" x2="424.7" y2="177.7" class="k1" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="424.7,169.2 430.2,179.2 419.2,179.2" class="d1"/>
+<text x="247.4" y="185.2" class="v c2" text-anchor="start" dominant-baseline="middle">W = 200 N</text>
+<text x="339.8" y="230.8" class="v c2" text-anchor="start" dominant-baseline="middle">400 N</text>
+<text x="62.7" y="209.2" class="v c1" text-anchor="start" dominant-baseline="middle">N<tspan baseline-shift="sub" font-size="72%">1</tspan> = 200 N</text>
+<text x="417.3" y="261.6" class="v c1" text-anchor="end" dominant-baseline="middle">N<tspan baseline-shift="sub" font-size="72%">2</tspan> = 400 N</text>
+<polyline points="55.3,64.5 240.0,64.5" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="240.0,70.7 240.0,58.3" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="245.0" y="64.5" class="s" text-anchor="start" dominant-baseline="middle">3 m</text>
+<polyline points="55.3,46.0 332.4,46.0" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="332.4,52.2 332.4,39.9" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="337.4" y="46.0" class="s" text-anchor="start" dominant-baseline="middle">4.5 m</text>
+<polyline points="55.3,27.6 424.7,27.6" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424.7,33.7 424.7,21.4" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="429.7" y="27.6" class="s" text-anchor="start" dominant-baseline="middle">6 m</text></svg><figcaption><b>Şekil 8.1</b> 6 m uzunluğunda, 200 N ağırlığında düzgün bir kiriş iki uçtan destekleniyor; 4.5 m'ye 400 N'luk bir yük konmuş. Destek kuvvetleri tork dengesinden hesaplandı: yüke yakın desteğe daha büyük kuvvet düşer.</figcaption></figure>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Kiriş</div>
+<p>Şekildeki kirişte destek kuvvetleri $N_1$ ve $N_2$'yi bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Torkları sol desteğe (x = 0) göre alalım; $N_1$'in torku sıfır olur. Saat yönünün tersi pozitif:</p>
+<div class="formul">\[N_2(6.0) - 200(3.0) - 400(4.5) = 0 \ \Rightarrow\ N_2 = \frac{600 + 1800}{6.0} = 400\ \text{N}\]</div>
+<p>Düşey denge:</p>
+<div class="formul">\[N_1 + N_2 = 200 + 400 \ \Rightarrow\ N_1 = 200\ \text{N}\]</div>
+<p>Kontrol: sağ desteğe göre tork: $-N_1(6.0) + 200(3.0) + 400(1.5) = -1200 + 600 + 600 = 0$. ✓</p>
+</div>
+</div>
+<h2 id="ucundan-asili-yuk-ve-tek-destek"><span class="bno">3.</span>Ucundan asılı yük ve tek destek</h2>
+<p>Bir kiriş bir uçtan duvara gömülü ya da bir noktadan asılıysa yöntem aynıdır. Tek fark, bilinmeyenin hem kuvvet hem de bir tork olabilmesidir (gömülü uç tork da uygular).</p>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Dalgıç tahtası</div>
+<p>3.0 m uzunluğundaki 25 kg'lık düzgün bir atlama tahtası, sol ucundan bir cıvatayla, sol ucundan 1.0 m uzaktan da bir destekle tutuluyor. Sağ uçta 60 kg'lık bir dalgıç duruyor. Cıvata ve destek kuvvetlerini bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Destek kuvvetini $F_d$ (yukarı), cıvata kuvvetini $F_c$ (yönünü aşağı tahmin edelim) olarak al. Torkları cıvataya göre al:</p>
+<div class="formul">\[F_d(1.0) - 25(10)(1.5) - 60(10)(3.0) = 0 \ \Rightarrow\ F_d = 375 + 1800 = 2175\ \text{N}\]</div>
+<p>Düşey denge: $F_d - F_c - 25(10) - 60(10) = 0$:</p>
+<div class="formul">\[F_c = 2175 - 850 = 1325\ \text{N} \ \text{(aşağı)}\]</div>
+<p>Destek, dalgıcın ağırlığının yaklaşık 3.6 katını taşır; çünkü dalgıç destekten 2.0 m, cıvata ise yalnızca 1.0 m uzakta. Cıvata tahtayı aşağı çeker.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>2 m uzunluğundaki ağırlıksız bir çubuğun uçlarında 30 N ve 50 N'luk yükler var. Çubuk hangi noktadan desteklenirse dengede kalır?</li><li>Bir kiriş için bulduğun destek kuvveti negatif çıktı. Ne anlama gelir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>30 N'luk uçtan $x$ uzaklıkta: $30x = 50(2 - x) \Rightarrow x = 1.25$ m.</li><li>Kuvvetin gerçek yönü tahmin ettiğin yönün tersidir. Büyüklük doğrudur.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 8 · Bölüm 3</div>
+<h1>Merdiven, menteşe ve kablo problemleri</h1><p class="oz">Açılı kuvvetler, menteşe tepkisinin iki bileşeni, duvara dayalı merdiven ve kayma sınırı.</p>
+<div class="metin"><h2 id="mentese-kuvveti"><span class="bno">1.</span>Menteşe kuvveti</h2>
+<p>Menteşe (pim) bir cismi tutabilir ama döndürmesini engellemez. Menteşenin cisme uyguladığı kuvvetin <strong>yönü önceden bilinmez</strong>; bu yüzden iki bileşenle ($R_x$, $R_y$) yazılır. Torkları menteşeye göre almak ikisini de denklemden çıkarır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Kabloyla tutulan kiriş</div>
+<p>4.0 m uzunluğunda, 200 N ağırlığında düzgün bir kiriş bir ucundan duvara menteşeli ve yatay duruyor. Diğer ucu, kirişle 30° açı yapan bir kabloyla duvara bağlı; aynı uçtan 500 N'luk bir tabela asılı. Kablodaki gerilmeyi ve menteşe kuvvetini bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Torkları menteşeye göre al. Kablo gerilmesinin düşey bileşeni $T\sin30°$, moment kolu 4.0 m:</p>
+<div class="formul">\[T\sin30°(4.0) - 200(2.0) - 500(4.0) = 0 \ \Rightarrow\ T = \frac{2400}{2.0} = 1200\ \text{N}\]</div>
+<p>Yatay denge: kablonun yatay bileşeni kirişi duvara doğru iter; menteşe karşı koyar:</p>
+<div class="formul">\[R_x = T\cos30° = 1039\ \text{N} \ \text{(duvardan dışarı)}\]</div>
+<p>Düşey denge:</p>
+<div class="formul">\[R_y + T\sin30° - 200 - 500 = 0 \ \Rightarrow\ R_y = 700 - 600 = 100\ \text{N} \ \text{(yukarı)}\]</div>
+<p>Menteşe kuvveti $R = \sqrt{1039^2 + 100^2} = 1044$ N. Kablo gerilmesi, asılı yükün iki katından fazla: küçük açılı kablolar büyük gerilmeler taşır.</p>
+</div>
+</div>
+<h2 id="duvara-dayali-merdiven"><span class="bno">2.</span>Duvara dayalı merdiven</h2>
+<p>Klasik problem: düzgün bir merdiven pürüzlü bir zemine ve <strong>sürtünmesiz</strong> bir duvara dayanmış. Merdivene dört kuvvet etki eder:</p>
+<ul><li>ağırlık $mg$, ortasında;</li><li>zeminin normal kuvveti $n$, yukarı;</li><li>zeminin statik sürtünmesi $f$, duvara doğru (merdiven duvardan uzaklaşarak kaymak ister);</li><li>duvarın normal kuvveti $P$, duvardan dışarı (yatay).</li></ul>
+<figure class="cizim"><svg class="cz" viewBox="0 0 340 408" width="340" xmlns="http://www.w3.org/2000/svg" role="img"><title>Duvara dayalı merdiven</title><polygon points="6.0,353.3 334.0,353.3 334.0,340.4 6.0,340.4" class="a9" stroke="none"/>
+<polygon points="31.7,340.4 51.0,340.4 51.0,6.0 31.7,6.0" class="a9" stroke="none"/>
+<polyline points="6.0,340.4 334.0,340.4" class="k0" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="51.0,340.4 51.0,6.0" class="k0" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="211.8,340.4 51.0,61.9" class="k0" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="131.4" y1="201.2" x2="131.4" y2="302.0" class="k2" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="131.4,310.5 125.9,300.5 136.9,300.5" class="d2"/>
+<line x1="211.8" y1="340.4" x2="211.8" y2="239.6" class="k1" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="211.8,231.1 217.3,241.1 206.3,241.1" class="d1"/>
+<line x1="211.8" y1="340.4" x2="187.7" y2="340.4" class="k3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="180.2,340.4 189.2,335.4 189.2,345.5" class="d3"/>
+<line x1="51.0" y1="61.9" x2="75.1" y2="61.9" class="k1" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="82.6,61.9 73.6,67.0 73.6,56.9" class="d1"/>
+<text x="139.1" y="304.1" class="v c2" text-anchor="start" dominant-baseline="middle">mg</text>
+<text x="219.5" y="237.5" class="v c1" text-anchor="start" dominant-baseline="middle">n</text>
+<text x="196.0" y="362.9" class="v c3" text-anchor="middle" dominant-baseline="middle">f</text>
+<text x="90.3" y="61.9" class="v c1" text-anchor="start" dominant-baseline="middle">P</text>
+<polyline points="192.5,307.0 191.9,307.4 191.4,307.7 190.8,308.1 190.2,308.4 189.7,308.8 189.1,309.2 188.6,309.6 188.0,310.0 187.5,310.4 187.0,310.9 186.5,311.3 186.0,311.8 185.5,312.2 185.0,312.7 184.5,313.1 184.0,313.6 183.6,314.1 183.1,314.6 182.7,315.1 182.2,315.6 181.8,316.1 181.4,316.7 181.0,317.2 180.6,317.7 180.2,318.3 179.8,318.9 179.4,319.4 179.1,320.0 178.7,320.6 178.4,321.1 178.1,321.7 177.7,322.3 177.4,322.9 177.1,323.5 176.8,324.1 176.6,324.7 176.3,325.4 176.0,326.0 175.8,326.6 175.5,327.2 175.3,327.9 175.1,328.5 174.9,329.1 174.7,329.8 174.5,330.4 174.4,331.1 174.2,331.8 174.1,332.4 173.9,333.1 173.8,333.7 173.7,334.4 173.6,335.1 173.5,335.7 173.4,336.4 173.4,337.1 173.3,337.7 173.3,338.4 173.2,339.1 173.2,339.8 173.2,340.4" class="k0" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160.4" y="324.4" class="v" text-anchor="end" dominant-baseline="middle">θ</text></svg><figcaption><b>Şekil 8.2</b> Sürtünmesiz duvara dayalı merdiven; zeminle açısı 60°. Duvarın itmesi $P$'yi zemin sürtünmesi $f$ dengeler; tork dengesinden $P = mg/(2\tan\theta)$.</figcaption></figure>
+<p>Denge denklemleri: $n = mg$ ve $f = P$. Torkları zemindeki temas noktasına göre alınca ($n$ ve $f$ yok olur):</p>
+<div class="formul">\[P\,L\sin\theta = mg\frac{L}{2}\cos\theta \ \Rightarrow\ P = f = \frac{mg}{2\tan\theta}\]</div>
+<p>Merdivenin kaymaması için $f \le \mu_s n = \mu_s mg$ olmalı. Bu, en küçük güvenli açıyı verir:</p>
+<div class="formul">\[\tan\theta_{\text{min}} = \frac{1}{2\mu_s}\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Merdivenin kayma sınırı</div>
+<p>Düzgün bir merdiven ile zemin arasında $\mu_s = 0.40$, duvar sürtünmesiz. Merdiven zeminle en az hangi açıyı yapmalı?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[\tan\theta_{\text{min}} = \frac{1}{2(0.40)} = 1.25 \ \Rightarrow\ \theta_{\text{min}} = 51.3°\]</div>
+<p>Merdivene biri çıktıkça, özellikle üst basamaklara yaklaştıkça gereken sürtünme artar; güvenli açı büyür.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Merdivene çıkan kişi</div>
+<p>Uzunluğu 5.0 m, ağırlığı 150 N olan merdiven zeminle 60° açı yapıyor. Ağırlığı 700 N olan bir kişi merdiven boyunca alt uçtan 4.0 m çıkıyor. Duvar sürtünmesiz. Zeminin sürtünme kuvveti ve normal kuvveti nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$n = 150 + 700 = 850$ N. Torkları alt uca göre al; bir kuvvetin moment kolu, merdiven boyunca uzaklık × $\cos60°$ (yatay uzaklık):</p>
+<div class="formul">\[P(5.0\sin60°) = 150(2.5\cos60°) + 700(4.0\cos60°)\]</div>
+<div class="formul">\[P(4.33) = 187.5 + 1400 \ \Rightarrow\ P = 367\ \text{N}\]</div>
+<p>$f = P = 367$ N. Gereken en küçük $\mu_s = 367/850 = 0.43$.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Duvara dayalı merdivende açı küçüldükçe (merdiven yatıklaştıkça) gereken sürtünme nasıl değişir?</li><li>Menteşe kuvvetinin neden iki bileşeni bilinmeyen olarak yazılır?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$f = mg/(2\tan\theta)$; $\theta$ küçüldükçe $\tan\theta$ azalır, gereken sürtünme artar. Yatık merdiven daha kolay kayar.</li><li>Menteşe her yönde kuvvet uygulayabilir; yönü cismin yüklenmesine bağlıdır ve önceden bilinmez.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 8 · Bölüm 4</div>
+<h1>Ek konu: esneklik (kitapta yok)</h1><p class="oz">Gerçek cisimler şekil değiştirir: Young modülü, kayma modülü, hacim modülü ve elastik sınır.</p>
+<div class="metin"><h2 id="gerilme-ve-zorlanma"><span class="bno">1.</span>Gerilme ve zorlanma</h2>
+<p>Şimdiye kadar katı cisimleri hiç şekil değiştirmeyen ideal cisimler saydık. Gerçekte her cisim kuvvet altında biraz uzar, kısalır ya da bükülür. İki büyüklük tanımlanır:</p>
+<ul><li><strong>Gerilme</strong>: birim alana düşen kuvvet, $F/A$. Birimi pascal: $1\ \text{Pa} = 1\ \text{N/m}^2$.</li><li><strong>Zorlanma</strong>: şekil değişiminin oranı (boyutsuz), örneğin $\Delta L/L$.</li></ul>
+<p>Küçük şekil değişimlerinde gerilme zorlanmayla orantılıdır; orantı sabitine <strong>esneklik modülü</strong> denir:</p>
+<div class="formul">\[\text{esneklik modülü} = \frac{\text{gerilme}}{\text{zorlanma}}\]</div>
+<h2 id="young-modulu-uzama-ve-sikisma"><span class="bno">2.</span>Young modülü: uzama ve sıkışma</h2>
+<p>Kesit alanı $A$, boyu $L$ olan bir çubuk ya da tel, $F$ kuvvetiyle çekilip $\Delta L$ kadar uzarsa:</p>
+<div class="formul">\[Y = \frac{F/A}{\Delta L/L} \quad\Rightarrow\quad \Delta L = \frac{F L}{Y A}\]</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 440 250" width="440" xmlns="http://www.w3.org/2000/svg" role="img"><title>Bir metal tel için gerilme–zorlanma eğrisi</title><polygon points="30.0,224.0 84.6,111.4 106.5,88.8 106.5,224.0" class="a3" stroke="none"/>
+<line x1="30.0" y1="224.0" x2="419.5" y2="224.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="426.0,224.0 418.0,228.0 418.0,220.0" class="d9"/>
+<line x1="30.0" y1="224.0" x2="30.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="30.0,10.0 34.0,18.0 26.0,18.0" class="d9"/>
+<text x="426.0" y="213.0" class="t" text-anchor="end" dominant-baseline="middle">zorlanma ΔL/L</text>
+<text x="39.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">gerilme F/A</text>
+<polyline points="30.0,224.0 84.6,111.4 85.2,110.5 85.7,109.6 86.3,108.7 86.8,107.8 87.4,107.0 87.9,106.1 88.4,105.3 89.0,104.4 89.5,103.6 90.1,102.7 90.6,101.9 91.2,101.1 91.7,100.4 92.3,99.6 92.8,98.9 93.4,98.1 93.9,97.4 94.5,96.7 95.0,96.1 95.5,95.4 96.1,94.8 96.6,94.2 97.2,93.7 97.7,93.1 98.3,92.6 98.8,92.2 99.4,91.7 99.9,91.3 100.5,90.9 101.0,90.6 101.6,90.2 102.1,89.9 102.6,89.7 103.2,89.5 103.7,89.3 104.3,89.1 104.8,89.0 105.4,88.9 105.9,88.9 106.5,88.8 108.9,88.0 111.4,87.1 113.8,86.2 116.3,85.3 118.8,84.4 121.2,83.5 123.7,82.7 126.1,81.8 128.6,80.9 131.0,80.1 133.5,79.2 136.0,78.3 138.4,77.5 140.9,76.6 143.3,75.8 145.8,74.9 148.3,74.1 150.7,73.2 153.2,72.4 155.6,71.6 158.1,70.8 160.5,70.0 163.0,69.2 165.5,68.4 167.9,67.6 170.4,66.8 172.8,66.1 175.3,65.3 177.7,64.6 180.2,63.8 182.7,63.1 185.1,62.4 187.6,61.7 190.0,61.0 192.5,60.3 195.0,59.6 197.4,58.9 199.9,58.3 202.3,57.6 204.8,57.0 207.2,56.4 209.7,55.8 212.2,55.2 214.6,54.6 217.1,54.0 219.5,53.5 222.0,52.9 224.4,52.4 226.9,51.9 229.4,51.4 231.8,50.9 234.3,50.4 236.7,50.0 239.2,49.5 241.7,49.1 244.1,48.7 246.6,48.3 249.0,47.9 251.5,47.6 253.9,47.2 256.4,46.9 258.9,46.6 261.3,46.3 263.8,46.0 266.2,45.7 268.7,45.5 271.2,45.2 273.6,45.0 276.1,44.8 278.5,44.7 281.0,44.5 283.4,44.3 285.9,44.2 288.4,44.1 290.8,44.0 293.3,43.9 295.7,43.9 298.2,43.8 300.6,43.8 303.1,43.8 304.9,43.8 306.7,43.9 308.6,44.0 310.4,44.1 312.2,44.3 314.0,44.5 315.8,44.7 317.7,45.0 319.5,45.3 321.3,45.7 323.1,46.1 325.0,46.5 326.8,47.0 328.6,47.5 330.4,48.0 332.2,48.6 334.1,49.2 335.9,49.9 337.7,50.6 339.5,51.3 341.3,52.1 343.2,52.9 345.0,53.7 346.8,54.6 348.6,55.5 350.4,56.5 352.3,57.5 354.1,58.5 355.9,59.6 357.7,60.7" class="k1" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.6" cy="111.4" r="4" class="d1"/>
+<text x="92.8" y="125.4" class="t" text-anchor="start" dominant-baseline="middle">orantı sınırı</text>
+<circle cx="106.5" cy="88.8" r="4" class="d1"/>
+<text x="114.7" y="86.0" class="t" text-anchor="start" dominant-baseline="middle">elastik sınır</text>
+<circle cx="357.7" cy="60.7" r="4" class="d1"/>
+<text x="357.7" y="80.4" class="t" text-anchor="middle" dominant-baseline="middle">kopma</text>
+<text x="84.6" y="207.1" class="t c3" text-anchor="middle" dominant-baseline="middle">elastik</text>
+<text x="234.8" y="111.4" class="t s" text-anchor="middle" dominant-baseline="middle">plastik bölge</text>
+<text x="76.4" y="156.4" class="t" text-anchor="start" dominant-baseline="middle">eğim = Y</text></svg><figcaption><b>Şekil 8.3</b> Bir metal tel için gerilme–zorlanma eğrisi. Orantı sınırına kadar eğri doğrusaldır ve eğimi Young modülüdür. Elastik sınırdan sonra tel kalıcı şekil değiştirir (plastik bölge); sonunda kopar.</figcaption></figure>
+<p>Kuvvet kaldırıldığında cisim eski hâline dönüyorsa şekil değişimi <strong>elastiktir</strong>. <strong>Elastik sınır</strong> aşılırsa cisim kalıcı olarak şekil değiştirir; daha da artırılırsa <strong>kopma noktasına</strong> ulaşır.</p>
+<div class="tablo"><table><thead><tr><th>Madde</th><th>$Y$ (Pa)</th><th>$S$ (Pa)</th><th>$B$ (Pa)</th></tr></thead><tbody><tr><td>Çelik</td><td>$20\times10^{10}$</td><td>$8.4\times10^{10}$</td><td>$16\times10^{10}$</td></tr><tr><td>Alüminyum</td><td>$7.0\times10^{10}$</td><td>$2.5\times10^{10}$</td><td>$7.0\times10^{10}$</td></tr><tr><td>Bakır</td><td>$11\times10^{10}$</td><td>$4.2\times10^{10}$</td><td>$14\times10^{10}$</td></tr><tr><td>Su</td><td>yok</td><td>yok</td><td>$0.21\times10^{10}$</td></tr></tbody></table></div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Çelik tel</div>
+<p>Boyu 2.0 m, çapı 1.0 mm olan çelik bir tele 100 N'luk bir yük asılıyor. Tel ne kadar uzar?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$A = \pi r^2 = \pi(0.50\times10^{-3})^2 = 7.85\times10^{-7}$ m².</p>
+<div class="formul">\[\text{gerilme} = \frac{100}{7.85\times10^{-7}} = 1.27\times10^8\ \text{Pa}\]</div>
+<div class="formul">\[\Delta L = \frac{F L}{Y A} = \frac{100(2.0)}{(20\times10^{10})(7.85\times10^{-7})} = 1.27\times10^{-3}\ \text{m}\]</div>
+<p>Tel yaklaşık 1.3 mm uzar; zorlanma $6.4\times10^{-4}$ (on binde 6).</p>
+</div>
+</div>
+<h2 id="kayma-modulu"><span class="bno">3.</span>Kayma modülü</h2>
+<p>Bir cismin üst yüzeyine yüzeye <strong>paralel</strong> kuvvet uygulanıp alt yüzeyi sabit tutulursa cisim yamulur (dikdörtgen paralelkenara dönüşür). Kalınlığı $h$ olan cismin üst yüzeyi $\Delta x$ kadar kayarsa:</p>
+<div class="formul">\[S = \frac{F/A}{\Delta x/h}\]</div>
+<p>Sıvılar kayma gerilmesine direnç göstermez; bu yüzden sıvıların kayma modülü yoktur (akarlar).</p>
+<h2 id="hacim-modulu"><span class="bno">4.</span>Hacim modülü</h2>
+<p>Bir cisme her yönden düzgün $\Delta P$ basınç uygulanırsa hacmi azalır:</p>
+<div class="formul">\[B = -\frac{\Delta P}{\Delta V/V}\]</div>
+<p>Eksi işareti $B$'yi pozitif yapmak içindir (basınç artınca hacim azalır). $B$'nin tersine <strong>sıkıştırılabilirlik</strong> denir.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Okyanus dibinde su</div>
+<p>1000 m derinlikte basınç yaklaşık $1.0\times10^7$ Pa artar ($\rho g h$). Su hacminin yüzde kaçı azalır?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[\frac{\Delta V}{V} = -\frac{\Delta P}{B} = -\frac{1.0\times10^7}{0.21\times10^{10}} = -4.8\times10^{-3}\]</div>
+<p>Hacim yalnızca %0.48 azalır. Bu yüzden sıvılar çoğu problemde sıkıştırılamaz kabul edilir.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Aynı malzemeden yapılmış iki telden birinin çapı diğerinin iki katı. Aynı yük altında uzamaları nasıl karşılaştırılır?</li><li>Young modülü büyük olan madde sert midir, esnek midir?</li><li>1 m uzunluğunda, 1 mm² kesitli alüminyum tel 70 N ile çekiliyor. Ne kadar uzar?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Alan 4 kat, uzama $\Delta L \propto 1/A$: kalın tel 4 kat az uzar.</li><li>Serttir: aynı gerilme altında daha az uzar.</li><li>$\Delta L = 70(1)/(7\times10^{10}\times10^{-6}) = 10^{-3}$ m = 1 mm.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 8 · Bölüm 5</div>
+<h1>Kitap problemleri (Bölüm 8) çözümleri</h1><p class="oz">Karaoğlu, Bölüm 8 sonundaki 12 problemin çözümü (g = 10 m/s²). Bu bölümde kitapta test yoktur.</p>
+<div class="metin"><h2 id="yontem"><span class="bno">1.</span>Yöntem</h2>
+<p>Her problemde aynı üç adım: (1) cismin serbest cisim diyagramı; (2) $\sum F_x = 0$, $\sum F_y = 0$; (3) bilinmeyenlerin en çoğunun geçtiği noktaya göre $\sum\tau = 0$. Menteşe tepkisinin iki bileşeni ($R_x$, $R_y$) vardır; torku menteşeye göre alırsan ikisi de denklemden düşer.</p>
+<h2 id="8-2-uygulamalar"><span class="bno">2.</span>8.2 Uygulamalar</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Problem 8.1 · İki ağırlık, üç ip</div>
+<p>$W_1 = 10$ N; sağ ip $T_1$ tavanla 53°, sol ip $T_2$ tavanla 37°, aradaki $T_3$ yatay. $W_2$ ve gerilmeler? [Kitap: $W_2 = 13$, $T_1 = 20$, $T_2 = 22$, $T_3 = 17$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Sağ düğüm: $T_1\sin53° = W_1 \Rightarrow T_1 = 12.5$ N; $T_3 = T_1\cos53° = 7.5$ N.</p>
+<p>Sol düğüm: $T_2\cos37° = T_3 \Rightarrow T_2 = 9.4$ N; $W_2 = T_2\sin37° = 5.6$ N.</p>
+<p><strong>Kitabın cevapları sağ ipin açısı 30° alınarak bulunmuş</strong>: $T_1 = 10/\sin30° = 20$, $T_3 = 20\cos30° = 17.3$, $T_2 = 17.3/0.8 = 22$, $W_2 = 22(0.6) = 13$. Şekildeki 53° ile doğru değerler yukarıdakilerdir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Problem 8.2 · Eğik düzlem ve düğüm</div>
+<p>$W_1 = 10$ N, 30°'lik eğimde, $\mu = 0.9$; eğime paralel ip düğüme, düğümden duvara yatayla 37° ip; düğümde $W_2$ asılı. En büyük $W_2$? [Kitap: 2.1 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>İp bloğu eğim boyunca aşağı çeker. Kaymama sınırı: $T + W_1\sin30° = \mu W_1\cos30° \Rightarrow T = 7.8 - 5 = 2.8$ N.</p>
+<p>Düğüm: yatay $T\cos30° = T_d\cos37° \Rightarrow T_d = 1.08T$; düşey $W_2 = T\sin30° + T_d\sin37° = 1.15T = 3.2$ N.</p>
+<p><strong>Kitabın 2.1 N cevabı bu geometriyle çıkmıyor</strong>; yöntem budur: önce bloğun sınır gerilmesi, sonra düğümün dengesi.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Problem 8.3 · Yatay iple tutulan çubuk</div>
+<p>$W_2 = 20$ N, uzunluk $L$, A'dan menteşeli, yatayla 37°; uçta $W_1 = 10$ N; A'dan $3L/4$'teki noktadan yatay ip. [Kitap: $T = R_x = 36$, $R_y = 30$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>A'ya göre tork (yatay ipin kolu: $\tfrac34L\sin37°$; ağırlıkların kolu: yatay uzaklıklar):</p>
+<div class="formul">\[T\left(\tfrac34L\right)(0.6) = 20\left(\tfrac L2\right)(0.8) + 10L(0.8) \ \Rightarrow\ 0.45T = 16 \ \Rightarrow\ T = 35.6\ \text{N}\]</div>
+<p>$R_x = T = 36$ N, $R_y = W_1 + W_2 = 30$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Problem 8.4 · Ağırlıksız çubuk</div>
+<p>5 m, üst ucu duvara menteşeli, alt ucu sürtünmesiz zeminde, yatayla 37°; alt uçta yatay $F = 10$ N (duvara doğru). [Kitap: $R_x = 10$, $R_y = 7.5$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Ağırlıksız çubuğa yalnız iki uçtan kuvvet etkiyorsa uçlardaki bileşke kuvvetler <strong>çubuk doğrultusundadır</strong>. Alt uçta $F$ ve $N$'nin bileşkesi çubuk boyunca olmalı: $N/F = \tan37° \Rightarrow N = 7.5$ N.</p>
+<p>Menteşe: $R_x = 10$ N, $R_y = 7.5$ N (alt uçtaki kuvvetlerin tersi).</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Problem 8.5 · İpin dayanma sınırı</div>
+<p>$L = 1$ m, $W_1 = 10$ N yatay çubuk; uçtaki ip yatayla 37°; ip en çok 50 N. $W_2 = 40$ N blok en fazla nereye kadar gider? [Kitap: 0.63 m; 40 N; 20 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Menteşeye göre: $T\sin37°(1) = 10(0.5) + 40x \Rightarrow 30 = 5 + 40x \Rightarrow x = 0.625$ m.</p>
+<p>$R_x = T\cos37° = 40$ N, $R_y = 10 + 40 - 30 = 20$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 6 · Problem 8.6 · Yere menteşeli çubuk</div>
+<p>$W_1 = 10$ N, yatayla 53°; uçta $W_2 = 20$ N; aynı uçtan yatayla 30° yapan iple yere bağlı. [Kitap: $T = 15$, $R_x = 13$, $R_y = 38$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Menteşe orijinde, uç $L(0.6, 0.8)$'de. İp uçtan aşağı-sola, $(-\cos30°, -\sin30°)$ yönünde. İpin menteşeye göre kolu: $L|0.6(0.5) - 0.8(0.866)| = 0.393L$.</p>
+<p>Ağırlıkların torku: $10(0.3L) + 20(0.6L) = 15L$. $0.393T = 15 \Rightarrow T = 38$ N.</p>
+<p>$R_x = T\cos30° = 33$ N, $R_y = 30 + T\sin30° = 49$ N.</p>
+<p><strong>Kitabın cevabı ($T = 15$ N) ipin çubukla 83° açı yaptığı varsayımına karşılık gelir.</strong> Şekilde ip ile çubuk arasındaki açı $53° - 30° = 23°$'dir; kol $L\sin23°$ olur.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 7 · Problem 8.7 · Merdivende adam</div>
+<p>$W_1 = 50$ N, $L = 3$ m, yatayla 53°; zeminde $\mu = 0.4$, duvar sürtünmesiz; adam $W_2 = 700$ N. En fazla nereye çıkar? [Kitap: 1.61 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Zemin: $N_1 = 750$ N, en büyük sürtünme $300$ N; yatay denge $N_2 = f = 300$ N.</p>
+<p>Alt uca göre: $N_2L\sin53° = W_1\tfrac L2\cos53° + W_2x\cos53°$:</p>
+<div class="formul">\[300(3)(0.8) = 50(1.5)(0.6) + 700x(0.6) \ \Rightarrow\ 720 = 45 + 420x \ \Rightarrow\ x = 1.61\ \text{m}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 8 · Problem 8.8 · Pazu kası</div>
+<p>Kas dirsekten 5 cm'de, kolla 120° açı yapıyor; $W_1 = 20$ N (15 cm), $W_2 = 50$ N (35 cm). [Kitap: 460 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Dirseğe göre: $F(0.05)\sin120° = 20(0.15) + 50(0.35) = 20.5$ N·m.</p>
+<div class="formul">\[F = \frac{20.5}{0.05 \times 0.866} = 473\ \text{N}\]</div>
+<p>Kitap yaklaşık 460 N vermiş. Kas dik çekseydi $F = 410$ N olurdu; açı, gereken kuvveti büyütür.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 9 · Problem 8.9 · Kayan çubuk</div>
+<p>$W = 10$ N, $L = 1$ m, zeminde dik, $\mu = 0.5$; üst uç düşeyle 53° yapan iple yere bağlı; $h$ yüksekliğinde yatay $F = 20$ N. Hangi $h$'de alt uç kayar? [Kitap: 0.67 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Alt uca göre tork: ipin yatay bileşeni $T\sin53°$, kolu $L = 1$: $0.8T = 20h \Rightarrow T = 25h$.</p>
+<p>Yatay: $f = 20 - 0.8T = 20 - 20h$. Düşey: $N = 10 + T\cos53° = 10 + 15h$.</p>
+<p>Kayma sınırı $f = \mu N$: $20 - 20h = 5 + 7.5h \Rightarrow h = 0.55$ m. Kuvvet bu yükseklikten <strong>aşağıda</strong> uygulanırsa alt uç kayar.</p>
+<p><strong>Kitabın 0.67 m cevabı bu denklemlerle çıkmıyor.</strong></p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 10 · Problem 8.10 · Tabelalı kalas</div>
+<p>$W_1 = 10$ N kalas, uçtaki ip yatayla 37°; $W_2 = 20$ N tabela uçtan ve menteşeden $L/3$'ten asılı (her noktaya 10 N). [Kitap: $T = 31$, $R_x = 24$, $R_y = 12$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Menteşeye göre: $T\sin37°\,L = 10\tfrac L2 + 10\tfrac L3 + 10L = 18.3L \Rightarrow T = 30.6$ N.</p>
+<p>$R_x = T\cos37° = 24.4$ N, $R_y = 30 - T\sin37° = 11.7$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 11 · Problem 8.11 · Basamağı aşan silindir</div>
+<p>$R = 50$ cm, 1 kg; $h = 10$ cm'lik çıkıntı; merkezden yatay $F$. En küçük $F$? [Kitap: 7.5 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Silindir yerden kalktığı anda $N = 0$; çıkıntının köşesine göre tork alınır. $F$'nin kolu $R - h = 0.4$ m; ağırlığın kolu $\sqrt{R^2 - (R - h)^2} = 0.3$ m.</p>
+<div class="formul">\[F(0.4) = 10(0.3) \ \Rightarrow\ F = 7.5\ \text{N}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 12 · Problem 8.12 · Farklı kollu merdiven</div>
+<p>Kollar 3 m (30 N, yatayla 53°) ve 4 m (40 N, yatayla 37°), tepede menteşe; yerden 1 m'de yatay ip; zemin sürtünmesiz. [Kitap: $T = R_x = 29$, $R_y = 7$, $N_1 = 37$, $N_2 = 33$ N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Sol ayak A ($x = 0$), tepe $x = 1.8$ m (yükseklik 2.4 m), sağ ayak $x = 5$ m.</p>
+<p>Bütün merdiven, A'ya göre: $5N_2 = 30(0.9) + 40(3.4) = 163 \Rightarrow N_2 = 32.6$ N, $N_1 = 70 - 32.6 = 37.4$ N.</p>
+<p>Sol kol: düşey $R_y = 30 - 37.4 = -7.4$ N (menteşe sol kolu aşağı iter). A'ya göre tork: $1.8R_y - 2.4R_x - T(1) - 30(0.9) = 0$, ve yatay dengeden $R_x = -T$:</p>
+<div class="formul">\[1.8(-7.4) + 2.4T - T - 27 = 0 \ \Rightarrow\ T = 28.8\ \text{N}\]</div>
+</div>
+</div></div>
+
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 8 · Bölüm 6</div>
+<h1>Ünite özeti ve sınav tipi sorular</h1><p class="oz">Denge ve esneklik bağıntıları, sık yapılan hatalar ve bileşik denge problemleri.</p>
+<div class="metin"><h2 id="formul-ozeti"><span class="bno">1.</span>Formül özeti</h2>
+<div class="tablo"><table><thead><tr><th>Konu</th><th>Bağıntı</th></tr></thead><tbody><tr><td>Öteleme dengesi</td><td>$\sum F_x = 0$, $\sum F_y = 0$</td></tr><tr><td>Dönme dengesi</td><td>$\sum\tau = 0$ (herhangi bir noktaya göre)</td></tr><tr><td>Tork</td><td>$\tau = rF\sin\phi = F d$</td></tr><tr><td>Ağırlık merkezi</td><td>$x_{AM} = \sum m_ix_i / M$ ($g$ sabitken KM ile aynı)</td></tr><tr><td>Sürtünmesiz duvara dayalı merdiven</td><td>$P = f = mg/(2\tan\theta)$, $\tan\theta_{\text{min}} = 1/(2\mu_s)$</td></tr><tr><td>Young modülü</td><td>$Y = \dfrac{F/A}{\Delta L/L}$</td></tr><tr><td>Kayma modülü</td><td>$S = \dfrac{F/A}{\Delta x/h}$</td></tr><tr><td>Hacim modülü</td><td>$B = -\dfrac{\Delta P}{\Delta V/V}$</td></tr></tbody></table></div>
+<h2 id="sik-yapilan-hatalar"><span class="bno">2.</span>Sık yapılan hatalar</h2>
+<ul><li>Moment kolu yerine kuvvetin uygulama noktasına olan uzaklığı kullanmak (açıyı unutmak).</li><li>Tork işaretlerini karıştırmak: her terim için "bu kuvvet cismi hangi yöne döndürür?" diye sor.</li><li>Düzgün bir cismin ağırlığını ortasına koymayı unutmak.</li><li>Menteşe kuvvetinin yönünü kiriş boyunca sanmak.</li><li>Gerilmede çap yerine yarıçapı kullanmayı unutmak ($A = \pi d^2/4$).</li></ul>
+<h2 id="sinav-tipi-sorular"><span class="bno">3.</span>Sınav tipi sorular</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Asılı tabela</div>
+<p>Ağırlığı 300 N olan bir tabela, iki iple tavana asılı. Sol ip düşeyle 30°, sağ ip düşeyle 60° açı yapıyor. İplerdeki gerilmeler nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yatay: $T_1\sin30° = T_2\sin60°$. Düşey: $T_1\cos30° + T_2\cos60° = 300$.</p>
+<p>Birinciden $T_1 = T_2(0.866/0.50) = 1.732T_2$. İkinciye: $1.732T_2(0.866) + 0.50T_2 = 2.0T_2 = 300$:</p>
+<div class="formul">\[T_2 = 150\ \text{N}, \qquad T_1 = 260\ \text{N}\]</div>
+<p>Düşeye yakın ip yükün daha büyük kısmını taşır.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Kolda tork</div>
+<p>Kolunu dirsekten 90° bükerek elinde 50 N'luk bir ağırlık tutan bir kişide, ön kol (ağırlığı 15 N, ağırlık merkezi dirsekten 15 cm uzakta) yatay duruyor. Pazı kası, dirsekten 4.0 cm uzaktan ön kola düşey yukarı bağlı; el dirsekten 35 cm uzakta. Kasın kuvveti nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Torkları dirsek eklemine göre al (eklem kuvveti yok olur):</p>
+<div class="formul">\[F_k(0.040) = 15(0.15) + 50(0.35) = 2.25 + 17.5 \ \Rightarrow\ F_k = 494\ \text{N}\]</div>
+<p>Kas, tutulan ağırlığın yaklaşık 10 katı kuvvet üretmek zorundadır; çünkü moment kolu çok kısadır.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Devrilme</div>
+<p>Tabanı 0.60 m genişliğinde, yüksekliği 1.8 m olan düzgün bir dolap (ağırlığı 400 N) zeminde duruyor. Üst kenarından yatay bir kuvvetle itiliyor. Kaymadığını varsayarak dolabın devrilmeye başlaması için gereken en küçük kuvvet nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Devrilme anında dolap ön alt köşesi üzerinde dönmeye başlar; zemin kuvvetinin tamamı bu köşededir. Torkları bu köşeye göre al:</p>
+<div class="formul">\[F(1.8) = 400(0.30) \ \Rightarrow\ F = 67\ \text{N}\]</div>
+<p>(Kayma olmaması için $\mu_s \ge 67/400 = 0.17$ olmalı.)</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>10 m uzunluğundaki 500 N'luk düzgün bir köprü iki ucundan destekleniyor; 800 N'luk bir kişi sol uçtan 3 m uzakta. Destek kuvvetleri nedir?</li><li>Bir tele asılı yük iki katına çıkarılırsa (elastik sınır içinde) uzama ne olur?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Sol uca göre tork: $N_s(10) = 500(5) + 800(3) \Rightarrow N_s = 490$ N. $N_{\text{sol}} = 1300 - 490 = 810$ N.</li><li>Uzama yükle doğru orantılı: iki katına çıkar.</li></ol></div></section>
+</section>
+<footer class="alt">Kişisel çalışma notu · Akdeniz Üniversitesi Kimya Bölümü Fizik 1 dersi için · Bölüm sırası ve sorular Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> (Bölüm 1–9) esas alınarak hazırlandı · g = 10 m/s² · Hoca onayından geçmemiştir.</footer>
+</body></html>

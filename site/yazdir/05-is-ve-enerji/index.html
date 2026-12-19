@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="description" content="Karaoğlu, Bölüm 5 · İş, kinetik enerji ve iş–enerji teoremi; yay kuvveti; güç; potansiyel enerji ve mekanik enerjinin korunumu; sürtünmeli sistemler ve enerji diyagramları; kütle çekim potansiyel enerjisi ve kurtulma hızı.">
+<title>Ünite 5: İş ve enerji · yazdır · Fizik 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="../../stil.css">
+<script defer src="../../site.js"></script>
+</head><body class="baski">
+<header class="serit"><a class="ad" href="../../">Fizik 1<small>Mekanik · çalışma notları</small></a><nav aria-label="Ana menü"><a href="../../">Dersler</a><a href="../../yazdir/" aria-current="page">Yazdır</a></nav></header>
+<div class="baski-arac"><button type="button" onclick="window.print()">Yazdır / PDF olarak kaydet</button><span>Tarayıcının yazdırma penceresinde <b>Hedef: PDF olarak kaydet</b>, kâğıt A4, <b>Arka plan grafikleri</b> açık seçin.</span></div><section class="kapak">
+<div class="ust">Fizik 1 · Mekanik · çalışma notu</div>
+<div class="kapak-no">Ünite 5</div>
+<h1>İş ve enerji</h1>
+<p>Karaoğlu, Bölüm 5 · İş, kinetik enerji ve iş–enerji teoremi; yay kuvveti; güç; potansiyel enerji ve mekanik enerjinin korunumu; sürtünmeli sistemler ve enerji diyagramları; kütle çekim potansiyel enerjisi ve kurtulma hızı.</p>
+<ol><li>Sabit kuvvetin yaptığı iş</li><li>Değişken kuvvetin işi ve yay kuvveti</li><li>Kinetik enerji, iş–enerji teoremi ve güç</li><li>Potansiyel enerji ve mekanik enerjinin korunumu</li><li>Sürtünmeli sistemler ve enerji diyagramları</li><li>Kitap testi (Bölüm 5)</li><li>Kitap problemleri (Bölüm 5) çözümleri</li><li>Ünite özeti ve sınav tipi sorular</li></ol>
+<p class="kapak-alt">Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> Bölüm 5 esas alınarak hazırlanmış kişisel çalışma notudur; hoca onayından geçmemiştir. Kitaptaki gibi g = 10 m/s² alınmıştır.</p>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 1</div>
+<h1>Sabit kuvvetin yaptığı iş</h1><p class="oz">İşin fizikteki tanımı, skaler çarpımla ifadesi, pozitif, negatif ve sıfır iş, net iş.</p>
+<div class="metin"><h2 id="enerji-yaklasimi-neden-gerekli"><span class="bno">1.</span>Enerji yaklaşımı neden gerekli</h2>
+<p>Newton yasaları her mekanik problemi çözebilir, ama kuvvet konumla değişiyorsa ya da yol karmaşıksa ivmeyi adım adım izlemek çok zorlaşır. <strong>Enerji yaklaşımı</strong> başlangıç ve bitiş durumlarını, aradaki ayrıntıya girmeden ilişkilendirir. Bunun ilk kavramı <strong>iştir</strong>.</p>
+<h2 id="i-sin-tanimi"><span class="bno">2.</span>İşin tanımı</h2>
+<p>Bir cisme etki eden sabit $\vec F$ kuvvetinin, cisim $\Delta\vec r$ kadar yer değiştirirken yaptığı iş:</p>
+<div class="formul">\[W = F\,\Delta r\cos\theta = \vec F\cdot\Delta\vec r\]</div>
+<p>$\theta$, kuvvet ile yer değiştirme arasındaki açıdır. İş <strong>skalerdir</strong>; birimi joule'dür: $1\ \text{J} = 1\ \text{N·m}$.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 460 243" width="460" xmlns="http://www.w3.org/2000/svg" role="img"><title>Yatayla θ açısı yapan kuvvetin işi</title><polygon points="6.0,176.0 454.0,176.0 454.0,164.1 6.0,164.1" class="a9" stroke="none"/>
+<polyline points="6.0,164.1 454.0,164.1" class="k0" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="32.4,164.1 111.4,164.1 111.4,104.8 32.4,104.8" class="k9 bos" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="243.2,164.1 322.2,164.1 322.2,104.8 243.2,104.8" class="k0 beyaz" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="391.1,134.5 391.1,71.9" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="282.7" y1="134.5" x2="384.6" y2="134.5" class="k1" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="391.1,134.5 383.1,138.7 383.1,130.2" class="d1"/>
+<line x1="282.7" y1="134.5" x2="383.8" y2="76.1" class="k1" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="391.1,71.9 385.3,81.7 379.7,72.0" class="d1"/>
+<polyline points="328.8,134.5 328.8,134.1 328.8,133.7 328.8,133.3 328.8,132.9 328.8,132.5 328.8,132.1 328.7,131.7 328.7,131.3 328.7,130.9 328.6,130.5 328.6,130.1 328.6,129.6 328.5,129.2 328.5,128.9 328.4,128.5 328.4,128.1 328.3,127.7 328.3,127.3 328.2,126.9 328.1,126.5 328.1,126.1 328.0,125.7 327.9,125.3 327.8,124.9 327.7,124.5 327.6,124.1 327.5,123.7 327.5,123.3 327.4,122.9 327.3,122.5 327.1,122.1 327.0,121.8 326.9,121.4 326.8,121.0 326.7,120.6 326.6,120.2 326.4,119.8 326.3,119.5 326.2,119.1 326.0,118.7 325.9,118.3 325.8,117.9 325.6,117.6 325.5,117.2 325.3,116.8 325.2,116.5 325.0,116.1 324.8,115.7 324.7,115.3 324.5,115.0 324.3,114.6 324.2,114.3 324.0,113.9 323.8,113.5 323.6,113.2 323.4,112.8 323.2,112.5 323.0,112.1 322.8,111.8 322.6,111.4" class="k0" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340.7" y="121.3" class="v" text-anchor="start" dominant-baseline="middle">θ</text>
+<text x="397.7" y="71.9" class="v c1" text-anchor="start" dominant-baseline="middle">F</text>
+<text x="356.7" y="150.9" class="v c1" text-anchor="middle" dominant-baseline="middle">F cos θ</text>
+<line x1="71.9" y1="203.6" x2="275.2" y2="203.6" class="k3" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="282.7,203.6 273.7,208.5 273.7,198.8" class="d3"/>
+<text x="177.3" y="222.1" class="v c3" text-anchor="middle" dominant-baseline="middle">d</text></svg><figcaption><b>Şekil 5.1</b> Yatayla $\theta$ açısı yapan $\vec F$ kuvvetiyle çekilen blok $d$ kadar ilerliyor. İş yapan, kuvvetin yer değiştirme doğrultusundaki bileşeni $F\cos\theta$'dır; düşey bileşen iş yapmaz.</figcaption></figure>
+<p>Fizikteki iş, günlük dildeki "yorulmak"tan farklıdır. Ağır bir valizi hiç kıpırdatmadan tutan kişi yorulur ama valize <strong>iş yapmaz</strong> ($\Delta r = 0$). Valizi yatay olarak taşırken de taşıyan kuvvet (yukarı) yer değiştirmeye (yatay) dik olduğu için iş sıfırdır.</p>
+<h2 id="i-sin-isareti"><span class="bno">3.</span>İşin işareti</h2>
+<div class="tablo"><table><thead><tr><th>Açı</th><th>İş</th><th>Örnek</th></tr></thead><tbody><tr><td>$0 \le \theta &lt; 90°$</td><td>pozitif</td><td>çekilen kızakta çekme kuvveti</td></tr><tr><td>$\theta = 90°$</td><td>sıfır</td><td>yatay harekette normal kuvvet, ağırlık; dairesel harekette merkezcil kuvvet</td></tr><tr><td>$90° &lt; \theta \le 180°$</td><td>negatif</td><td>kinetik sürtünme, yukarı atılan topa yerçekimi</td></tr></tbody></table></div>
+<p>Pozitif iş cisme enerji aktarır, negatif iş cisimden enerji alır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Elektrikli süpürge</div>
+<p>Bir kişi elektrikli süpürgeyi, yatayla 30° açı yapan sapından 50 N kuvvetle iterek yatay olarak 3.0 m ilerletiyor. Kuvvetin yaptığı iş nedir? Normal kuvvet ve ağırlık ne kadar iş yapar?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[W_F = F\,d\cos\theta = 50(3.0)\cos30° = 130\ \text{J}\]</div>
+<p>Normal kuvvet ve ağırlık düşeydir, yer değiştirme yataydır: $\theta = 90°$, ikisinin işi de sıfırdır.</p>
+</div>
+</div>
+<h2 id="net-is"><span class="bno">4.</span>Net iş</h2>
+<p>Bir cisme birden fazla kuvvet etki ediyorsa <strong>net iş</strong>, her kuvvetin yaptığı işlerin cebirsel toplamıdır; bu, net kuvvetin yaptığı işe eşittir:</p>
+<div class="formul">\[W_{\text{net}} = \sum W_i = \left(\sum\vec F\right)\cdot\Delta\vec r\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Kızak</div>
+<p>40 kg'lık bir kızak, yatayla 20° açı yapan iple 120 N kuvvetle 10 m çekiliyor. Kızakla kar arasında $\mu_k = 0.20$. Her kuvvetin işini ve net işi bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>İpin düşey bileşeni normal kuvveti azaltır: $N = mg - F\sin20° = 400 - 41.0 = 359$ N. Sürtünme $f_k = 0.20(359) = 71.8$ N.</p>
+<ul><li>Çekme: $W_F = 120(10)\cos20° = 1128$ J</li><li>Sürtünme: $W_f = 71.8(10)\cos180° = -718$ J</li><li>Ağırlık ve normal kuvvet: 0</li></ul>
+<p>$W_{\text{net}} = 1128 - 718 = 410$ J. Bu enerji kızağın kinetik enerjisini artırır (3. bölüm).</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>5 kg'lık bir kutu 2 m yukarı kaldırılıyor. Yerçekiminin yaptığı iş nedir?</li><li>Ay'ı yörüngesinde tutan çekim kuvveti iş yapar mı?</li><li>$\vec F = (3\hat\imath + 4\hat\jmath)$ N kuvveti etki ederken cisim $\Delta\vec r = (2\hat\imath - \hat\jmath)$ m yer değiştiriyor. İş nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Yerçekimi aşağı, yer değiştirme yukarı ($\theta = 180°$): $W = -mgh = -5(10)(2) = -100$ J.</li><li>Dairesel yörüngede kuvvet her an hıza (yer değiştirmeye) diktir; iş yapmaz. Bu yüzden Ay'ın sürati sabittir.</li><li>$W = \vec F\cdot\Delta\vec r = 6 - 4 = 2$ J.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 2</div>
+<h1>Değişken kuvvetin işi ve yay kuvveti</h1><p class="oz">İş, kuvvet–konum grafiğinin altındaki alandır; Hooke yasası ve yayın yaptığı iş.</p>
+<div class="metin"><h2 id="kuvvet-konumla-degisirse"><span class="bno">1.</span>Kuvvet konumla değişirse</h2>
+<p>Kuvvet yol boyunca değişiyorsa $W = F\Delta x$ kullanılamaz. Yol küçük parçalara bölünür, her parçada kuvvet sabit sayılır ve küçük işler toplanır. Parçalar sonsuz küçültülünce toplam integrale dönüşür:</p>
+<div class="formul">\[W = \int_{x_i}^{x_s} F_x\,dx\]</div>
+<p>Grafikteki anlamı: <strong>iş, $F$–$x$ grafiğinin altındaki alandır.</strong></p>
+<h2 id="yay-kuvveti-hooke-yasasi"><span class="bno">2.</span>Yay kuvveti: Hooke yasası</h2>
+<p>Bir yay doğal uzunluğundan $x$ kadar gerilir ya da sıkıştırılırsa, uzama küçük olduğu sürece uyguladığı kuvvet:</p>
+<div class="formul">\[F_y = -k\,x\]</div>
+<p>$k$, <strong>yay sabitidir</strong> (N/m); yayın sertliğini ölçer. Eksi işareti, yay kuvvetinin her zaman yayı doğal uzunluğuna döndürecek yönde olduğunu gösterir: gerilmiş yay çeker, sıkışmış yay iter. Bu tür kuvvete <strong>geri getirici kuvvet</strong> denir; Ünite 9'daki salınımların kaynağı budur.</p>
+<h2 id="yayin-yaptigi-is"><span class="bno">3.</span>Yayın yaptığı iş</h2>
+<p>Yay $x_i$ konumundan $x_s$ konumuna giderken yay kuvvetinin yaptığı iş:</p>
+<div class="formul">\[W_y = \int_{x_i}^{x_s}(-kx)\,dx = \tfrac12 k x_i^2 - \tfrac12 k x_s^2\]</div>
+<p>Yayı denge konumundan ($x = 0$) $x_m$ kadar germek için dışarıdan uygulanan kuvvet ($F_{\text{uyg}} = +kx$) ise pozitif iş yapar:</p>
+<div class="formul">\[W_{\text{uyg}} = \tfrac12 k x_m^2\]</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 380 240" width="380" xmlns="http://www.w3.org/2000/svg" role="img"><title>Yayı germek için yapılan iş: üçgenin alanı</title><polygon points="40.0,214.0 304.3,214.0 304.3,52.9" class="a4" stroke="none"/>
+<line x1="40.0" y1="214.0" x2="359.5" y2="214.0" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="366.0,214.0 358.0,218.0 358.0,210.0" class="d9"/>
+<line x1="40.0" y1="214.0" x2="40.0" y2="16.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="40.0,10.0 44.0,18.0 36.0,18.0" class="d9"/>
+<line x1="304.3" y1="211.0" x2="304.3" y2="217.0" class="k9" stroke-width="1.2"/>
+<text x="304.3" y="227.0" class="s" text-anchor="middle" dominant-baseline="middle">x<tspan baseline-shift="sub" font-size="72%">m</tspan></text>
+<line x1="37.0" y1="52.9" x2="43.0" y2="52.9" class="k9" stroke-width="1.2"/>
+<text x="33.0" y="52.9" class="s" text-anchor="end" dominant-baseline="middle">kx<tspan baseline-shift="sub" font-size="72%">m</tspan></text>
+<text x="366.0" y="203.0" class="t" text-anchor="end" dominant-baseline="middle">x</text>
+<text x="49.0" y="14.0" class="t" text-anchor="start" dominant-baseline="middle">F<tspan baseline-shift="sub" font-size="72%">uyg</tspan></text>
+<polyline points="40.0,214.0 41.0,213.4 42.1,212.7 43.1,212.1 44.1,211.5 45.1,210.9 46.2,210.2 47.2,209.6 48.2,209.0 49.3,208.4 50.3,207.7 51.3,207.1 52.3,206.5 53.4,205.9 54.4,205.2 55.4,204.6 56.4,204.0 57.5,203.4 58.5,202.7 59.5,202.1 60.6,201.5 61.6,200.8 62.6,200.2 63.6,199.6 64.7,199.0 65.7,198.3 66.7,197.7 67.8,197.1 68.8,196.5 69.8,195.8 70.8,195.2 71.9,194.6 72.9,194.0 73.9,193.3 74.9,192.7 76.0,192.1 77.0,191.5 78.0,190.8 79.1,190.2 80.1,189.6 81.1,188.9 82.1,188.3 83.2,187.7 84.2,187.1 85.2,186.4 86.3,185.8 87.3,185.2 88.3,184.6 89.3,183.9 90.4,183.3 91.4,182.7 92.4,182.1 93.5,181.4 94.5,180.8 95.5,180.2 96.5,179.6 97.6,178.9 98.6,178.3 99.6,177.7 100.6,177.0 101.7,176.4 102.7,175.8 103.7,175.2 104.8,174.5 105.8,173.9 106.8,173.3 107.8,172.7 108.9,172.0 109.9,171.4 110.9,170.8 112.0,170.2 113.0,169.5 114.0,168.9 115.0,168.3 116.1,167.7 117.1,167.0 118.1,166.4 119.2,165.8 120.2,165.1 121.2,164.5 122.2,163.9 123.3,163.3 124.3,162.6 125.3,162.0 126.3,161.4 127.4,160.8 128.4,160.1 129.4,159.5 130.5,158.9 131.5,158.3 132.5,157.6 133.5,157.0 134.6,156.4 135.6,155.8 136.6,155.1 137.7,154.5 138.7,153.9 139.7,153.2 140.7,152.6 141.8,152.0 142.8,151.4 143.8,150.7 144.8,150.1 145.9,149.5 146.9,148.9 147.9,148.2 149.0,147.6 150.0,147.0 151.0,146.4 152.0,145.7 153.1,145.1 154.1,144.5 155.1,143.9 156.2,143.2 157.2,142.6 158.2,142.0 159.2,141.3 160.3,140.7 161.3,140.1 162.3,139.5 163.4,138.8 164.4,138.2 165.4,137.6 166.4,137.0 167.5,136.3 168.5,135.7 169.5,135.1 170.5,134.5 171.6,133.8 172.6,133.2 173.6,132.6 174.7,132.0 175.7,131.3 176.7,130.7 177.7,130.1 178.8,129.4 179.8,128.8 180.8,128.2 181.9,127.6 182.9,126.9 183.9,126.3 184.9,125.7 186.0,125.1 187.0,124.4 188.0,123.8 189.0,123.2 190.1,122.6 191.1,121.9 192.1,121.3 193.2,120.7 194.2,120.1 195.2,119.4 196.2,118.8 197.3,118.2 198.3,117.5 199.3,116.9 200.4,116.3 201.4,115.7 202.4,115.0 203.4,114.4 204.5,113.8 205.5,113.2 206.5,112.5 207.6,111.9 208.6,111.3 209.6,110.7 210.6,110.0 211.7,109.4 212.7,108.8 213.7,108.2 214.7,107.5 215.8,106.9 216.8,106.3 217.8,105.6 218.9,105.0 219.9,104.4 220.9,103.8 221.9,103.1 223.0,102.5 224.0,101.9 225.0,101.3 226.1,100.6 227.1,100.0 228.1,99.4 229.1,98.8 230.2,98.1 231.2,97.5 232.2,96.9 233.3,96.3 234.3,95.6 235.3,95.0 236.3,94.4 237.4,93.7 238.4,93.1 239.4,92.5 240.4,91.9 241.5,91.2 242.5,90.6 243.5,90.0 244.6,89.4 245.6,88.7 246.6,88.1 247.6,87.5 248.7,86.9 249.7,86.2 250.7,85.6 251.8,85.0 252.8,84.4 253.8,83.7 254.8,83.1 255.9,82.5 256.9,81.8 257.9,81.2 258.9,80.6 260.0,80.0 261.0,79.3 262.0,78.7 263.1,78.1 264.1,77.5 265.1,76.8 266.1,76.2 267.2,75.6 268.2,75.0 269.2,74.3 270.3,73.7 271.3,73.1 272.3,72.5 273.3,71.8 274.4,71.2 275.4,70.6 276.4,69.9 277.5,69.3 278.5,68.7 279.5,68.1 280.5,67.4 281.6,66.8 282.6,66.2 283.6,65.6 284.6,64.9 285.7,64.3 286.7,63.7 287.7,63.1 288.8,62.4 289.8,61.8 290.8,61.2 291.8,60.6 292.9,59.9 293.9,59.3 294.9,58.7 296.0,58.0 297.0,57.4 298.0,56.8 299.0,56.2 300.1,55.5 301.1,54.9 302.1,54.3 303.1,53.7 304.2,53.0 305.2,52.4 306.2,51.8 307.3,51.2 308.3,50.5 309.3,49.9 310.3,49.3 311.4,48.7 312.4,48.0 313.4,47.4 314.5,46.8 315.5,46.1 316.5,45.5 317.5,44.9 318.6,44.3 319.6,43.6 320.6,43.0 321.7,42.4 322.7,41.8 323.7,41.1 324.7,40.5 325.8,39.9 326.8,39.3 327.8,38.6 328.8,38.0 329.9,37.4 330.9,36.8 331.9,36.1 333.0,35.5 334.0,34.9 335.0,34.2 336.0,33.6 337.1,33.0 338.1,32.4 339.1,31.7 340.2,31.1 341.2,30.5 342.2,29.9 343.2,29.2 344.3,28.6 345.3,28.0 346.3,27.4 347.4,26.7 348.4,26.1" class="k4" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="304.3,214.0 304.3,52.9" class="k4" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="40.0,52.9 304.3,52.9" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="211.8" y="171.1" class="v" text-anchor="middle" dominant-baseline="middle">W = ½ k x<tspan baseline-shift="sub" font-size="72%">m</tspan><tspan baseline-shift="super" font-size="72%">2</tspan></text>
+<text x="304.3" y="18.1" class="t c4" text-anchor="end" dominant-baseline="middle">eğim = k</text></svg><figcaption><b>Şekil 5.2</b> Yayı yavaşça germek için gereken kuvvet uzamayla doğru orantılı artar. Yapılan iş, doğrunun altındaki üçgenin alanıdır: $\tfrac12 \cdot x_m \cdot kx_m$.</figcaption></figure>
+<div class="dikkat"><div class="kutu-bas">Dikkat</div>
+<p>$\tfrac12 kx^2$ formülünde $x$, <strong>doğal uzunluktan</strong> ölçülen uzama ya da sıkışmadır, yayın toplam boyu değildir. Ayrıca iş uzamanın karesiyle artar: 2 cm germek 1 cm germekten 4 kat fazla iş ister.</p>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Yay sabitini ölçmek</div>
+<p>Düşey asılı bir yayın ucuna 0.55 kg'lık bir kütle asılınca yay 2.0 cm uzuyor. (a) Yay sabiti nedir? (b) Yayı doğal uzunluğundan 4.0 cm germek için ne kadar iş gerekir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) Dengede yay kuvveti ağırlığı dengeler: $kx = mg$.</p>
+<div class="formul">\[k = \frac{0.55(10)}{0.020} = 275\ \text{N/m}\]</div>
+<p>(b)</p>
+<div class="formul">\[W = \tfrac12 k x^2 = \tfrac12(275)(0.040)^2 = 0.22\ \text{J}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Grafikten iş</div>
+<p>Bir cisme etki eden kuvvet $x = 0$ ile $4$ m arasında düzgün olarak 0'dan 6 N'a çıkıyor, $4$ ile $8$ m arasında 6 N sabit kalıyor. 0–8 m arasında yapılan iş nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Alanlar: üçgen $\tfrac12(4)(6) = 12$ J, dikdörtgen $4 \times 6 = 24$ J. Toplam $W = 36$ J.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>$k = 400$ N/m olan bir yay 5 cm sıkıştırılmış. Yayın kuvveti ve depolanan enerji nedir?</li><li>Bir yay 3 cm'den 6 cm uzamaya getiriliyor ($k = 200$ N/m). Dış kuvvetin işi nedir?</li><li>$F(x) = 3x^2$ (N) kuvvetinin $x = 0$'dan $x = 2$ m'ye kadar yaptığı iş nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$F = kx = 20$ N; $\tfrac12 kx^2 = \tfrac12(400)(0.05)^2 = 0.5$ J.</li><li>$\tfrac12(200)(0.06^2 - 0.03^2) = 100(0.0027) = 0.27$ J.</li><li>$W = \int_0^2 3x^2\,dx = x^3\big|_0^2 = 8$ J.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 3</div>
+<h1>Kinetik enerji, iş–enerji teoremi ve güç</h1><p class="oz">Net iş kinetik enerjideki değişime eşittir; güç, iş yapma hızıdır.</p>
+<div class="metin"><h2 id="kinetik-enerji"><span class="bno">1.</span>Kinetik enerji</h2>
+<p>Hareket eden bir cismin, hareketinden dolayı sahip olduğu enerjiye <strong>kinetik enerji</strong> denir:</p>
+<div class="formul">\[K = \tfrac12 m v^2\]</div>
+<p>Kinetik enerji skalerdir, hiçbir zaman negatif değildir ve hızın <strong>karesiyle</strong> artar: hız iki katına çıkınca kinetik enerji dört katına çıkar.</p>
+<h2 id="i-s-enerji-teoremi"><span class="bno">2.</span>İş–enerji teoremi</h2>
+<p>Sabit net kuvvet altında $v_s^2 = v_i^2 + 2a\Delta x$ bağıntısı $m/2$ ile çarpılırsa $\tfrac12 mv_s^2 - \tfrac12 mv_i^2 = ma\,\Delta x = F_{\text{net}}\Delta x$ çıkar. Sonuç değişken kuvvetler için de geçerlidir:</p>
+<div class="formul">\[W_{\text{net}} = \Delta K = K_s - K_i\]</div>
+<div class="not"><div class="kutu-bas">İş–enerji teoremi</div>
+<p>Bir parçacık üzerine yapılan <strong>net iş</strong>, kinetik enerjisindeki değişime eşittir. Net iş pozitifse cisim hızlanır, negatifse yavaşlar, sıfırsa sürati değişmez.</p>
+</div>
+<p>Teorem ivme ya da zaman sormaz; yalnızca kuvvetleri, yer değiştirmeyi ve hızları ilişkilendirir. Bu yüzden "hangi hızla", "ne kadar yol" sorularında Newton yasalarından çok daha kısadır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Çekilen blok</div>
+<p>6.0 kg'lık bir blok sürtünmesiz yatay zeminde durgun hâldeyken 12 N'luk yatay sabit kuvvetle 3.0 m çekiliyor. Son hızı nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Net iş yalnızca çekme kuvvetinin işidir: $W = 12(3.0) = 36$ J.</p>
+<div class="formul">\[36 = \tfrac12(6.0)v^2 - 0 \ \Rightarrow\ v = \sqrt{12} = 3.5\ \text{m/s}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Önceki bölümdeki kızak</div>
+<ol><li>bölümdeki kızak (40 kg) durgun hâlden başlıyorsa, 10 m sonraki hızı nedir? Net iş 410 J bulmuştuk.</li></ol>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[410 = \tfrac12(40)v^2 \ \Rightarrow\ v = \sqrt{20.5} = 4.5\ \text{m/s}\]</div>
+</div>
+</div>
+<h2 id="guc"><span class="bno">3.</span>Güç</h2>
+<p>Aynı iş farklı sürelerde yapılabilir: bir asansör ve merdiven aynı kişiyi aynı yüksekliğe çıkarır ama farklı hızda. <strong>Güç</strong>, iş yapma (enerji aktarma) hızıdır:</p>
+<div class="formul">\[P_{\text{ort}} = \frac{W}{\Delta t}, \qquad P = \frac{dW}{dt} = \vec F\cdot\vec v\]</div>
+<p>Birimi watt'tır: $1\ \text{W} = 1\ \text{J/s}$. Sık kullanılan bir başka birim beygir gücüdür: $1\ \text{hp} = 746\ \text{W}$. Elektrik faturalarındaki <strong>kilowatt-saat</strong> (kWh) ise bir <strong>enerji</strong> birimidir: $1\ \text{kWh} = 3.6\times10^6$ J.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Asansör motoru</div>
+<p>Yüküyle birlikte 1800 kg olan bir asansör, 4000 N'luk sabit sürtünmeye karşı 3.0 m/s sabit hızla yukarı çıkıyor. Motorun gücü nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Sabit hız: net kuvvet sıfır. Motorun kuvveti ağırlık ve sürtünmeyi dengeler:</p>
+<div class="formul">\[F = mg + f = 1800(10) + 4000 = 22\,000\ \text{N}\]</div>
+<div class="formul">\[P = Fv = 22\,000 \times 3.0 = 6.6\times10^4\ \text{W} = 66\ \text{kW}\]</div>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>1000 kg'lık bir otomobilin hızı 10 m/s'den 20 m/s'ye çıkıyor. Net iş nedir?</li><li>Sürtünme 2.0 kg'lık bir diski 10 m/s'den durduruyor. Sürtünmenin işi nedir?</li><li>70 kg'lık biri 10 s'de 15 m yüksekliğe merdivenle çıkıyor. Ortalama gücü nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\Delta K = \tfrac12(1000)(400 - 100) = 150\,000$ J = 150 kJ.</li><li>$W = \Delta K = 0 - \tfrac12(2)(100) = -100$ J.</li><li>$P = mgh/t = 70(10)(15)/10 = 1050$ W ≈ 1.4 hp.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 4</div>
+<h1>Potansiyel enerji ve mekanik enerjinin korunumu</h1><p class="oz">Korunumlu kuvvetler, çekim ve esneklik potansiyel enerjisi, mekanik enerjinin korunumu ve kuvvet ile potansiyel arasındaki ilişki.</p>
+<div class="metin"><h2 id="korunumlu-kuvvetler"><span class="bno">1.</span>Korunumlu kuvvetler</h2>
+<p>Bir kuvvetin yaptığı iş yalnızca başlangıç ve bitiş noktalarına bağlı, izlenen yola bağlı değilse o kuvvete <strong>korunumlu kuvvet</strong> denir. Eşdeğer tanım: kapalı bir yol boyunca yaptığı iş sıfırdır.</p>
+<ul><li><strong>Korunumlu:</strong> yerçekimi, yay kuvveti, elektrik kuvveti.</li><li><strong>Korunumsuz:</strong> kinetik sürtünme, hava direnci, itme ve çekme kuvvetleri. Sürtünmenin işi yolun uzunluğuna bağlıdır: bir kutuyu A'dan B'ye dolambaçlı yoldan itmek daha çok enerji harcatır.</li></ul>
+<p>Korunumlu bir kuvvet için <strong>potansiyel enerji</strong> $U$ tanımlanabilir; kuvvetin yaptığı iş potansiyel enerjideki azalmaya eşittir:</p>
+<div class="formul">\[W_{\text{kor}} = -\Delta U = U_i - U_s\]</div>
+<h2 id="cekim-potansiyel-enerjisi"><span class="bno">2.</span>Çekim potansiyel enerjisi</h2>
+<p>Yeryüzü yakınında $m$ kütleli bir cisim $h$ kadar yükseltilirse yerçekimi $-mgh$ iş yapar; potansiyel enerji $mgh$ artar:</p>
+<div class="formul">\[U_g = m g y\]</div>
+<p>$y$, seçilen bir <strong>referans seviyesinden</strong> yüksekliktir. Referansı istediğin yere koyabilirsin (yer, masa, başlangıç noktası); fizikte önemli olan yalnızca $\Delta U$'dur ve referans seçimi onu değiştirmez.</p>
+<h2 id="kutle-cekim-potansiyel-enerjisi-ve-kurtulma-hizi"><span class="bno">3.</span>Kütle çekim potansiyel enerjisi ve kurtulma hızı</h2>
+<p>$mgy$ yalnızca yeryüzü yakınında geçerlidir. Dünya'dan çok uzaklaşan cisimler (uydular, roketler) için kitabın kullandığı genel ifade:</p>
+<div class="formul">\[U = -\frac{G M m}{r} \qquad (r \to \infty \text{ iken } U = 0)\]</div>
+<p>$r$, Dünya'nın merkezinden uzaklıktır. $U$ hep negatiftir ve uzaklaştıkça artar (sıfıra yaklaşır). $U$, uzaklıkla <strong>ters orantılıdır</strong>; uzaklığın karesiyle ters orantılı olan kuvvettir ($F = GMm/r^2$).</p>
+<p>Bir cismi yüzeyden $h$ yüksekliğine çıkarmak için gereken enerji:</p>
+<div class="formul">\[\Delta U = GMm\left(\frac{1}{R} - \frac{1}{R + h}\right)\]</div>
+<p>$h \ll R$ ise bu ifade $mgh$'ye indirgenir ($g = GM/R^2$).</p>
+<p><strong>Kurtulma hızı:</strong> Cismin geri düşmemesi için sonsuzda hızının en az sıfır olması gerekir. Enerji korunumu:</p>
+<div class="formul">\[\tfrac12 m v^2 - \frac{GMm}{R} = 0 \ \Rightarrow\ v_k = \sqrt{\frac{2GM}{R}} = 11.2\ \text{km/s (Dünya için)}\]</div>
+<p>Kurtulma hızı cismin kütlesine bağlı değildir.</p>
+<h2 id="esneklik-potansiyel-enerjisi"><span class="bno">4.</span>Esneklik potansiyel enerjisi</h2>
+<p>Doğal uzunluktan $x$ kadar gerilmiş ya da sıkıştırılmış yayda depolanan enerji:</p>
+<div class="formul">\[U_y = \tfrac12 k x^2\]</div>
+<h2 id="mekanik-enerjinin-korunumu"><span class="bno">5.</span>Mekanik enerjinin korunumu</h2>
+<p><strong>Mekanik enerji</strong>, kinetik ve potansiyel enerjinin toplamıdır: $E_{\text{mek}} = K + U$. Bir sistemde yalnızca korunumlu kuvvetler iş yapıyorsa iş–enerji teoremi $\Delta K = -\Delta U$ verir, yani:</p>
+<div class="formul">\[K_i + U_i = K_s + U_s\]</div>
+<div class="not"><div class="kutu-bas">Mekanik enerjinin korunumu</div>
+<p>Sürtünme gibi korunumsuz kuvvetlerin iş yapmadığı yalıtılmış bir sistemde mekanik enerji sabittir. Kinetik enerji ile potansiyel enerji birbirine dönüşür ama toplamları değişmez.</p>
+</div>
+<p>En önemli sonuçlardan biri: $h$ yüksekliğinden durgun hâlden düşen (ya da sürtünmesiz bir yoldan kayan) bir cismin hızı, <strong>yolun şekline bağlı değildir</strong>:</p>
+<div class="formul">\[v = \sqrt{2gh}\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Lunapark treni</div>
+<p>Sürtünmesiz bir lunapark rayında vagon 20 m yükseklikten durgun hâlden başlıyor. 5.0 m yükseklikteki bir tepeden hangi hızla geçer?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kütle sadeleşir: $mg(20) = \tfrac12 mv^2 + mg(5.0)$.</p>
+<div class="formul">\[v = \sqrt{2(10)(15)} = 17.3\ \text{m/s}\]</div>
+<p>Rayın şekli (virajlar, inişler) sonucu etkilemez; yalnızca yükseklik farkı önemlidir. Aynı soruyu Newton yasalarıyla çözmek, rayın her noktasındaki eğimi bilmeyi gerektirirdi.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Yaylı tüfek</div>
+<p>Yay sabiti 600 N/m olan bir oyuncak tüfeğin yayı 10 cm sıkıştırılıp 50 g'lık bir bilye düşey yukarı fırlatılıyor. Bilye, yayın sıkıştırılmış konumundan itibaren en fazla ne kadar yükselir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Referans: sıkışmış konum. Başlangıçta yalnızca yay enerjisi, tepede yalnızca çekim enerjisi var (hız sıfır):</p>
+<div class="formul">\[\tfrac12 k x^2 = m g h \ \Rightarrow\ h = \frac{\tfrac12(600)(0.10)^2}{0.050(10)} = \frac{3.0}{0.50} = 6.0\ \text{m}\]</div>
+</div>
+</div>
+<h2 id="kuvvet-ve-potansiyel-enerji"><span class="bno">6.</span>Kuvvet ve potansiyel enerji</h2>
+<p>Korunumlu kuvvet, potansiyel enerji fonksiyonunun eğiminden bulunur:</p>
+<div class="formul">\[F_x = -\frac{dU}{dx}\]</div>
+<p>Kontrol: $U = \tfrac12 kx^2$ için $F = -kx$ (Hooke yasası); $U = mgy$ için $F_y = -mg$ (ağırlık, aşağı). Kuvvet her zaman potansiyel enerjinin <strong>azaldığı</strong> yöne doğrudur.</p></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>2.0 kg'lık bir top 5.0 m yükseklikten bırakılıyor. Yere çarpmadan hemen önceki kinetik enerjisi ve hızı nedir?</li><li>Sürtünmesiz bir eğik düzlem ile aynı yükseklikteki dik bir uçurumdan düşen iki cisim yere hangi hızlarla varır?</li><li>1.0 m uzunluğundaki bir sarkaç düşeyle 60° açıdan bırakılıyor. En alt noktadaki hızı nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$K = mgh = 100$ J; $v = \sqrt{2gh} = 10$ m/s.</li><li>Aynı süratle: $v = \sqrt{2gh}$. Yönleri ve süreleri farklıdır.</li><li>Yükseklik farkı $h = L(1 - \cos60°) = 0.50$ m; $v = \sqrt{2(10)(0.50)} = 3.2$ m/s.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 5</div>
+<h1>Sürtünmeli sistemler ve enerji diyagramları</h1><p class="oz">Korunumsuz kuvvetler mekanik enerjiyi iç enerjiye dönüştürür; U(x) grafiğinden hareketi okumak.</p>
+<div class="metin"><h2 id="surtunme-varken-enerji"><span class="bno">1.</span>Sürtünme varken enerji</h2>
+<p>Kinetik sürtünme yalıtılmış sistemde mekanik enerjiyi <strong>iç enerjiye</strong> (ısınmaya) dönüştürür. Toplam enerji yine korunur ama mekanik enerji azalır:</p>
+<div class="formul">\[\Delta E_{\text{mek}} = \Delta K + \Delta U = -f_k\,d\]</div>
+<p>Dış kuvvetler de iş yapıyorsa genel denklem:</p>
+<div class="formul">\[K_i + U_i + W_{\text{dış}} - f_k d = K_s + U_s\]</div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Kayan kızak</div>
+<p>Bir kızak yatay karlı zeminde 8.0 m/s ile kaymaya başlıyor; $\mu_k = 0.20$. Ne kadar yol alıp durur?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yatay zeminde $U$ değişmez; bütün kinetik enerji sürtünmeyle harcanır: $\tfrac12 mv^2 = \mu_k mg\,d$.</p>
+<div class="formul">\[d = \frac{v^2}{2\mu_k g} = \frac{64}{2(0.20)(10)} = 16\ \text{m}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Sürtünmeli rampa</div>
+<p>3.0 kg'lık bir kasa, 30° eğimli 1.0 m uzunluğundaki bir rampanın tepesinden durgun hâlden kayıyor. Kasaya 5.0 N'luk sabit sürtünme kuvveti etki ediyor. Rampanın dibindeki hızı nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yükseklik $h = 1.0\sin30° = 0.50$ m.</p>
+<div class="formul">\[mgh - f d = \tfrac12 mv^2 \ \Rightarrow\ 3.0(10)(0.50) - 5.0(1.0) = 15 - 5.0 = 10\ \text{J}\]</div>
+<div class="formul">\[v = \sqrt{\frac{2(10)}{3.0}} = 2.6\ \text{m/s}\]</div>
+<p>Sürtünme olmasaydı $v = \sqrt{2gh} = 3.2$ m/s olurdu. 5.0 J iç enerjiye (ısıya) dönüştü.</p>
+</div>
+</div>
+<h2 id="enerji-diyagramlari"><span class="bno">2.</span>Enerji diyagramları</h2>
+<p>$U(x)$ grafiği bir parçacığın hareketi hakkında, denklem çözmeden çok şey söyler. Toplam enerji $E$ yatay bir çizgidir; her noktada $K = E - U(x)$.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 440 260" width="440" xmlns="http://www.w3.org/2000/svg" role="img"><title>Yay–kütle sisteminin enerji diyagramı</title><polygon points="10.0,218.5 88.8,218.5 88.8,8.0 10.0,8.0" class="a9" stroke="none"/>
+<polygon points="351.2,218.5 430.0,218.5 430.0,8.0 351.2,8.0" class="a9" stroke="none"/>
+<line x1="10.0" y1="218.5" x2="423.5" y2="218.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="430.0,218.5 422.0,222.5 422.0,214.5" class="d9"/>
+<line x1="220.0" y1="236.0" x2="220.0" y2="14.5" class="k9" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="220.0,8.0 224.0,16.0 216.0,16.0" class="d9"/>
+<line x1="88.8" y1="215.5" x2="88.8" y2="221.5" class="k9" stroke-width="1.2"/>
+<text x="88.8" y="231.5" class="s" text-anchor="middle" dominant-baseline="middle">−A</text>
+<line x1="220.0" y1="215.5" x2="220.0" y2="221.5" class="k9" stroke-width="1.2"/>
+<text x="220.0" y="231.5" class="s" text-anchor="middle" dominant-baseline="middle">0</text>
+<line x1="351.2" y1="215.5" x2="351.2" y2="221.5" class="k9" stroke-width="1.2"/>
+<text x="351.2" y="231.5" class="s" text-anchor="middle" dominant-baseline="middle">A</text>
+<text x="430.0" y="207.5" class="t" text-anchor="end" dominant-baseline="middle">x</text>
+<text x="229.0" y="12.0" class="t" text-anchor="start" dominant-baseline="middle">enerji</text>
+<polyline points="46.1,13.2 47.3,15.9 48.4,18.6 49.6,21.3 50.7,24.0 51.9,26.6 53.1,29.3 54.2,31.9 55.4,34.5 56.5,37.1 57.7,39.6 58.8,42.2 60.0,44.7 61.2,47.2 62.3,49.7 63.5,52.2 64.6,54.6 65.8,57.1 67.0,59.5 68.1,61.9 69.3,64.3 70.4,66.6 71.6,69.0 72.8,71.3 73.9,73.6 75.1,75.9 76.2,78.2 77.4,80.4 78.6,82.7 79.7,84.9 80.9,87.1 82.0,89.3 83.2,91.4 84.4,93.6 85.5,95.7 86.7,97.8 87.8,99.9 89.0,102.0 90.2,104.0 91.3,106.1 92.5,108.1 93.6,110.1 94.8,112.0 95.9,114.0 97.1,116.0 98.3,117.9 99.4,119.8 100.6,121.7 101.7,123.5 102.9,125.4 104.1,127.2 105.2,129.0 106.4,130.8 107.5,132.6 108.7,134.4 109.9,136.1 111.0,137.8 112.2,139.6 113.3,141.2 114.5,142.9 115.7,144.6 116.8,146.2 118.0,147.8 119.1,149.4 120.3,151.0 121.5,152.5 122.6,154.1 123.8,155.6 124.9,157.1 126.1,158.6 127.3,160.1 128.4,161.5 129.6,163.0 130.7,164.4 131.9,165.8 133.0,167.1 134.2,168.5 135.4,169.8 136.5,171.2 137.7,172.5 138.8,173.8 140.0,175.0 141.2,176.3 142.3,177.5 143.5,178.7 144.6,179.9 145.8,181.1 147.0,182.3 148.1,183.4 149.3,184.5 150.4,185.6 151.6,186.7 152.8,187.8 153.9,188.8 155.1,189.9 156.2,190.9 157.4,191.9 158.6,192.8 159.7,193.8 160.9,194.7 162.0,195.7 163.2,196.6 164.4,197.4 165.5,198.3 166.7,199.2 167.8,200.0 169.0,200.8 170.1,201.6 171.3,202.4 172.5,203.1 173.6,203.9 174.8,204.6 175.9,205.3 177.1,206.0 178.3,206.6 179.4,207.3 180.6,207.9 181.7,208.5 182.9,209.1 184.1,209.7 185.2,210.3 186.4,210.8 187.5,211.3 188.7,211.8 189.9,212.3 191.0,212.8 192.2,213.2 193.3,213.6 194.5,214.0 195.7,214.4 196.8,214.8 198.0,215.2 199.1,215.5 200.3,215.8 201.5,216.1 202.6,216.4 203.8,216.7 204.9,216.9 206.1,217.1 207.2,217.4 208.4,217.5 209.6,217.7 210.7,217.9 211.9,218.0 213.0,218.1 214.2,218.2 215.4,218.3 216.5,218.4 217.7,218.4 218.8,218.5 220.0,218.5 221.2,218.5 222.3,218.4 223.5,218.4 224.6,218.3 225.8,218.2 227.0,218.1 228.1,218.0 229.3,217.9 230.4,217.7 231.6,217.5 232.8,217.4 233.9,217.1 235.1,216.9 236.2,216.7 237.4,216.4 238.6,216.1 239.7,215.8 240.9,215.5 242.0,215.2 243.2,214.8 244.3,214.4 245.5,214.0 246.7,213.6 247.8,213.2 249.0,212.8 250.1,212.3 251.3,211.8 252.5,211.3 253.6,210.8 254.8,210.3 255.9,209.7 257.1,209.1 258.3,208.5 259.4,207.9 260.6,207.3 261.7,206.6 262.9,206.0 264.1,205.3 265.2,204.6 266.4,203.9 267.5,203.1 268.7,202.4 269.9,201.6 271.0,200.8 272.2,200.0 273.3,199.2 274.5,198.3 275.6,197.4 276.8,196.6 278.0,195.7 279.1,194.7 280.3,193.8 281.4,192.8 282.6,191.9 283.8,190.9 284.9,189.9 286.1,188.8 287.2,187.8 288.4,186.7 289.6,185.6 290.7,184.5 291.9,183.4 293.0,182.3 294.2,181.1 295.4,179.9 296.5,178.7 297.7,177.5 298.8,176.3 300.0,175.0 301.2,173.8 302.3,172.5 303.5,171.2 304.6,169.8 305.8,168.5 307.0,167.1 308.1,165.8 309.3,164.4 310.4,163.0 311.6,161.5 312.8,160.1 313.9,158.6 315.1,157.1 316.2,155.6 317.4,154.1 318.5,152.5 319.7,151.0 320.9,149.4 322.0,147.8 323.2,146.2 324.3,144.6 325.5,142.9 326.7,141.2 327.8,139.6 329.0,137.8 330.1,136.1 331.3,134.4 332.5,132.6 333.6,130.8 334.8,129.0 335.9,127.2 337.1,125.4 338.3,123.5 339.4,121.7 340.6,119.8 341.7,117.9 342.9,116.0 344.1,114.0 345.2,112.0 346.4,110.1 347.5,108.1 348.7,106.1 349.8,104.0 351.0,102.0 352.2,99.9 353.3,97.8 354.5,95.7 355.6,93.6 356.8,91.4 358.0,89.3 359.1,87.1 360.3,84.9 361.4,82.7 362.6,80.4 363.8,78.2 364.9,75.9 366.1,73.6 367.2,71.3 368.4,69.0 369.6,66.6 370.7,64.3 371.9,61.9 373.0,59.5 374.2,57.1 375.4,54.6 376.5,52.2 377.7,49.7 378.8,47.2 380.0,44.7 381.2,42.2 382.3,39.6 383.5,37.1 384.6,34.5 385.8,31.9 386.9,29.3 388.1,26.6 389.3,24.0 390.4,21.3 391.6,18.6 392.7,15.9 393.9,13.2" class="k1" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="88.8,101.5 351.2,101.5" class="k2" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82.2" y="91.3" class="v c2" text-anchor="end" dominant-baseline="middle">E = ½kA<tspan baseline-shift="super" font-size="72%">2</tspan></text>
+<polyline points="288.9,218.5 288.9,186.2" class="k1" fill="none" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="288.9,186.2 288.9,101.5" class="k3" fill="none" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="296.8" y="202.3" class="v c1" text-anchor="start" dominant-baseline="middle">U</text>
+<text x="296.8" y="143.9" class="v c3" text-anchor="start" dominant-baseline="middle">K</text>
+<circle cx="88.8" cy="101.5" r="4" class="d2"/>
+<circle cx="351.2" cy="101.5" r="4" class="d2"/>
+<text x="390.6" y="66.5" class="v c1" text-anchor="end" dominant-baseline="middle">U(x) = ½kx<tspan baseline-shift="super" font-size="72%">2</tspan></text>
+<text x="49.4" y="25.5" class="t s" text-anchor="middle" dominant-baseline="middle">yasak</text>
+<text x="390.6" y="25.5" class="t s" text-anchor="middle" dominant-baseline="middle">yasak</text></svg><figcaption><b>Şekil 5.3</b> Yay–kütle sisteminde $U = \tfrac12 kx^2$ (mavi) ve toplam enerji $E$ (kırmızı). Bir noktada potansiyel enerji ile toplam enerji arasındaki fark kinetik enerjidir (yeşil). $U = E$ olan $\pm A$ noktalarında cisim durup döner; $|x| &gt; A$ bölgesi yasaktır, çünkü orada $K$ negatif olurdu.</figcaption></figure>
+<p>Diyagramdan okunanlar:</p>
+<ul><li><strong>Dönüş noktaları:</strong> $U(x) = E$ olan yerler; cisim burada durur ve geri döner.</li><li><strong>Yasak bölgeler:</strong> $U &gt; E$ olan yerler; kinetik enerji negatif olamayacağı için cisim buraya giremez.</li><li><strong>Kuvvet yönü:</strong> $F = -dU/dx$; kuvvet $U$'nun azaldığı yönü gösterir.</li><li><strong>Kararlı denge:</strong> $U$'nun minimum noktası. Cisim biraz itilirse geri getirici kuvvet onu dengeye döndürür (çukurdaki bilye).</li><li><strong>Kararsız denge:</strong> $U$'nun maksimum noktası. Küçük bir itme cismi dengeden uzaklaştırır (tepedeki bilye).</li><li><strong>Nötr denge:</strong> $U$ sabit; cisim nereye konursa orada kalır.</li></ul></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Sürtünmeli bir yüzeyde kayan cismin "kaybolan" enerjisi nereye gider?</li><li>$U(x) = x^3 - 3x$ (J) fonksiyonunun denge noktalarını bul ve kararlılıklarını belirt.</li><li>2 kg'lık bir blok 10 m/s ile kayıyor ve 4 m sonra 6 m/s'ye düşüyor. Sürtünme kuvveti nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Cismin ve yüzeyin iç enerjisine (sıcaklık artışına). Toplam enerji korunur, yalnızca mekanik enerji azalır.</li><li>$dU/dx = 3x^2 - 3 = 0 \Rightarrow x = \pm1$ m. $x = 1$'de $U$ minimum (kararlı), $x = -1$'de maksimum (kararsız).</li><li>$\Delta K = \tfrac12(2)(36 - 100) = -64$ J $= -f(4) \Rightarrow f = 16$ N.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 6</div>
+<h1>Kitap testi (Bölüm 5)</h1><p class="oz">Karaoğlu, Bölüm 5 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler (g = 10 m/s²).</p>
+<div class="metin"><h2 id="nasil-kullanilir"><span class="bno">1.</span>Nasıl kullanılır</h2>
+<p>Numaralar kitaptakiyle aynıdır. Kitap bu bölümde <strong>kütle çekim potansiyel enerjisini</strong> ($U = -GMm/r$) de işler; 13, 15, 16 ve 20. sorular onunla ilgilidir.</p></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li><strong>1.</strong> 2 kg, 2 m/s. Kinetik enerji?</li><li><strong>2.</strong> Hangisi yanlış? (a) Yola dik kuvvet iş yapmaz (b) Yola ters kuvvet negatif iş yapar (c) İş = yola paralel bileşen × yol (d) İş = yola dik bileşen × yol</li><li><strong>3.</strong> 2 kg, 4 m/s. Kinetik enerji?</li><li><strong>4.</strong> Net kuvvetin işi sıfır ise?</li><li><strong>5.</strong> Basit sarkaç için hangisi doğru? (a) En üstte potansiyel enerji minimum (b) En üstte kinetik enerji maksimum (c) En altta potansiyel enerji maksimum (d) En altta toplam enerji minimum</li><li><strong>6.</strong> Vinç 100 kg'ı 2 m/s ile çekiyor. Güç?</li><li><strong>7.</strong> Hangisinin işi büyük? (a) 10 N, 2 m (b) 5 N, 3 m (c) Halteri havada tutan (d) 20 kg'ı 1 m kaldıran</li><li><strong>8.</strong> Hangisi yanlış?</li><li><strong>9.</strong> Asansör sabit hızla yukarı çekiliyor. Asansör üzerinde yapılan iş?</li><li><strong>10.</strong> Duran cisimde net işi 2 katına çıkarırsan hız?</li><li><strong>11.</strong> Son hızın 4 katına çıkması için iş kaç kat?</li><li><strong>12.</strong> Yayı 1 cm uzatmak 5 J ise 2 cm için?</li><li><strong>13.</strong> Kütle çekim potansiyel enerjisi nerede sıfırdır?</li><li><strong>14.</strong> Kinetik enerji için hangisi doğru? (a) Hareket yönüne bağlı (b) Negatif olabilir (c) Daima pozitif (d) Her gözlemci için aynı</li><li><strong>15.</strong> Kütle çekim potansiyel enerjisi? (a) Uzaklığın karesiyle ters orantılı (b) Toplam kütleyle orantılı (c) Uzaklıkla ters orantılı (d) Kütleyle ters orantılı</li><li><strong>16.</strong> Uydunun yörünge yarıçapı iki katına çıkıyor. Potansiyel enerji?</li><li><strong>17.</strong> Fren yapan otomobilin kinetik enerjisi nereye gider?</li><li><strong>18.</strong> Kayan cisim için hangisi doğru? (a) Sürtünme iş yapmaz (b) Normal kuvvet iş yapmaz (c) Normal kuvvet negatif iş yapar (d) Sürtünme negatif iş yapar</li><li><strong>19.</strong> Hangisi yanlış?</li><li><strong>20.</strong> İki uydu, $r_1 &lt; r_2$. Kütle çekim potansiyel enerjileri?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li><strong>(b) 4 J.</strong> $\tfrac12(2)(2)^2$.</li><li><strong>(d).</strong></li><li><strong>(d) 16 J.</strong></li><li><strong>(a) Kinetik enerji sabit kalır</strong> (iş–enerji teoremi).</li><li><strong>Seçeneklerin hiçbiri doğru değil.</strong> Doğrusu: en üstte $U$ maksimum, $K$ minimum (sıfır); en altta $U$ minimum, $K$ maksimum; toplam enerji her yerde aynıdır. Soru büyük olasılıkla yanlış basılmış; sınavda bu dört gerçeği bilmen yeterli.</li><li><strong>(b) 2 kW.</strong> $P = Fv = mgv = 1000 \times 2$.</li><li><strong>(d) 200 J.</strong> (a) 20 J, (b) 15 J, (c) 0 (yer değiştirme yok).</li><li><strong>(d) Korunumsuz kuvvet için potansiyel enerji tanımlanabilir.</strong> Potansiyel enerji yalnız korunumlu kuvvetler için tanımlanır.</li><li><strong>(a) Sıfırdır</strong>: net iş, çünkü kinetik enerji değişmiyor. Ayrı ayrı bakarsak kablonun işi pozitif, yerçekiminin işi negatif ve eşit büyüklüktedir.</li><li><strong>(b) $\sqrt2$ katı.</strong> $W = \tfrac12mv^2$.</li><li><strong>(d) 16.</strong></li><li><strong>(d) 20 J.</strong> $W \propto x^2$.</li><li><strong>(b) Sonsuzda.</strong> $U = -GMm/r$, $r \to \infty$ iken $U \to 0$.</li><li><strong>(c).</strong> $K = \tfrac12mv^2 \geq 0$ (durgun cisimde sıfır). Yöne bağlı değildir; hız gözlemciye göre değiştiği için gözlemciye bağlıdır.</li><li><strong>(c).</strong> $U = -GMm/r$. (Karesiyle ters orantılı olan kuvvettir.)</li><li><strong>Büyüklüğü yarıya iner: (a) "2 kat azalır"</strong>, kitabın beklediği budur. İşaretiyle düşünürsen $U = -GMm/2r$ daha az negatiftir, yani $U$ aslında artar. Cevabı yazarken hangisini kastettiğini belirt.</li><li><strong>(a) Sürtünme kuvvetinin yaptığı işe</strong> (balata ve tekerleklerde ısıya).</li><li><strong>(b) ve (d) ikisi de doğrudur.</strong> Normal kuvvet harekete diktir; kinetik sürtünme harekete zıttır.</li><li><strong>(a) Sürtünme kuvveti korunumludur.</strong></li><li><strong>(a) $U_1 &lt; U_2$.</strong> İçteki uydunun $U$'su daha negatiftir.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 7</div>
+<h1>Kitap problemleri (Bölüm 5) çözümleri</h1><p class="oz">Karaoğlu, Bölüm 5 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.</p>
+<div class="metin"><h2 id="5-1-5-3-i-s-kinetik-enerji-guc"><span class="bno">1.</span>5.1–5.3 İş, kinetik enerji, güç</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Problem 5.1 · Üç kuvvetin işi</div>
+<p>5 m yatay yol. $F_1 = 10$ N yatayla 30° (ileri, yukarı); $F_2 = 6$ N yatayla 53° (geriye, yukarı); $F_3 = 5$ N aşağı. [Kitap: 44 J; −18 J; 0]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$W = Fd\cos\phi$ (kuvvet ile yer değiştirme arasındaki açı):</p>
+<div class="formul">\[W_1 = 10(5)\cos30° = 43\ \text{J}, \quad W_2 = 6(5)\cos127° = -18\ \text{J}, \quad W_3 = 0\]</div>
+<p>(Kitap $\cos30° \approx 0.87$ ile yuvarlayıp 44 J yazmış.)</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Problem 5.2 · Eğik düzlemde sabit hız</div>
+<p>$W = 10$ N, 37°, $F = 9$ N yukarı, sabit hız, 2 m. [Kitap: 18 J; −12 J; −6 J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$W_F = 9(2) = 18$ J. $W_g = -mg\sin37°(2) = -6(2) = -12$ J.</p>
+<p>Sabit hız, net iş sıfır: $W_f = -(18 - 12) = -6$ J (sürtünme $9 - 6 = 3$ N).</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Problem 5.3 · Grafikten iş</div>
+<p>$F(x)$: 0–1 m arası 0'dan 4 N'ye doğrusal, 1–2 m arası 4 N, 2–3 m arası −3 N'den 0'a doğrusal. [Kitap: 4.5 J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>İş = grafiğin altındaki alan (eksenin altı negatif): $\tfrac12(1)(4) + 1(4) - \tfrac12(1)(3) = 2 + 4 - 1.5 = 4.5$ J.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Problem 5.4 · Değişken kuvvet</div>
+<p>$F(x) = 6x^2 - 2x$, $x$: 0 → 5 m. [Kitap: 225 J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[W = \int_0^5 (6x^2 - 2x)\,dx = \Big[2x^3 - x^2\Big]_0^5 = 250 - 25 = 225\ \text{J}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Problem 5.5 · Yayı daha da uzatmak</div>
+<p>10 cm için 5 J. 30 cm <strong>daha</strong> uzatmak için? [Kitap: 80 J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\tfrac12k(0.1)^2 = 5 \Rightarrow k = 1000$ N/m. 10 cm'den 40 cm'ye:</p>
+<div class="formul">\[W = \tfrac12(1000)(0.4^2 - 0.1^2) = 75\ \text{J}\]</div>
+<p><strong>Kitaptaki 80 J, sıfırdan 40 cm'ye kadarki toplam iştir.</strong> "Daha" kelimesine göre doğru cevap 75 J'dür. Sınavda hangisinin sorulduğuna dikkat et.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 6 · Problem 5.6</div>
+<p>2 kg cisim durgun hâlden 5 m'de 8 m/s'ye çıkıyor. Net kuvvet ve iş? [Kitap: 12.8 N; 64 J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$W = \Delta K = \tfrac12(2)(64) = 64$ J. $F = W/d = 12.8$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 7 · Problem 5.7 · Sahra topu</div>
+<p>Namlu 6 m, mermi 20 kg, çıkış hızı 200 m/s. (a) $K$ (b) net iş (c) ortalama kuvvet? [Kitap: 400 kJ; 400 kJ; 33 kN]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$K = \tfrac12(20)(200)^2 = 400$ kJ. $W = \Delta K = 400$ kJ. $F = W/d = 400000/6 = 67$ kN.</p>
+<p><strong>Kitaptaki 33 kN hatalı görünüyor</strong>; 6 m'lik namlu için $F = 67$ kN'dur.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 8 · Problem 5.8 · Halata tırmanma</div>
+<p>60 kg, 10 m, 20 s. Güç? [Kitap: 300 W; 0.4 HP]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$P = mgh/t = 60(10)(10)/20 = 300$ W. $1\ \text{HP} = 746$ W olduğundan 0.40 HP.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 9 · Problem 5.9 · Motor verimi</div>
+<p>100 HP motor, sabit 72 km/saat; çekiş kuvveti 1400 N. Gücün yüzde kaçı sürtünme ve hava direncine gider? [Kitap: %62]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$v = 20$ m/s. Tekerleklere aktarılan güç $Fv = 1400(20) = 28$ kW. Motor gücü $100 \times 746 = 74.6$ kW. Oran $28/74.6 = \%37.5$.</p>
+<p>Sabit hızda çekiş kuvveti dirençlere eşittir, yani <strong>dirençlere giden güç %37.5'tir</strong>. Kitap, kalan %62.5'i "kayıp" olarak sayıp cevabı %62 vermiş. Sınavda bu soru gelirse iki sayıyı da hesapla ve yorumunu yaz.</p>
+</div>
+</div>
+<h2 id="5-4-potansiyel-enerji"><span class="bno">2.</span>5.4 Potansiyel enerji</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 10 · Problem 5.10 · Sıfır düzeyi seçimi</div>
+<p>$m = 3$ kg; noktalar yerden 16, 0, 12 ve 7 m yüksekte. [Kitap: 480, 0, 360, 210 J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Yer sıfır düzeyi: $U = mgh = 30h$; 480, 0, 360, 210 J. Başka bir sıfır düzeyi seçilirse hepsi aynı sabit kadar kayar; farklar değişmez.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 11 · Problem 5.11 · Asılı yay</div>
+<p>Normal boy 1 m; 200 g asılınca 105 cm. (a) $k$ (b) $U = 5$ J iken uzama? [Kitap: 40 N/m; 50 cm]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$k = mg/x = 2/0.05 = 40$ N/m. $\tfrac12(40)x^2 = 5 \Rightarrow x = 0.5$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 12 · Problem 5.12 · TÜRKSAT 3A</div>
+<p>3 ton, yerden 36000 km yüksekliğe. Gereken enerji? ($GM_D = 4\times10^{14}$, $R_D = 6400$ km) [Kitap: $1.6\times10^{11}$ J]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[\Delta U = GM_Dm\left(\frac{1}{R_D} - \frac{1}{R_D + h}\right) = 4\times10^{14}(3000)\left(\frac{1}{6.4\times10^6} - \frac{1}{4.24\times10^7}\right) = 1.6\times10^{11}\ \text{J}\]</div>
+<p>Yükseklik büyük olduğundan $mgh$ kullanılamaz; $-GMm/r$ formülü gerekir.</p>
+</div>
+</div>
+<h2 id="5-5-enerji-korunumu-yasasi"><span class="bno">3.</span>5.5 Enerji korunumu yasası</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 13 · Problem 5.13 · Eğik düzlem ve makara</div>
+<p>$m_1 = 1$ kg 37°'lik sürtünmesiz eğimde, $m_2 = 2$ kg 3 m yükseklikte sarkıyor. $m_2$ yere hangi hızla çarpar? [Kitap: 5.3 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$m_2$ 3 m inerken $m_1$ eğim boyunca 3 m, yani $3\sin37° = 1.8$ m yükselir.</p>
+<div class="formul">\[m_2g(3) - m_1g(1.8) = \tfrac12(m_1 + m_2)v^2 \ \Rightarrow\ 60 - 18 = 1.5v^2 \ \Rightarrow\ v = 5.3\ \text{m/s}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 14 · Problem 5.14 · Sürtünmeli eğimde yukarı</div>
+<p>30°, $\mu = 0.5$, $v_0 = 5$ m/s. Yol? [Kitap: 1.34 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\tfrac12mv_0^2 = mgd\sin30° + \mu mg\cos30°\,d$; $m$ sadeleşir:</p>
+<div class="formul">\[d = \frac{v_0^2}{2g(\sin30° + \mu\cos30°)} = \frac{25}{20(0.5 + 0.433)} = 1.34\ \text{m}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 15 · Problem 5.15 · Yol ve yay</div>
+<p>A 1.8 m, B 0, C 0.45 m yükseklikte; $k = 200$ N/m, $m = 2$ kg, sürtünme yok. [Kitap: $v_B = 6$, $v_C = 5$ m/s; 0.5 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$v_B = \sqrt{2g(1.8)} = 6$ m/s. $v_C = \sqrt{2g(1.8 - 0.45)} = \sqrt{27} = 5.2$ m/s.</p>
+<p>Yay: $\tfrac12kx^2 = \tfrac12mv_C^2 \Rightarrow 100x^2 = 27 \Rightarrow x = 0.52$ m (kitap 5 m/s ve 0.5 m'ye yuvarlamış).</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 16 · Problem 5.16 · Sürtünmeli eğimde yaya çarpma</div>
+<p>37°, $\mu = 0.4$, $k = 200$ N/m, $m = 1$ kg; A'dan aşağı 5 m/s; AB = 2 m. [Kitap: 6 m/s; 0.44 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Eğim boyunca aşağı net kuvvet (yay hariç): $mg\sin37° - \mu mg\cos37° = 6 - 3.2 = 2.8$ N.</p>
+<p>(a) $\tfrac12v_B^2 = \tfrac12(25) + 2.8(2) \Rightarrow v_B^2 = 36.2$, $v_B = 6$ m/s.</p>
+<p>(b) $\tfrac12(1)(36.2) + 2.8x = \tfrac12(200)x^2 \Rightarrow 100x^2 - 2.8x - 18.1 = 0 \Rightarrow x = 0.44$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 17 · Problem 5.17 · Çembersel ray</div>
+<p>Blok çemberin tepesinden raydan ayrılmadan geçsin. En küçük $h$? [Kitap: $h = 5R$]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Tepede en küçük hız: $N = 0$, $mg = mv^2/R \Rightarrow v^2 = gR$. Enerji korunumu:</p>
+<div class="formul">\[mgh = mg(2R) + \tfrac12m(gR) \ \Rightarrow\ h = 2.5R\]</div>
+<p><strong>Kitaptaki $5R$ hatalıdır; doğrusu $h = 2.5R = \tfrac52R$.</strong> ($5$ sayısı, en alttaki hız için bulunan $v^2 = 5gR$'den karışmış olabilir.)</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 18 · Problem 5.18 · Kaba isabet</div>
+<p>Kap masanın ucundan 2 m uzakta. Yay 20 cm sıkıştırılınca top 40 cm önce düşüyor. Kaç cm sıkıştırılmalı? [Kitap: 25 cm]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Uçuş süresi aynı, menzil $\propto v$; enerji korunumundan $v \propto x$ (sıkışma). İlk atış 1.6 m gitti:</p>
+<div class="formul">\[x_2 = 20 \times \frac{2}{1.6} = 25\ \text{cm}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 19 · Problem 5.19 · Yaylı tabanca</div>
+<p>$k = 500$ N/m, 50 g, 37°, maksimum yükseklik 1.80 m. (a) $v_0$ (b) sıkışma? [Kitap: 10 m/s; 0.1 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$v_{0y} = \sqrt{2g(1.8)} = 6$ m/s, $v_0 = 6/\sin37° = 10$ m/s.</p>
+<p>$\tfrac12kx^2 = \tfrac12mv_0^2 \Rightarrow x = v_0\sqrt{m/k} = 10\sqrt{0.05/500} = 0.1$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 20 · Problem 5.20 · Küreden kayan bilye</div>
+<p>Sürtünmesiz kürenin tepesinden bırakılıyor. Hangi $\theta$'da yüzeyi terk eder? [Kitap: $\cos\theta = 2/3$, 48°]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Ayrılma anında $N = 0$: $mg\cos\theta = mv^2/r$. Enerji: $v^2 = 2gr(1 - \cos\theta)$.</p>
+<div class="formul">\[g\cos\theta = 2g(1 - \cos\theta) \ \Rightarrow\ \cos\theta = \tfrac23,\ \theta = 48°\]</div>
+</div>
+</div></div>
+
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 5 · Bölüm 8</div>
+<h1>Ünite özeti ve sınav tipi sorular</h1><p class="oz">İş ve enerji bağıntılarının tamamı ve bileşik enerji problemleri.</p>
+<div class="metin"><h2 id="formul-ozeti"><span class="bno">1.</span>Formül özeti</h2>
+<div class="tablo"><table><thead><tr><th>Konu</th><th>Bağıntı</th></tr></thead><tbody><tr><td>Sabit kuvvetin işi</td><td>$W = Fd\cos\theta = \vec F\cdot\Delta\vec r$</td></tr><tr><td>Değişken kuvvetin işi</td><td>$W = \int F_x\,dx$ (grafik altındaki alan)</td></tr><tr><td>Hooke yasası</td><td>$F = -kx$</td></tr><tr><td>Yayın işi</td><td>$W_y = \tfrac12 kx_i^2 - \tfrac12 kx_s^2$</td></tr><tr><td>Kinetik enerji</td><td>$K = \tfrac12 mv^2$</td></tr><tr><td>İş–enerji teoremi</td><td>$W_{\text{net}} = \Delta K$</td></tr><tr><td>Güç</td><td>$P = dW/dt = \vec F\cdot\vec v$</td></tr><tr><td>Potansiyel enerji</td><td>$U_g = mgy$, $U_y = \tfrac12 kx^2$</td></tr><tr><td>Kuvvet ve potansiyel</td><td>$F_x = -dU/dx$</td></tr><tr><td>Mekanik enerjinin korunumu</td><td>$K_i + U_i = K_s + U_s$</td></tr><tr><td>Sürtünmeli durum</td><td>$K_i + U_i - f_k d = K_s + U_s$</td></tr></tbody></table></div>
+<h2 id="hangi-yontemi-secmeli"><span class="bno">2.</span>Hangi yöntemi seçmeli</h2>
+<ul><li>Soru <strong>hız, yükseklik ya da mesafe</strong> soruyor ve zaman sormuyorsa: enerji.</li><li>Soru <strong>zaman ya da ivme</strong> soruyorsa: Newton yasaları ve kinematik.</li><li>Yalnızca korunumlu kuvvetler iş yapıyorsa: mekanik enerjinin korunumu. Sürtünme varsa $-f_k d$ terimini ekle.</li></ul>
+<h2 id="sinav-tipi-sorular"><span class="bno">3.</span>Sınav tipi sorular</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Yaya çarpan blok</div>
+<p>2.0 kg'lık bir blok, 3.0 m yüksekliğindeki sürtünmesiz bir rampadan durgun hâlden kayıyor, sonra sürtünmesiz yatay zeminde $k = 500$ N/m'lik bir yaya çarpıyor. Yay en fazla ne kadar sıkışır?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[mgh = \tfrac12 kx^2 \ \Rightarrow\ x = \sqrt{\frac{2mgh}{k}} = \sqrt{\frac{2(2.0)(10)(3.0)}{500}} = 0.49\ \text{m}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Düşey çember ve enerji</div>
+<p>Sürtünmesiz bir rayda vagon, yarıçapı $R$ olan düşey çemberi (loop) tamamlayabilmek için en az hangi yükseklikten durgun hâlden bırakılmalıdır?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Çemberin tepesinde rayla temas kesilmemesi için (Ünite 4) $v_{\text{tepe}}^2 \ge gR$. Enerji korunumu, başlangıç yüksekliği $h$, tepe yüksekliği $2R$:</p>
+<div class="formul">\[mgh = mg(2R) + \tfrac12 m v_{\text{tepe}}^2 \ge 2mgR + \tfrac12 mgR \ \Rightarrow\ h_{\text{min}} = \tfrac52 R\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Sürtünmeli eğimde yukarı itilen blok</div>
+<p>5.0 kg'lık bir blok, 37° eğimli bir düzlemde 8.0 m/s ilk hızla yukarı fırlatılıyor; $\mu_k = 0.25$. Blok düzlem boyunca ne kadar ilerler?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\sin37° = 0.60$, $\cos37° = 0.80$. Düzlem boyunca $d$ ilerlerse yükselme $0.60d$, sürtünme $0.25(5.0)(10)(0.80) = 10$ N.</p>
+<div class="formul">\[\tfrac12(5.0)(64) = 5.0(10)(0.60d) + 10d \ \Rightarrow\ 160 = 30d + 10d \ \Rightarrow\ d = 4.0\ \text{m}\]</div>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>0.20 kg'lık bir top yerden 15 m/s ile yukarı atılıyor ve 10 m yükseldiğinde hızı 3.0 m/s oluyor. Hava direncinin yaptığı iş nedir?</li><li>Bir motor 500 kg'lık yükü 20 s'de 12 m yükseltiyor. Ortalama gücü nedir?</li><li>Bir yay 10 cm sıkıştırılınca 2.0 J enerji depoluyor. 20 cm sıkıştırılırsa ne kadar enerji depolar?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$W = \Delta K + \Delta U = \tfrac12(0.2)(9 - 225) + 0.2(10)(10) = -21.6 + 20 = -1.6$ J.</li><li>$P = mgh/t = 500(10)(12)/20 = 3000$ W.</li><li>Enerji $x^2$ ile orantılı: 4 katı, 8.0 J.</li></ol></div></section>
+</section>
+<footer class="alt">Kişisel çalışma notu · Akdeniz Üniversitesi Kimya Bölümü Fizik 1 dersi için · Bölüm sırası ve sorular Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> (Bölüm 1–9) esas alınarak hazırlandı · g = 10 m/s² · Hoca onayından geçmemiştir.</footer>
+</body></html>

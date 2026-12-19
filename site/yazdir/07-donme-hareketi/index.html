@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta name="description" content="Karaoğlu, Bölüm 7 · Açısal kinematik, eylemsizlik momenti, tork ve Στ = Iα, dönme enerjisi, kaymadan yuvarlanma, açısal momentum ve korunumu.">
+<title>Ünite 7: Katı cisimlerin dönme hareketi · yazdır · Fizik 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="../../stil.css">
+<script defer src="../../site.js"></script>
+</head><body class="baski">
+<header class="serit"><a class="ad" href="../../">Fizik 1<small>Mekanik · çalışma notları</small></a><nav aria-label="Ana menü"><a href="../../">Dersler</a><a href="../../yazdir/" aria-current="page">Yazdır</a></nav></header>
+<div class="baski-arac"><button type="button" onclick="window.print()">Yazdır / PDF olarak kaydet</button><span>Tarayıcının yazdırma penceresinde <b>Hedef: PDF olarak kaydet</b>, kâğıt A4, <b>Arka plan grafikleri</b> açık seçin.</span></div><section class="kapak">
+<div class="ust">Fizik 1 · Mekanik · çalışma notu</div>
+<div class="kapak-no">Ünite 7</div>
+<h1>Katı cisimlerin dönme hareketi</h1>
+<p>Karaoğlu, Bölüm 7 · Açısal kinematik, eylemsizlik momenti, tork ve Στ = Iα, dönme enerjisi, kaymadan yuvarlanma, açısal momentum ve korunumu.</p>
+<ol><li>Açısal konum, hız ve ivme</li><li>Dönme kinetik enerjisi ve eylemsizlik momenti</li><li>Tork ve dönme için Newton'un ikinci yasası</li><li>Yuvarlanma hareketi</li><li>Açısal momentum ve korunumu</li><li>Kitap testi (Bölüm 7)</li><li>Kitap problemleri (Bölüm 7) çözümleri</li><li>Ünite özeti ve sınav tipi sorular</li></ol>
+<p class="kapak-alt">Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> Bölüm 7 esas alınarak hazırlanmış kişisel çalışma notudur; hoca onayından geçmemiştir. Kitaptaki gibi g = 10 m/s² alınmıştır.</p>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 1</div>
+<h1>Açısal konum, hız ve ivme</h1><p class="oz">Dönmeyi anlatan büyüklükler, sabit açısal ivmeli dönme ve açısal–doğrusal büyüklüklerin ilişkisi.</p>
+<div class="metin"><h2 id="kati-cisim-ve-donme"><span class="bno">1.</span>Katı cisim ve dönme</h2>
+<p><strong>Katı cisim</strong>, parçacıkları arasındaki uzaklıklar değişmeyen (şekli bozulmayan) cisimdir. Sabit bir eksen etrafında dönen katı cismin her noktası, eksen etrafında bir çember çizer ve <strong>hepsi aynı açıyı aynı sürede tarar</strong>. Bu yüzden dönme, tek bir açıyla anlatılabilir.</p>
+<h2 id="acisal-konum-hiz-ve-ivme"><span class="bno">2.</span>Açısal konum, hız ve ivme</h2>
+<p><strong>Açısal konum</strong> $\theta$, cisim üzerindeki bir referans çizgisinin sabit bir doğrultuyla yaptığı açıdır. Fizikte açılar <strong>radyan</strong> cinsinden ölçülür: $r$ yarıçaplı çemberde $s$ uzunluğundaki yayı gören açı</p>
+<div class="formul">\[\theta = \frac{s}{r} \quad (\text{rad}), \qquad 360° = 2\pi\ \text{rad}, \quad 1\ \text{rad} = 57.3°\]</div>
+<p>Açısal büyüklükler doğrusal hareketteki karşılıklarıyla aynı şekilde tanımlanır:</p>
+<div class="formul">\[\omega = \frac{d\theta}{dt}\ (\text{rad/s}), \qquad \alpha = \frac{d\omega}{dt}\ (\text{rad/s}^2)\]</div>
+<p>Sağ elin parmakları dönme yönünde kıvrılınca başparmak $\vec\omega$'nın yönünü gösterir; saat yönünün tersi dönme genellikle pozitif alınır. Devir sayısı da sık kullanılır: $1\ \text{dev/dk} = 2\pi/60$ rad/s.</p>
+<h2 id="sabit-acisal-ivmeyle-donme"><span class="bno">3.</span>Sabit açısal ivmeyle dönme</h2>
+<p>Doğrusal hareketin dört denklemi, $x \to \theta$, $v \to \omega$, $a \to \alpha$ yazılarak aynen geçerlidir:</p>
+<div class="tablo"><table><thead><tr><th>Doğrusal</th><th>Açısal</th></tr></thead><tbody><tr><td>$v = v_i + at$</td><td>$\omega = \omega_i + \alpha t$</td></tr><tr><td>$x = x_i + v_it + \tfrac12 at^2$</td><td>$\theta = \theta_i + \omega_it + \tfrac12\alpha t^2$</td></tr><tr><td>$v^2 = v_i^2 + 2a\Delta x$</td><td>$\omega^2 = \omega_i^2 + 2\alpha\Delta\theta$</td></tr><tr><td>$\Delta x = \tfrac12(v_i + v)t$</td><td>$\Delta\theta = \tfrac12(\omega_i + \omega)t$</td></tr></tbody></table></div>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Yavaşlayan vantilatör</div>
+<p>1200 dev/dk ile dönen bir vantilatör kapatılıyor ve düzgün yavaşlayarak 30 s'de duruyor. Açısal ivmesi nedir? Durana kadar kaç tur atar?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega_i = 1200(2\pi/60) = 125.7$ rad/s.</p>
+<div class="formul">\[\alpha = \frac{0 - 125.7}{30} = -4.19\ \text{rad/s}^2\]</div>
+<div class="formul">\[\Delta\theta = \tfrac12(125.7 + 0)(30) = 1885\ \text{rad} = \frac{1885}{2\pi} = 300\ \text{tur}\]</div>
+</div>
+</div>
+<h2 id="acisal-ve-dogrusal-buyuklukler"><span class="bno">4.</span>Açısal ve doğrusal büyüklükler</h2>
+<p>Eksenden $r$ uzaklıktaki bir noktanın doğrusal büyüklükleri açısal büyüklüklerden çıkar:</p>
+<div class="formul">\[s = r\theta, \qquad v = r\omega, \qquad a_t = r\alpha, \qquad a_r = \frac{v^2}{r} = r\omega^2\]</div>
+<figure class="cizim"><svg class="cz" viewBox="0 0 380 366" width="380" xmlns="http://www.w3.org/2000/svg" role="img"><title>Dönen cisimde bir noktanın doğrusal büyüklükleri</title><polyline points="227.8,361.8 229.8,355.9 231.6,350.0 233.2,344.0 234.5,338.0 235.6,331.9 236.5,325.8 237.1,319.6 237.5,313.5 237.7,307.3 237.6,301.1 237.3,294.9 236.8,288.8 236.0,282.6 235.1,276.5 233.8,270.5 232.4,264.4 230.7,258.5 228.8,252.6 226.7,246.8 224.3,241.1 221.8,235.4 219.0,229.9 216.0,224.5 212.9,219.2 209.5,214.0 205.9,208.9 202.1,204.0 198.2,199.3 194.1,194.7 189.8,190.2 185.3,185.9 180.7,181.8 176.0,177.9 171.1,174.1 166.0,170.5 160.8,167.1 155.5,164.0 150.1,161.0 144.6,158.2 138.9,155.7 133.2,153.3 127.4,151.2 121.5,149.3 115.6,147.6 109.5,146.2 103.5,144.9 97.4,144.0 91.2,143.2 85.1,142.7 78.9,142.4 72.7,142.3 66.5,142.5 60.4,142.9 54.2,143.5 48.1,144.4 42.0,145.5 36.0,146.8 30.0,148.4 24.1,150.2 18.2,152.2" class="k9" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="74.1,305.9 278.6,305.9" class="k9" fill="none" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="237.7,305.9 237.7,303.5 237.6,301.1 237.5,298.7 237.4,296.3 237.3,294.0 237.1,291.6 236.9,289.2 236.6,286.9 236.3,284.5 236.0,282.1 235.6,279.8 235.2,277.5 234.8,275.1 234.3,272.8 233.8,270.5 233.3,268.1 232.7,265.8 232.1,263.5 231.5,261.2 230.8,258.9 230.1,256.7 229.4,254.4 228.6,252.2 227.8,249.9 227.0,247.7 226.1,245.5 225.3,243.3 224.3,241.1 223.4,238.9 222.4,236.7 221.4,234.6 220.3,232.4 219.2,230.3 218.1,228.2 217.0,226.1 215.8,224.1 214.6,222.0 213.4,220.0 212.1,218.0 210.8,216.0 209.5,214.0 208.1,212.0 206.7,210.1 205.3,208.2 203.9,206.3 202.4,204.4 201.0,202.6 199.4,200.7 197.9,198.9 196.3,197.1 194.7,195.4 193.1,193.6 191.5,191.9 189.8,190.2 188.1,188.5 186.4,186.9 184.6,185.3 182.9,183.7 181.1,182.1 179.3,180.6" class="k4" fill="none" stroke-width="4.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="74.1,305.9 179.3,180.6" class="k0" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="74.1" cy="305.9" r="3" class="d0"/>
+<polyline points="115.0,305.9 115.0,305.3 115.0,304.7 115.0,304.1 115.0,303.5 114.9,302.9 114.9,302.3 114.8,301.7 114.8,301.1 114.7,300.5 114.6,299.9 114.5,299.3 114.4,298.8 114.3,298.2 114.2,297.6 114.1,297.0 113.9,296.4 113.8,295.8 113.6,295.3 113.5,294.7 113.3,294.1 113.1,293.6 113.0,293.0 112.8,292.4 112.6,291.9 112.4,291.3 112.1,290.8 111.9,290.2 111.7,289.7 111.5,289.1 111.2,288.6 111.0,288.0 110.7,287.5 110.4,287.0 110.1,286.4 109.9,285.9 109.6,285.4 109.3,284.9 108.9,284.4 108.6,283.9 108.3,283.4 108.0,282.9 107.6,282.4 107.3,281.9 106.9,281.4 106.6,281.0 106.2,280.5 105.8,280.0 105.5,279.6 105.1,279.1 104.7,278.7 104.3,278.2 103.9,277.8 103.5,277.4 103.1,276.9 102.6,276.5 102.2,276.1 101.8,275.7 101.3,275.3 100.9,274.9 100.4,274.5" class="k0" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122.3" y="283.4" class="v" text-anchor="middle" dominant-baseline="middle">θ</text>
+<text x="239.4" y="244.6" class="v c4" text-anchor="start" dominant-baseline="middle">s = rθ</text>
+<text x="100.8" y="248.1" class="v" text-anchor="middle" dominant-baseline="middle">r</text>
+<line x1="179.3" y1="180.6" x2="107.5" y2="120.3" class="k1" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="101.0,114.9 112.2,117.1 105.1,125.5" class="d1"/>
+<line x1="188.0" y1="170.1" x2="151.3" y2="139.3" class="k3" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="146.3,135.1 155.3,136.8 149.5,143.6" class="d3"/>
+<line x1="179.3" y1="180.6" x2="145.3" y2="221.0" class="k2" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="139.9,227.5 142.1,216.4 150.4,223.4" class="d2"/>
+<circle cx="179.3" cy="180.6" r="4" class="d0"/>
+<text x="94.2" y="101.2" class="v c1" text-anchor="end" dominant-baseline="middle">v = rω</text>
+<text x="156.5" y="128.3" class="v c3" text-anchor="start" dominant-baseline="middle">a<tspan baseline-shift="sub" font-size="72%">t</tspan> = rα</text>
+<text x="156.9" y="237.8" class="v c2" text-anchor="start" dominant-baseline="middle">a<tspan baseline-shift="sub" font-size="72%">r</tspan> = rω<tspan baseline-shift="super" font-size="72%">2</tspan></text></svg><figcaption><b>Şekil 7.1</b> Eksenden $r$ uzaklıktaki bir nokta $\theta$ açısı kadar dönünce $s = r\theta$ yayını alır. Hızı teğet ve $r\omega$; teğetsel ivmesi $r\alpha$, merkezcil ivmesi $r\omega^2$.</figcaption></figure>
+<p>Bütün noktaların açısal hızı aynıdır ama <strong>doğrusal hızı eksenden uzaklıkla artar</strong>: dönen bir platformun kenarındaki çocuk, merkeze yakın olandan daha hızlı gider.</p>
+<div class="dikkat"><div class="kutu-bas">Dikkat</div>
+<p>Bu bağıntılar yalnızca açı <strong>radyan</strong> cinsindeyken geçerlidir. Dev/dk ya da derece ile verilmiş değerleri önce rad/s'ye, radyana çevir.</p>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Saatin yelkovanının açısal hızı nedir?</li><li>Bir tekerlek durgun hâlden 2 rad/s² ile hızlanıyor. 5 s sonra açısal hızı ve dönme açısı nedir?</li><li>0.30 m yarıçaplı bir tekerlek 20 rad/s ile dönüyor. Kenardaki bir noktanın sürati ve merkezcil ivmesi nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>1 saatte bir tur: $\omega = 2\pi/3600 = 1.75\times10^{-3}$ rad/s.</li><li>$\omega = 10$ rad/s; $\theta = \tfrac12(2)(25) = 25$ rad (yaklaşık 4 tur).</li><li>$v = 0.30(20) = 6.0$ m/s; $a_r = 0.30(400) = 120$ m/s².</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 2</div>
+<h1>Dönme kinetik enerjisi ve eylemsizlik momenti</h1><p class="oz">Dönen cismin enerjisi, eylemsizlik momentinin anlamı, yaygın cisimlerin I değerleri ve paralel eksen teoremi.</p>
+<div class="metin"><h2 id="donme-kinetik-enerjisi"><span class="bno">1.</span>Dönme kinetik enerjisi</h2>
+<p>Dönen bir cismin her parçacığı $v_i = r_i\omega$ ile hareket eder. Kinetik enerjilerin toplamı:</p>
+<div class="formul">\[K_R = \sum\tfrac12 m_i r_i^2\omega^2 = \tfrac12\left(\sum m_i r_i^2\right)\omega^2 = \tfrac12 I\omega^2\]</div>
+<h2 id="eylemsizlik-momenti"><span class="bno">2.</span>Eylemsizlik momenti</h2>
+<div class="formul">\[I = \sum m_i r_i^2 \qquad \text{ya da sürekli cisim için} \qquad I = \int r^2\,dm\]</div>
+<p><strong>Eylemsizlik momenti</strong>, dönmedeki eylemsizliğin ölçüsüdür; doğrusal hareketteki kütlenin karşılığıdır. Birimi kg·m²'dir. Kütleden farklı olarak $I$ yalnızca kütleye değil, <strong>kütlenin eksene göre nasıl dağıldığına</strong> da bağlıdır: kütle eksenden uzaktaysa $I$ büyüktür. Aynı cisim farklı eksenler etrafında farklı $I$ değerlerine sahiptir.</p>
+<div class="tablo"><table><thead><tr><th>Cisim (kütle $M$)</th><th>Eksen</th><th>$I$</th></tr></thead><tbody><tr><td>İnce halka, yarıçap $R$</td><td>merkezden, düzleme dik</td><td>$MR^2$</td></tr><tr><td>Dolu disk ya da silindir</td><td>merkezden, simetri ekseni</td><td>$\tfrac12 MR^2$</td></tr><tr><td>Dolu küre</td><td>merkezden</td><td>$\tfrac25 MR^2$</td></tr><tr><td>İnce küresel kabuk</td><td>merkezden</td><td>$\tfrac23 MR^2$</td></tr><tr><td>İnce çubuk, uzunluk $L$</td><td>ortasından, çubuğa dik</td><td>$\tfrac{1}{12}ML^2$</td></tr><tr><td>İnce çubuk, uzunluk $L$</td><td>ucundan, çubuğa dik</td><td>$\tfrac13 ML^2$</td></tr></tbody></table></div>
+<h2 id="paralel-eksen-teoremi"><span class="bno">3.</span>Paralel eksen teoremi</h2>
+<p>Kütle merkezinden geçen eksene göre eylemsizlik momenti $I_{KM}$ biliniyorsa, ona paralel ve $d$ uzaklıktaki bir eksene göre:</p>
+<div class="formul">\[I = I_{KM} + M d^2\]</div>
+<p>Kontrol: çubuğun ucu, ortasından $L/2$ uzaktadır: $\tfrac{1}{12}ML^2 + M(L/2)^2 = \tfrac13 ML^2$. ✓ Kütle merkezinden geçen eksen, paralel eksenler arasında <strong>en küçük</strong> eylemsizlik momentini verir.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Noktasal kütleler</div>
+<p>Kütlesi ihmal edilen 1.0 m uzunluğunda bir çubuğun iki ucunda 2.0 kg'lık birer küre var. Eylemsizlik momentini (a) çubuğun ortasından, (b) bir ucundan geçen dik eksene göre bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) İki küre de eksenden 0.50 m uzakta: $I = 2(2.0)(0.50)^2 = 1.0$ kg·m².</p>
+<p>(b) Bir küre eksen üzerinde ($r = 0$), diğeri 1.0 m uzakta: $I = 2.0(1.0)^2 = 2.0$ kg·m².</p>
+<p>Paralel eksen teoremiyle kontrol: $1.0 + 4.0(0.50)^2 = 2.0$. ✓</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Volan</div>
+<p>Kütlesi 50 kg, yarıçapı 0.40 m olan dolu disk şeklindeki bir volan 300 rad/s ile dönüyor. Ne kadar enerji depolar?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[I = \tfrac12(50)(0.40)^2 = 4.0\ \text{kg·m}^2, \qquad K = \tfrac12(4.0)(300)^2 = 1.8\times10^5\ \text{J}\]</div>
+<p>Bu, 1000 kg'lık bir otomobilin 19 m/s'deki kinetik enerjisine denktir.</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Aynı kütle ve yarıçaplı bir halka ile bir diskten hangisini döndürmek daha zordur?</li><li>3 kg kütleli, 2 m uzunluğundaki çubuğun ucundan geçen dik eksene göre $I$ nedir?</li><li>Eylemsizlik momenti $I_{KM} = 0.5$ kg·m² olan 2 kg'lık bir cisim, KM'den 0.5 m uzaktaki paralel eksen etrafında döndürülüyor. $I$ nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Halka. Bütün kütlesi eksenden $R$ uzakta: $I = MR^2$, diskin iki katı.</li><li>$\tfrac13(3)(4) = 4$ kg·m².</li><li>$0.5 + 2(0.25) = 1.0$ kg·m².</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 3</div>
+<h1>Tork ve dönme için Newton'un ikinci yasası</h1><p class="oz">Kuvvetin döndürme etkisi, moment kolu, Στ = Iα, makara problemleri ve dönmede iş ve güç.</p>
+<div class="metin"><h2 id="tork"><span class="bno">1.</span>Tork</h2>
+<p>Bir kapıyı menteşeye yakın yerden itmek zordur, kolundan itmek kolaydır; kapıya paralel itmek ise hiç işe yaramaz. Kuvvetin döndürme etkisine <strong>tork</strong> (kuvvet momenti) denir:</p>
+<div class="formul">\[\tau = r F\sin\phi = F d\]</div>
+<p>$r$, dönme ekseninden kuvvetin uygulandığı noktaya uzaklık; $\phi$, $\vec r$ ile $\vec F$ arasındaki açı. $d = r\sin\phi$ ise <strong>moment koludur</strong>: eksenden kuvvetin <strong>etki çizgisine</strong> dik uzaklık.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 440 373" width="440" xmlns="http://www.w3.org/2000/svg" role="img"><title>Tork ve moment kolu</title><polyline points="213.3,340.2 387.2,39.1" class="k9" fill="none" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="46.1,166.5 380.5,166.5" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="46.1,166.5 313.6,166.5" class="k0" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="46.1" cy="166.5" rx="13.4" ry="13.4" class="k0 beyaz" stroke-width="2"/>
+<polyline points="46.1,166.5 246.7,282.3" class="k4" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="239.4,295.1 226.7,287.7 234.0,275.0" class="k4" fill="none" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="313.6" y1="166.5" x2="376.2" y2="58.0" class="k1" stroke-width="3.0" stroke-linecap="round"/>
+<polygon points="380.5,50.7 380.4,62.2 370.6,56.5" class="d1"/>
+<polyline points="353.7,166.5 353.7,165.8 353.7,165.1 353.7,164.4 353.7,163.7 353.6,163.0 353.5,162.3 353.5,161.6 353.4,160.9 353.3,160.2 353.1,159.5 353.0,158.8 352.9,158.2 352.7,157.5 352.6,156.8 352.4,156.1 352.2,155.4 352.0,154.8 351.8,154.1 351.6,153.4 351.3,152.8 351.1,152.1 350.8,151.5 350.6,150.8 350.3,150.2 350.0,149.5 349.7,148.9 349.4,148.3 349.1,147.7 348.7,147.0 348.4,146.4 348.0,145.8 347.7,145.2 347.3,144.6 346.9,144.1 346.5,143.5 346.1,142.9 345.7,142.4 345.2,141.8 344.8,141.2 344.4,140.7 343.9,140.2 343.4,139.7 343.0,139.1 342.5,138.6 342.0,138.1 341.5,137.6 341.0,137.2 340.5,136.7 339.9,136.2 339.4,135.8 338.9,135.3 338.3,134.9 337.8,134.5 337.2,134.0 336.6,133.6 336.1,133.2 335.5,132.8 334.9,132.5 334.3,132.1 333.7,131.8" class="k0" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="367.1" y="146.4" class="v" text-anchor="start" dominant-baseline="middle">φ</text>
+<text x="388.5" y="50.7" class="v c1" text-anchor="start" dominant-baseline="middle">F</text>
+<text x="179.9" y="145.1" class="v" text-anchor="middle" dominant-baseline="middle">r</text>
+<text x="136.4" y="237.8" class="v c4" text-anchor="end" dominant-baseline="middle">d = r sin φ</text>
+<text x="32.1" y="154.5" class="v" text-anchor="middle" dominant-baseline="middle">O</text>
+<text x="236.7" y="317.1" class="t s" text-anchor="start" dominant-baseline="middle">etki çizgisi</text></svg><figcaption><b>Şekil 7.2</b> O noktası etrafında dönebilen çubuğun ucuna $\phi$ açısıyla uygulanan kuvvet. Döndürme etkisi, O'dan etki çizgisine olan dik uzaklık $d = r\sin\phi$ ile kuvvetin çarpımıdır.</figcaption></figure>
+<p>Vektör olarak tork bir vektörel çarpımdır (Ünite 1):</p>
+<div class="formul">\[\vec\tau = \vec r\times\vec F\]</div>
+<p>Birimi N·m'dir (enerji birimiyle aynı ama tork için joule denmez). İşaret: saat yönünün tersine döndüren tork pozitif, saat yönünde döndüren negatif alınır. Etki çizgisi eksenden geçen kuvvetin torku sıfırdır.</p>
+<h2 id="donme-icin-ikinci-yasa"><span class="bno">2.</span>Dönme için ikinci yasa</h2>
+<p>Sabit bir eksen etrafında dönen katı cisim için:</p>
+<div class="formul">\[\sum\tau = I\alpha\]</div>
+<p>Bu, $\sum F = ma$'nın dönmedeki karşılığıdır: tork kuvvetin, eylemsizlik momenti kütlenin, açısal ivme ivmenin yerini alır.</p>
+<div class="tablo"><table><thead><tr><th>Öteleme</th><th>Dönme</th></tr></thead><tbody><tr><td>$x$, $v$, $a$</td><td>$\theta$, $\omega$, $\alpha$</td></tr><tr><td>kütle $m$</td><td>eylemsizlik momenti $I$</td></tr><tr><td>kuvvet $F$</td><td>tork $\tau$</td></tr><tr><td>$\sum F = ma$</td><td>$\sum\tau = I\alpha$</td></tr><tr><td>$K = \tfrac12 mv^2$</td><td>$K_R = \tfrac12 I\omega^2$</td></tr><tr><td>$W = \int F\,dx$</td><td>$W = \int\tau\,d\theta$</td></tr><tr><td>$P = Fv$</td><td>$P = \tau\omega$</td></tr><tr><td>$p = mv$</td><td>$L = I\omega$</td></tr></tbody></table></div>
+<h2 id="kutleli-makara"><span class="bno">3.</span>Kütleli makara</h2>
+<p>Ünite 4'te makaraları kütlesiz saymıştık. Makaranın kütlesi varsa onu döndürmek için tork gerekir; bu yüzden <strong>ipin iki yanındaki gerilmeler farklıdır</strong>. İp kaymıyorsa makaranın kenarı ip ile aynı hızda gider: $a = R\alpha$.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · İpe asılı kütle ve disk makara</div>
+<p>Kütlesi $M = 2.0$ kg, yarıçapı $R = 0.30$ m olan dolu disk şeklindeki bir makaraya sarılı ipin ucunda $m = 1.0$ kg'lık bir kütle asılı. Kütle serbest bırakılıyor. İvmeyi, ipteki gerilmeyi ve makaranın açısal ivmesini bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Asılı kütle (aşağı pozitif): $mg - T = ma$.</p>
+<p>Makara: $TR = I\alpha = \tfrac12 MR^2 \cdot \dfrac{a}{R} \Rightarrow T = \tfrac12 Ma$.</p>
+<p>Birleştirince:</p>
+<div class="formul">\[a = \frac{mg}{m + M/2} = \frac{10}{1.0 + 1.0} = 5.0\ \text{m/s}^2\]</div>
+<div class="formul">\[T = \tfrac12(2.0)(5.0) = 5.0\ \text{N}, \qquad \alpha = \frac{a}{R} = 16.7\ \text{rad/s}^2\]</div>
+<p>Makara kütlesiz olsaydı kütle serbest düşerdi ($a = g$). Makaranın eylemsizliği, sanki sisteme $M/2$ kadar kütle eklemiş gibi davranır.</p>
+</div>
+</div>
+<h2 id="donmede-is-guc-ve-enerji"><span class="bno">4.</span>Dönmede iş, güç ve enerji</h2>
+<p>Tork bir $d\theta$ açısı boyunca $dW = \tau\,d\theta$ iş yapar; güç $P = \tau\omega$'dır. İş–enerji teoremi dönmede de geçerlidir: $W_{\text{net}} = \Delta(\tfrac12 I\omega^2)$. Mekanik enerjinin korunumu da dönme enerjisi eklenerek kullanılır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Düşen çubuk</div>
+<p>$L$ uzunluğunda, $M$ kütleli düzgün bir çubuk bir ucundan menteşeli; yatay konumdan serbest bırakılıyor. En alt (düşey) konumdaki açısal hızı ve ucunun sürati nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kütle merkezi $L/2$ kadar alçalır; bu potansiyel enerji dönme enerjisine dönüşür. Uç etrafında $I = \tfrac13 ML^2$:</p>
+<div class="formul">\[Mg\frac{L}{2} = \tfrac12\left(\tfrac13 ML^2\right)\omega^2 \ \Rightarrow\ \omega = \sqrt{\frac{3g}{L}}\]</div>
+<p>Ucun sürati $v = L\omega = \sqrt{3gL}$. Bu, $L$ yüksekliğinden serbest düşen bir cismin hızından ($\sqrt{2gL}$) büyüktür!</p>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>30 cm'lik bir anahtarın ucuna, anahtara dik 40 N kuvvet uygulanıyor. Tork nedir?</li><li>Aynı kuvvet anahtara 30° açıyla uygulanırsa tork nedir?</li><li>$I = 2.0$ kg·m² olan bir tekerleğe 10 N·m'lik net tork uygulanıyor. Açısal ivmesi nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\tau = 0.30 \times 40 = 12$ N·m.</li><li>$\tau = 0.30(40)\sin30° = 6.0$ N·m.</li><li>$\alpha = 10/2.0 = 5.0$ rad/s².</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 4</div>
+<h1>Yuvarlanma hareketi</h1><p class="oz">Kaymadan yuvarlanma koşulu, öteleme ve dönmenin birleşimi, eğik düzlemde yarış.</p>
+<div class="metin"><h2 id="kaymadan-yuvarlanma"><span class="bno">1.</span>Kaymadan yuvarlanma</h2>
+<p>Yerde kaymadan yuvarlanan bir tekerlek bir tur attığında, merkezi çevre uzunluğu $2\pi R$ kadar ilerler. Bu yüzden kütle merkezinin hızı ve ivmesi açısal büyüklüklere bağlıdır:</p>
+<div class="formul">\[v_{KM} = R\omega, \qquad a_{KM} = R\alpha\]</div>
+<p>Yuvarlanma, <strong>kütle merkezinin ötelemesi</strong> ile <strong>kütle merkezi etrafında dönmenin</strong> birleşimidir. Her noktanın hızı bu iki hızın vektör toplamıdır.</p>
+<figure class="cizim"><svg class="cz" viewBox="0 0 460 292" width="460" xmlns="http://www.w3.org/2000/svg" role="img"><title>Kaymadan yuvarlanan tekerlekte noktaların hızı</title><polyline points="6.0,254.9 454.0,254.9" class="k0" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="167.8" cy="155.3" rx="99.6" ry="99.6" class="k0 a9" stroke-width="2"/>
+<line x1="267.3" y1="155.3" x2="327.4" y2="215.4" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="332.7,220.7 322.8,217.8 329.8,210.8" class="d1"/>
+<circle cx="267.3" cy="155.3" r="3" class="d0"/>
+<line x1="238.2" y1="84.9" x2="342.8" y2="128.3" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="349.7,131.1 339.5,132.3 343.3,123.1" class="d1"/>
+<circle cx="238.2" cy="84.9" r="3" class="d0"/>
+<line x1="167.8" y1="55.8" x2="290.9" y2="55.8" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="298.4,55.8 289.4,60.8 289.4,50.8" class="d1"/>
+<circle cx="167.8" cy="55.8" r="3" class="d0"/>
+<line x1="97.4" y1="84.9" x2="202.0" y2="41.6" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="208.9,38.7 202.5,46.8 198.7,37.6" class="d1"/>
+<circle cx="97.4" cy="84.9" r="3" class="d0"/>
+<line x1="68.2" y1="155.3" x2="128.3" y2="95.3" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="133.6,90.0 130.7,99.9 123.7,92.8" class="d1"/>
+<circle cx="68.2" cy="155.3" r="3" class="d0"/>
+<line x1="97.4" y1="225.7" x2="113.6" y2="186.5" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="116.5,179.5 117.7,189.8 108.5,185.9" class="d1"/>
+<circle cx="97.4" cy="225.7" r="3" class="d0"/>
+<circle cx="167.8" cy="254.9" r="4.5" class="d2"/>
+<line x1="238.2" y1="225.7" x2="254.4" y2="265.0" class="k1" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="257.3,271.9 249.3,265.5 258.5,261.7" class="d1"/>
+<circle cx="238.2" cy="225.7" r="3" class="d0"/>
+<line x1="167.8" y1="155.3" x2="225.6" y2="155.3" class="k2" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="233.1,155.3 224.1,160.4 224.1,150.3" class="d2"/>
+<circle cx="167.8" cy="155.3" r="3" class="d0"/>
+<polyline points="167.8,254.9 167.8,55.8" class="k9" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="307.8" y="55.8" class="v c1" text-anchor="start" dominant-baseline="middle">2v</text>
+<text x="240.6" y="142.9" class="v c2" text-anchor="start" dominant-baseline="middle">v<tspan baseline-shift="sub" font-size="72%">KM</tspan></text>
+<text x="177.1" y="272.3" class="t" text-anchor="start" dominant-baseline="middle">v = 0 (temas noktası)</text>
+<text x="342.0" y="223.8" class="v c1" text-anchor="start" dominant-baseline="middle">√2 v</text></svg><figcaption><b>Şekil 7.3</b> Kaymadan yuvarlanan tekerlekte kenar noktalarının hızları. Merkez $v_{KM}$ ile gider; en üst nokta $2v_{KM}$ ile en hızlıdır; yere değen nokta o anda <strong>durgundur</strong>. Her noktanın hızı, temas noktasından o noktaya çizilen çizgiye diktir.</figcaption></figure>
+<p>Temas noktası anlık olarak durduğu için ona etki eden statik sürtünme <strong>iş yapmaz</strong>; kaymadan yuvarlanmada mekanik enerji korunur.</p>
+<h2 id="yuvarlanan-cismin-kinetik-enerjisi"><span class="bno">2.</span>Yuvarlanan cismin kinetik enerjisi</h2>
+<div class="formul">\[K = \tfrac12 M v_{KM}^2 + \tfrac12 I_{KM}\,\omega^2\]</div>
+<p>$\omega = v_{KM}/R$ yazınca $K = \tfrac12\left(M + \dfrac{I_{KM}}{R^2}\right)v_{KM}^2$.</p>
+<h2 id="egik-duzlemde-yuvarlanma"><span class="bno">3.</span>Eğik düzlemde yuvarlanma</h2>
+<p>$h$ yüksekliğinden durgun hâlden kaymadan yuvarlanan bir cisim için enerji korunumu:</p>
+<div class="formul">\[Mgh = \tfrac12\left(M + \frac{I_{KM}}{R^2}\right)v^2 \ \Rightarrow\ v = \sqrt{\frac{2gh}{1 + I_{KM}/MR^2}}\]</div>
+<p>İvme de aynı paydayla küçülür: $a = \dfrac{g\sin\theta}{1 + I_{KM}/MR^2}$.</p>
+<div class="tablo"><table><thead><tr><th>Cisim</th><th>$I_{KM}/MR^2$</th><th>$h = 1$ m'den sonra $v$</th></tr></thead><tbody><tr><td>Kayan blok (sürtünmesiz)</td><td>0</td><td>4.47 m/s</td></tr><tr><td>Dolu küre</td><td>2/5</td><td>3.78 m/s</td></tr><tr><td>Dolu silindir</td><td>1/2</td><td>3.65 m/s</td></tr><tr><td>Küresel kabuk</td><td>2/3</td><td>3.46 m/s</td></tr><tr><td>Halka</td><td>1</td><td>3.16 m/s</td></tr></tbody></table></div>
+<p>Sonuç kütleye ve yarıçapa bağlı değildir, yalnızca <strong>şekle</strong> bağlıdır. Yarışı her zaman dolu küre kazanır, halka sona kalır: enerjisinin daha büyük kısmını dönmeye harcayan cisim daha yavaş ilerler.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Yuvarlanan top</div>
+<p>Bir bovling topu (dolu küre) 2.0 m yükseklikteki bir rampadan kaymadan yuvarlanıyor. Rampanın dibindeki hızı nedir? Kinetik enerjisinin ne kadarı dönme enerjisidir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[v = \sqrt{\frac{2(10)(2.0)}{1 + 2/5}} = \sqrt{28.6} = 5.3\ \text{m/s}\]</div>
+<p>Dönme enerjisinin toplam kinetik enerjiye oranı:</p>
+<div class="formul">\[\frac{\tfrac12\cdot\tfrac25 MR^2\omega^2}{\tfrac12(1 + \tfrac25)Mv^2} = \frac{2/5}{7/5} = \frac27 \approx \%29\]</div>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Kaymadan yuvarlanan bir tekerlekte hangi nokta en hızlı gider?</li><li>Aynı rampada aynı yükseklikten bırakılan dolu silindir ile halkadan hangisi önce iner?</li><li>Kaymadan yuvarlanan 2 kg'lık bir halkanın KM hızı 3 m/s. Toplam kinetik enerjisi nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>En üst nokta: $2v_{KM}$.</li><li>Dolu silindir. $I/MR^2$ değeri daha küçük olduğu için ivmesi daha büyüktür.</li><li>Halkada $I = MR^2$: $K = \tfrac12 Mv^2 + \tfrac12 Mv^2 = Mv^2 = 18$ J.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 5</div>
+<h1>Açısal momentum ve korunumu</h1><p class="oz">Parçacığın ve katı cismin açısal momentumu, tork ile ilişkisi ve korunumu: patenci, dönen platform.</p>
+<div class="metin"><h2 id="acisal-momentum"><span class="bno">1.</span>Açısal momentum</h2>
+<p>Bir parçacığın, bir O noktasına göre <strong>açısal momentumu</strong>:</p>
+<div class="formul">\[\vec L = \vec r\times\vec p = m\,\vec r\times\vec v, \qquad L = mvr\sin\phi\]</div>
+<p>Sabit bir eksen etrafında dönen katı cisim için bütün parçacıkların açısal momentumları toplanınca:</p>
+<div class="formul">\[L = I\omega\]</div>
+<p>Birimi kg·m²/s'dir. Doğrusal momentumla ikinci yasa arasındaki ilişkinin dönmedeki karşılığı:</p>
+<div class="formul">\[\sum\vec\tau_{\text{dış}} = \frac{d\vec L}{dt}\]</div>
+<h2 id="acisal-momentumun-korunumu"><span class="bno">2.</span>Açısal momentumun korunumu</h2>
+<div class="not"><div class="kutu-bas">Açısal momentumun korunumu</div>
+<p>Bir sisteme etki eden <strong>net dış tork sıfırsa</strong>, sistemin toplam açısal momentumu sabittir: $I_i\omega_i = I_s\omega_s$.</p>
+</div>
+<p>Sistem şeklini değiştirip eylemsizlik momentini küçültürse daha hızlı döner. Patenci kollarını kendine çekince hızlanır, açınca yavaşlar. Dalgıçlar ve jimnastikçiler takla atarken bedenlerini toplayarak dönüşü hızlandırır. Çöken bir yıldız (nötron yıldızı) saniyede yüzlerce tur atacak kadar hızlanır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Patenci</div>
+<p>Bir patencinin kolları açıkken eylemsizlik momenti 3.5 kg·m², toplanmışken 1.0 kg·m². Kolları açıkken saniyede 1.0 tur atıyor. Kollarını topladığında kaç tur atar? Kinetik enerjisi ne olur?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Buz sürtünmesiz sayılırsa dış tork yok:</p>
+<div class="formul">\[3.5(1.0) = 1.0\,f_s \ \Rightarrow\ f_s = 3.5\ \text{tur/s}\]</div>
+<p>Kinetik enerji $K = L^2/2I$; $L$ sabit, $I$ 3.5 kat azaldı: $K$ <strong>3.5 katına çıkar</strong>. Ek enerjiyi patencinin kaslarının kollarını içeri çekerken yaptığı iş sağlar. Açısal momentum korunur, kinetik enerji korunmaz.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Dönen platform</div>
+<p>Kütlesi 100 kg, yarıçapı 2.0 m olan bir disk platform (dönme dolap) 2.0 rad/s ile dönüyor. Kenarında duran 60 kg'lık bir çocuk merkeze yürüyor. Platformun son açısal hızı nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Platform: $I_p = \tfrac12(100)(2.0)^2 = 200$ kg·m². Çocuk kenardayken $mR^2 = 60(4.0) = 240$ kg·m², merkezdeyken 0.</p>
+<div class="formul">\[(200 + 240)(2.0) = 200\,\omega_s \ \Rightarrow\ \omega_s = 4.4\ \text{rad/s}\]</div>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir parçacık düz bir çizgide sabit hızla gidiyor. Çizginin dışındaki bir noktaya göre açısal momentumu sabit midir?</li><li>Dünya'nın yarıçapı küçülseydi gün uzar mı, kısalır mı?</li><li>$I = 4$ kg·m² olan bir disk 6 rad/s ile dönerken üstüne, $I = 2$ kg·m² olan durgun bir disk düşüp yapışıyor. Ortak açısal hız nedir?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>Evet. Net kuvvet (ve dolayısıyla tork) sıfır; $L = mvd$ ($d$: noktanın çizgiye dik uzaklığı) sabittir.</li><li>$I$ azalır, $L$ korunur, $\omega$ artar: gün kısalırdı.</li><li>$4(6) = 6\omega \Rightarrow \omega = 4$ rad/s.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 6</div>
+<h1>Kitap testi (Bölüm 7)</h1><p class="oz">Karaoğlu, Bölüm 7 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler.</p>
+<div class="metin"><h2 id="nasil-kullanilir"><span class="bno">1.</span>Nasıl kullanılır</h2>
+<p>Numaralar kitaptakiyle aynıdır. Kitap torka <strong>kuvvet momenti</strong> de der.</p></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li><strong>1.</strong> Hangi bağıntı yanlış? (a) $v = r\omega$ (b) $a_t = r\alpha$ (c) $a_r = r\omega^2$ (d) $L = I\omega^2$</li><li><strong>2.</strong> Diskin kütlesi 2, yarıçapı 3 katına çıkıyor. Eylemsizlik momenti?</li><li><strong>3.</strong> Torkun tanımı için hangisi yanlış? (a) Kuvvet × moment kolu (b) Uzaklık × kuvvetin dik bileşeni (c) Kuvvet × uzaklık</li><li><strong>4.</strong> Teğetsel $F$ ($R$'de), $2F$ ($3R$'de), $3F$ ($2R$'de). En küçük tork?</li><li><strong>5.</strong> Hangisi doğru?</li><li><strong>6.</strong> Dört eşit parçalı çubuk, O ilk bölmede. 6 N (sol uç, yukarı), 7 N (ikinci bölme, aşağı), 4 N (üçüncü bölme, yukarı), 8 N (sağ uçta, çubuk boyunca). En büyük tork?</li><li><strong>7.</strong> Eylemsizlik momenti için hangisi yanlış?</li><li><strong>8.</strong> Açısal ivme sıfırsa hangileri yanlış? I. Net tork sıfır II. Açısal hız sıfır III. Merkezcil ivme sıfır IV. Teğetsel ivme sıfır</li><li><strong>9.</strong> $m$ kütlesi $R$'de, $2m$ kütlesi $R/2$'de. Hangisinin $I$'sı büyük?</li><li><strong>10.</strong> Eşit kütle ve yarıçaplı halka ve diske aynı teğetsel $F$. Hangisi çabuk hızlanır?</li><li><strong>11.</strong> $\omega$ 2, $I$ 3 katına çıkıyor. Kinetik enerji?</li><li><strong>12.</strong> Aynı durumda açısal momentum?</li><li><strong>13.</strong> Kutuplardaki buzlar erirse Dünya'nın dönme hızı?</li><li><strong>14.</strong> Tekerlekte merkezden 1 cm ve 2 cm uzaktaki A, B noktaları için?</li><li><strong>15.</strong> 3 kg, $I_{KM} = 5$ kg·m², 2 m uzaktaki paralel eksen?</li><li><strong>16.</strong> Hangisinin $I$'sı büyük? A: iki $m$, $r$'de; B: $7m$, $r$'de; C: $2m$, $2r$'de; D: iki $3m$, $r$'de</li><li><strong>17.</strong> Yuvarlanan cisim için hangisi yanlış? (a) Her noktanın çizgisel hızı farklı (b) Yere değen noktanın hızı sıfır (c) Sürtünme kuvveti yoktur</li><li><strong>18.</strong> Eşit kütle ve yarıçaplı dolu ve boş silindir aynı yükseklikten yuvarlanıyor. Hangisi önce varır?</li><li><strong>19.</strong> Net tork sıfırsa hangisi yanlış?</li><li><strong>20.</strong> Yuvarlanan cisim için hangisi doğru? (a) Dönme ekseni kütle merkezidir (b) Dönme ekseni yere değen noktadır (c) Öteleme kinetik enerjisi sıfır (d) Dönme kinetik enerjisi sıfır</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li><strong>(d).</strong> Doğrusu $L = I\omega$.</li><li><strong>(d) 18 kat.</strong> $I \propto MR^2 = 2 \times 9$.</li><li><strong>(c).</strong> Yalnız kuvvet uzaklığa dik olduğunda doğrudur.</li><li><strong>(a) $F$.</strong> Torklar $FR$, $6FR$, $6FR$.</li><li><strong>(c) Net tork sıfırsa cisim dönmez veya sabit açısal hızla döner.</strong></li><li><strong>(a) 4 N.</strong> Bir bölme $d$ ise: $6d$, $7d$, $4(2d) = 8d$, 8 N'nin torku sıfır (çubuk doğrultusunda).</li><li><strong>(d) Hız arttıkça artar.</strong> $I$ yalnız kütleye ve kütlenin eksene göre dağılımına bağlıdır.</li><li><strong>(c) II ve III.</strong> Cisim sabit $\omega$ ile dönebilir; o zaman merkezcil ivme $r\omega^2 \neq 0$.</li><li><strong>(a) $m$.</strong> $mR^2$ ile $2m(R/2)^2 = mR^2/2$.</li><li><strong>(b) Disk.</strong> $I$'sı küçük ($\tfrac12MR^2 &lt; MR^2$), $\alpha = \tau/I$ büyük.</li><li><strong>(c) 12 kat.</strong> $K = \tfrac12I\omega^2$.</li><li><strong>(b) 6 kat.</strong> $L = I\omega$.</li><li><strong>(b) Azalır.</strong> Su ekvatora doğru yayılır, $I$ artar; $L$ korunduğundan $\omega$ azalır (gün uzar).</li><li><strong>(d) Açısal hızları aynıdır.</strong> Çizgisel hız ve ivmeler $r$ ile orantılıdır.</li><li><strong>(c) 17 kg·m².</strong> $I = I_{KM} + Md^2 = 5 + 12$.</li><li><strong>(c) C.</strong> A: $2mr^2$, B: $7mr^2$, C: $8mr^2$, D: $6mr^2$.</li><li><strong>(c).</strong> Kaymadan yuvarlanmayı statik sürtünme sağlar. (Yatayda sabit hızla yuvarlanmada sürtünme sıfır olabilir; ama genel ifade yanlıştır.)</li><li><strong>(a) Dolu silindir.</strong> $I$'sı küçük olduğundan enerjinin daha büyük kısmı ötelemeye gider: $v^2 = \dfrac{2gh}{1 + I/MR^2}$.</li><li><strong>(c) Açısal momentum düzgün artar.</strong> Net tork sıfırsa $L$ sabittir.</li><li><strong>(b)</strong>: her an yere değen nokta etrafında saf dönme yapar (anlık dönme ekseni). Hareketi "KM'nin ötelenmesi + KM etrafında dönme" diye ayırmak da doğrudur; o bakışta (a) da savunulabilir. (c) ve (d) kesin yanlıştır.</li></ol></div></section>
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 7</div>
+<h1>Kitap problemleri (Bölüm 7) çözümleri</h1><p class="oz">Karaoğlu, Bölüm 7 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.</p>
+<div class="metin"><h2 id="7-1-acisal-kinematik"><span class="bno">1.</span>7.1 Açısal kinematik</h2>
+<p>Dönüşüm: $1\ \text{dev/dk} = 2\pi/60$ rad/s; 1 devir $= 2\pi$ rad.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Problem 7.1</div>
+<p>Durgun hâlden 3 s'de 54 dev/dk'ya. $\alpha$ ve devir sayısı? [Kitap: $0.6\pi$ rad/s²; 1.4 devir]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega = 54(2\pi/60) = 1.8\pi$ rad/s; $\alpha = 1.8\pi/3 = 0.6\pi$ rad/s².</p>
+<p>$\theta = \tfrac12\alpha t^2 = 0.3\pi(9) = 2.7\pi$ rad $= 1.35$ devir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Problem 7.2</div>
+<p>90 dev/dk'dan 6 devirde duruyor. $\alpha$ ve süre? [Kitap: −0.38 rad/s²; 8 s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega_0 = 3\pi$ rad/s, $\theta = 12\pi$ rad. $t = 2\theta/\omega_0 = 8$ s.</p>
+<p>$\alpha = -\omega_0/t = -3\pi/8 = -0.375\pi = -1.18$ rad/s². <strong>Kitapta "$-0.38$" yazılmış ama yanında $\pi$ unutulmuş</strong>: doğrusu $-0.38\pi$ rad/s², yani −1.18 rad/s².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Problem 7.3</div>
+<p>2 s'de 3 devir yapıp 120 dev/dk'ya ulaşıyor. $\alpha$ ve $\omega_0$? [Kitap: $0.5\pi$ rad/s²; $3\pi$ rad/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega = 4\pi$ rad/s, $\theta = 6\pi$ rad. $\theta = \tfrac12(\omega_0 + \omega)t \Rightarrow 6\pi = (\omega_0 + 4\pi) \Rightarrow \omega_0 = 2\pi$ rad/s (60 dev/dk).</p>
+<p>$\alpha = (4\pi - 2\pi)/2 = \pi$ rad/s².</p>
+<p><strong>Kitabın cevapları tutarsız</strong>: $\omega_0 = 3\pi$, $\alpha = 0.5\pi$ alınırsa 2 s'de $7\pi$ rad = 3.5 devir eder, 3 değil.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 4 · Problem 7.4</div>
+<p>$r = 30$ cm, $\alpha = 20$ rad/s², 45 dev/dk'ya ulaşıyor. $v$, $a_t$, $a_r$? [Kitap: $0.45\pi$ m/s; 6; 6.8 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega = 1.5\pi$ rad/s. $v = r\omega = 0.45\pi = 1.41$ m/s. $a_t = r\alpha = 6$ m/s². $a_r = r\omega^2 = 0.3(1.5\pi)^2 = 6.7$ m/s².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 5 · Problem 7.5</div>
+<p>$R = 80$ cm, çevre hızı 24 m/s; 5 s'de duruyor. (a) $\alpha$, devir (b) başlangıçta $a_t$, $a_r$? [Kitap: −6 rad/s², 6 devir; −4.8; 720 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega_0 = 24/0.8 = 30$ rad/s; $\alpha = -30/5 = -6$ rad/s².</p>
+<p>$\theta = \tfrac12(30)(5) = 75$ rad $= 75/2\pi = 11.9$ devir. <strong>Kitaptaki "6 devir" hatalı; doğrusu yaklaşık 12 devir.</strong></p>
+<p>$a_t = R\alpha = -4.8$ m/s², $a_r = R\omega_0^2 = 0.8(900) = 720$ m/s².</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 6 · Problem 7.6 · Bisiklet zinciri</div>
+<p>Pedal dişlisi 10 cm, arka dişli 5 cm. Pedal 2 s'de 30 dev/dk'ya. (a) $\alpha_1$ (b) $\omega_2$, $\alpha_2$ (c) merkezcil ivmeler? [Kitap: 1.57; $\omega_2 = 3.14$, $\alpha_2 = 6.28$; 0.99; 1.97 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $\omega_1 = \pi$ rad/s, $\alpha_1 = \pi/2 = 1.57$ rad/s².</p>
+<p>(b) Zincir hızı ortak: $\omega_1R_1 = \omega_2R_2 \Rightarrow \omega_2 = 2\omega_1 = 2\pi = 6.28$ rad/s; aynı şekilde $\alpha_2 = 2\alpha_1 = 3.14$ rad/s². <strong>Kitapta bu iki değer yer değiştirmiş.</strong></p>
+<p>(c) $a_{1r} = 0.1\pi^2 = 0.99$ m/s², $a_{2r} = 0.05(2\pi)^2 = 1.97$ m/s² (bu değer $\omega_2 = 2\pi$ ile tutarlıdır).</p>
+</div>
+</div>
+<h2 id="7-2-7-4-tork-ve-donme-dinamigi"><span class="bno">2.</span>7.2–7.4 Tork ve dönme dinamiği</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 7 · Problem 7.7 · Beş kuvvet</div>
+<p>Hepsi 10 N; O'nun 1 m solunda $F_3$ yukarı, O'da $F_4$ aşağı, 1 m sağda $F_5$ çubukla 37° aşağı-sağa, 2 m sağda $F_2$ yukarı, 3 m sağda $F_1$ çubuk boyunca. $I_O = 5$ kg·m². [Kitap: saat ibresinin tersine 0.8 rad/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Saat ibresinin tersi pozitif. $\tau = x F_y$:</p>
+<p>$F_3$: $(-1)(10) = -10$; $F_4$: 0 (O'dan geçer); $F_5$: $F_y = -10\sin37° = -6$, $\tau = -6$; $F_2$: $+20$; $F_1$: 0 (doğrultusu O'dan geçer).</p>
+<div class="formul">\[\tau_{\text{net}} = 4\ \text{N·m}, \qquad \alpha = 4/5 = 0.8\ \text{rad/s}^2 \text{ (saat ibresinin tersine)}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 8 · Problem 7.8 · Ağır makara</div>
+<p>$R = 10$ cm, $I = 0.1$ kg·m², $m_1 = 1$, $m_2 = 2$ kg. [Kitap: 7.7 rad/s²; 0.77 m/s²; 11 N; 19 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[a = \frac{(m_2 - m_1)g}{m_1 + m_2 + I/R^2} = \frac{10}{3 + 10} = 0.77\ \text{m/s}^2, \qquad \alpha = a/R = 7.7\ \text{rad/s}^2\]</div>
+<p>$T_1 = m_1(g + a) = 10.8$ N, $T_2 = m_2(g - a) = 18.5$ N. Makara ağır olduğu için gerilmeler eşit değildir.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 9 · Problem 7.9 · Kare levha</div>
+<p>1 m kenarlı kare, $I_O = 7$ kg·m². $F_1 = 10$ N sol alt köşeden sağa; $F_2 = 20$ N sağ alt köşeden, düşeyle 37° sağa-yukarı; $F_3 = 30$ N sağ üst köşeden, düşeyle 60° sağa-aşağı. [Kitap: 5 rad/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>O merkezde; $\tau = xF_y - yF_x$ (saat ibresinin tersi +):</p>
+<p>$F_1$: $(-0.5, -0.5)$, $(10, 0)$: $\tau = +5$. $F_2$: $(0.5, -0.5)$, $(12, 16)$: $\tau = 8 + 6 = +14$. $F_3$: $(0.5, 0.5)$, $(26, -15)$: $\tau = -7.5 - 13 = -20.5$.</p>
+<div class="formul">\[\tau_{\text{net}} = -1.5\ \text{N·m}, \qquad \alpha = 0.21\ \text{rad/s}^2 \text{ (saat ibresi yönünde)}\]</div>
+<p><strong>Kitabın cevabı (5 rad/s²) şekildeki yönlerle uyuşmuyor.</strong> Yöntemi bil: her kuvvetin torkunu işaretiyle bul, topla, $I$'ya böl.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 10 · Problem 7.10 · Eğik düzlem ve makara</div>
+<p>$R = 20$ cm, $I = 0.4$ kg·m², 37°, $\mu = 0.2$, $m = 1$ kg. [Kitap: 2 rad/s²; 0.4 m/s²; 4 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Blok: $mg\sin37° - \mu mg\cos37° - T = ma$; makara: $TR = I a/R$.</p>
+<div class="formul">\[a = \frac{6 - 1.6}{1 + I/R^2} = \frac{4.4}{11} = 0.4\ \text{m/s}^2, \quad \alpha = 2\ \text{rad/s}^2, \quad T = \frac{Ia}{R^2} = 4\ \text{N}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 11 · Problem 7.11 · Basamaklı makara</div>
+<p>$I = 0.45$ kg·m²; $R_1 = 10$ cm'deki ip $\mu = 0.4$ zeminde $m_1 = 1$ kg'a, $R_2 = 20$ cm'deki ip sarkan $m_2 = 2$ kg'a. [Kitap: 7.2 rad/s²; 0.7; 1.4 m/s²; 4.7 N; 17 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$a_1 = 0.1\alpha$, $a_2 = 0.2\alpha$. $m_1$: $T_1 - 4 = 0.1\alpha$. $m_2$: $20 - T_2 = 0.4\alpha$. Makara: $0.2T_2 - 0.1T_1 = 0.45\alpha$.</p>
+<div class="formul">\[0.2(20 - 0.4\alpha) - 0.1(4 + 0.1\alpha) = 0.45\alpha \ \Rightarrow\ 3.6 = 0.54\alpha \ \Rightarrow\ \alpha = 6.7\ \text{rad/s}^2\]</div>
+<p>$a_1 = 0.67$, $a_2 = 1.33$ m/s², $T_1 = 4.7$ N, $T_2 = 17.3$ N. Kitabın $\alpha$'sı biraz farklı; gerilmeler aynı çıkıyor.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 12 · Problem 7.12 · İki eğim, ağır makara</div>
+<p>30°'de $m_1 = 1$ kg, 53°'de $m_2 = 2$ kg; $R = 0.5$ m, $I = 2$ kg·m²; sürtünme yok. [Kitap: 2 rad/s²; 1 m/s²; 6 N; 14 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<div class="formul">\[a = \frac{m_2g\sin53° - m_1g\sin30°}{m_1 + m_2 + I/R^2} = \frac{16 - 5}{3 + 8} = 1\ \text{m/s}^2, \quad \alpha = 2\ \text{rad/s}^2\]</div>
+<p>$T_1 = m_1(a + g\sin30°) = 6$ N, $T_2 = m_2(g\sin53° - a) = 14$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 13 · Problem 7.13 · İki makara</div>
+<p>$I_1 = 0.1$, $R_1 = 0.1$ m; $I_2 = 0.2$, $R_2 = 0.2$ m; $m = 5$ kg. [Kitap: 2.5 m/s²; 25; 12.5 rad/s²; 25 N; 37.5 N]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>İp hızı ortak: $a = \alpha_1R_1 = \alpha_2R_2$.</p>
+<p>Makara 1: $T_1R_1 = I_1a/R_1 \Rightarrow T_1 = 10a$. Makara 2: $(T_2 - T_1)R_2 = I_2a/R_2 \Rightarrow T_2 - T_1 = 5a$. Kütle: $50 - T_2 = 5a$.</p>
+<p>Toplam: $50 = 20a \Rightarrow a = 2.5$ m/s², $\alpha_1 = 25$, $\alpha_2 = 12.5$ rad/s², $T_1 = 25$ N, $T_2 = 37.5$ N.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 14 · Problem 7.14 · Kâğıt havlu rulosu</div>
+<p>$R = 10$ cm, $I = 0.2$ kg·m²; duvara 37°'lik iple bağlı; duvarla $\mu = 0.3$; teğet ve aşağı $F = 10$ N. $\alpha$? [Kitap: 3.5 rad/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Rulonun ağırlığı ihmal edilir (kütle verilmemiş). Merkezin dengesi: yatay $N = T\sin37°$; düşey $T\cos37° = F + f$, $f = \mu N = 0.18T$.</p>
+<div class="formul">\[T(0.8 - 0.18) = 10 \Rightarrow T = 16.1\ \text{N}, \quad f = 2.9\ \text{N}\]</div>
+<p>Merkeze göre tork: $(F - f)R = I\alpha \Rightarrow \alpha = \dfrac{(10 - 2.9)(0.1)}{0.2} = 3.5$ rad/s².</p>
+</div>
+</div>
+<h2 id="7-5-yuvarlanma-hareketi"><span class="bno">3.</span>7.5 Yuvarlanma hareketi</h2>
+<p>Yuvarlanma problemlerinde kolay yol: <strong>yere değen nokta P'ye göre tork al</strong>; $I_P = I_{KM} + MR^2$ (paralel eksen). Sürtünme ve normal kuvvet P'den geçtiği için torkları sıfırdır.</p>
+<div class="ornek"><div class="kutu-bas">Örnek 15 · Problem 7.15 · İple çekilen tekerlek</div>
+<p>$m = 1$ kg, $R_2 = 20$ cm, $I = 0.2$ kg·m²; $R_1 = 10$ cm'ye sarılı ip dikey yukarı $F = 8$ N ile çekiliyor. [Kitap: 3.3 rad/s²; 0.67 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$F$'nin P'ye göre kolu yatay uzaklık $R_1$: $\tau_P = 8(0.1) = 0.8$ N·m. $I_P = 0.2 + 1(0.2)^2 = 0.24$ kg·m².</p>
+<div class="formul">\[\alpha = 0.8/0.24 = 3.3\ \text{rad/s}^2, \qquad a_{KM} = \alpha R_2 = 0.67\ \text{m/s}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 16 · Problem 7.16 · Küre rampaya çıkıyor</div>
+<p>Küre 7 m/s ile yuvarlanıp 2.8 m yükseklikteki düzlüğe çıkıyor. Son hız? [Kitap: 3 m/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kürede $K = \tfrac12mv^2 + \tfrac12(\tfrac25mR^2)(v/R)^2 = \tfrac{7}{10}mv^2$.</p>
+<div class="formul">\[0.7(49) = 0.7v'^2 + 10(2.8) \Rightarrow v'^2 = 9 \Rightarrow v' = 3\ \text{m/s}\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 17 · Problem 7.17 · Eğik düzlemde iple çekilen tekerlek</div>
+<p>$m = 1$ kg, $R_2 = 20$ cm, $I = 0.4$ kg·m², 37°; $R_1 = 10$ cm'den eğime paralel yukarı $F = 15$ N. [Kitap: 7.5 rad/s²; 1.5 m/s²]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>P'ye göre: $F$'nin kolu $R_2 + R_1 = 0.3$ m (ip, iç çemberin üstünden çıkar); $mg\sin37° = 6$ N, kolu $R_2 = 0.2$ m, ters yönde.</p>
+<div class="formul">\[\tau_P = 15(0.3) - 6(0.2) = 3.3\ \text{N·m}, \quad I_P = 0.4 + 0.04 = 0.44, \quad \alpha = 7.5\ \text{rad/s}^2, \quad a = 1.5\ \text{m/s}^2\]</div>
+</div>
+</div>
+<h2 id="7-6-acisal-momentum-ve-korunumu"><span class="bno">4.</span>7.6 Açısal momentum ve korunumu</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 18 · Problem 7.18 · Kenetlenen diskler</div>
+<p>$I_1 = 2$, $\omega_1 = 8$ rad/s; $I_2 = 3$, ters yönde 6 rad/s. [Kitap: −0.4 rad/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$\omega = \dfrac{2(8) + 3(-6)}{5} = -0.4$ rad/s (ikinci diskin yönünde).</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 19 · Problem 7.19 · Çubuğa saplanan mermi</div>
+<p>Çubuk $M = 10$ kg, $L = 1$ m, üstten menteşeli; 100 g mermi 100 m/s ile alt uca saplanıyor. (a) $\omega$ (b) merminin yükselmesi? [Kitap: 2.9 rad/s; 0.29 m]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Çarpışmada menteşeye göre açısal momentum korunur: $mvL = (\tfrac13ML^2 + mL^2)\omega$.</p>
+<div class="formul">\[0.1(100)(1) = (3.33 + 0.1)\omega \Rightarrow \omega = 2.9\ \text{rad/s}\]</div>
+<p>Sonra enerji: $\tfrac12(3.43)(2.9)^2 = 14.6$ J $= mgh + Mg(h/2) = (1 + 50)h \Rightarrow h = 0.29$ m.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 20 · Problem 7.20 · Delikten çekilen ip</div>
+<p>$m = 1$ kg, $r = 60$ cm, $\omega = 5$ rad/s. (a) $F$ (b) $r = 30$ cm'de $\omega'$? [Kitap: 15 N; 20 rad/s]</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>(a) $F = m\omega^2r = 25(0.6) = 15$ N. (b) $mr^2\omega$ korunur: $\omega' = \omega(r/r')^2 = 4\omega = 20$ rad/s.</p>
+</div>
+</div></div>
+
+</section>
+<section class="bolum-baski">
+<div class="ust">Ünite 7 · Bölüm 8</div>
+<h1>Ünite özeti ve sınav tipi sorular</h1><p class="oz">Dönme hareketinin bütün bağıntıları ve öteleme–dönme birleşik problemleri.</p>
+<div class="metin"><h2 id="formul-ozeti"><span class="bno">1.</span>Formül özeti</h2>
+<div class="tablo"><table><thead><tr><th>Konu</th><th>Bağıntı</th></tr></thead><tbody><tr><td>Açısal hız ve ivme</td><td>$\omega = d\theta/dt$, $\alpha = d\omega/dt$</td></tr><tr><td>Sabit açısal ivme</td><td>$\omega = \omega_i + \alpha t$, $\theta = \omega_it + \tfrac12\alpha t^2$, $\omega^2 = \omega_i^2 + 2\alpha\theta$</td></tr><tr><td>Açısal–doğrusal</td><td>$s = r\theta$, $v = r\omega$, $a_t = r\alpha$, $a_r = r\omega^2$</td></tr><tr><td>Eylemsizlik momenti</td><td>$I = \sum m_ir_i^2$; paralel eksen $I = I_{KM} + Md^2$</td></tr><tr><td>Dönme enerjisi</td><td>$K_R = \tfrac12 I\omega^2$</td></tr><tr><td>Tork</td><td>$\tau = rF\sin\phi = Fd$, $\vec\tau = \vec r\times\vec F$</td></tr><tr><td>İkinci yasa</td><td>$\sum\tau = I\alpha$</td></tr><tr><td>Güç</td><td>$P = \tau\omega$</td></tr><tr><td>Yuvarlanma</td><td>$v_{KM} = R\omega$, $K = \tfrac12 Mv_{KM}^2 + \tfrac12 I_{KM}\omega^2$</td></tr><tr><td>Eğimde yuvarlanma</td><td>$v = \sqrt{2gh/(1 + I_{KM}/MR^2)}$</td></tr><tr><td>Açısal momentum</td><td>$L = I\omega$, $\vec L = \vec r\times\vec p$, $\sum\tau = dL/dt$</td></tr><tr><td>Korunum</td><td>$\sum\tau_{\text{dış}} = 0 \Rightarrow I_i\omega_i = I_s\omega_s$</td></tr></tbody></table></div>
+<h2 id="sinav-tipi-sorular"><span class="bno">2.</span>Sınav tipi sorular</h2>
+<div class="ornek"><div class="kutu-bas">Örnek 1 · Kütleli makaralı Atwood</div>
+<p>Kütlesi 4.0 kg, yarıçapı 0.20 m olan dolu disk makaranın iki yanında 3.0 kg ve 5.0 kg'lık kütleler asılı; ip kaymıyor. Sistemin ivmesi ve iki taraftaki gerilmeler nedir?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>$5.0$ kg iner. Kütleler: $5.0g - T_2 = 5.0a$; $T_1 - 3.0g = 3.0a$. Makara: $(T_2 - T_1)R = \tfrac12 MR^2(a/R) \Rightarrow T_2 - T_1 = 2.0a$.</p>
+<p>Üçü toplanınca: $2.0g = (5.0 + 3.0 + 2.0)a$:</p>
+<div class="formul">\[a = \frac{2.0(10)}{10} = 2.0\ \text{m/s}^2\]</div>
+<p>$T_1 = 3.0(10 + 2.0) = 36$ N, $T_2 = 5.0(10 - 2.0) = 40$ N. Farkları $4.0$ N, makarayı döndüren torku sağlar.</p>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 2 · Yo-yo</div>
+<p>Kütlesi $M$, yarıçapı $R$ olan dolu disk şeklindeki bir yo-yonun ipi tavana bağlı; yo-yo serbest bırakılıyor. İvmesini bul.</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Öteleme: $Mg - T = Ma$. Dönme (KM etrafında): $TR = \tfrac12 MR^2\alpha$ ve $a = R\alpha \Rightarrow T = \tfrac12 Ma$.</p>
+<div class="formul">\[Mg = \tfrac32 Ma \ \Rightarrow\ a = \tfrac23 g = 6.5\ \text{m/s}^2\]</div>
+</div>
+</div>
+<div class="ornek"><div class="kutu-bas">Örnek 3 · Diske çarpan kil</div>
+<p>$I = 0.50$ kg·m² olan yatay bir disk duruyor. Kütlesi 0.20 kg olan bir kil parçası, diskin merkezinden 0.40 m uzaktaki bir noktaya, yarıçapa dik doğrultuda 5.0 m/s ile çarpıp yapışıyor. Diskin açısal hızı ne olur?</p>
+<div class="cozum"><div class="kutu-bas">Çözüm</div>
+<p>Kilin eksene göre açısal momentumu $L = mvr = 0.20(5.0)(0.40) = 0.40$ kg·m²/s. Çarpışmadan sonra $I = 0.50 + 0.20(0.40)^2 = 0.532$ kg·m².</p>
+<div class="formul">\[\omega = \frac{0.40}{0.532} = 0.75\ \text{rad/s}\]</div>
+</div>
+</div></div>
+<section class="dene"><h2>Kendini dene</h2><ol><li>Bir tekerleğin açısal hızı 4 s'de 10 rad/s'den 30 rad/s'ye düzgün çıkıyor. Bu sürede kaç radyan döner?</li><li>0.5 kg·m²'lik bir tekerlek 40 rad/s ile dönüyor. Sabit 2 N·m'lik sürtünme torku onu ne kadar sürede durdurur?</li><li>Aynı yükseklikten kaymadan yuvarlanan dolu küre ile kayan (sürtünmesiz) bir blok yarışıyor. Hangisi önce iner?</li></ol><div class="cevaplar"><b>Cevaplar</b><ol><li>$\Delta\theta = \tfrac12(10 + 30)(4) = 80$ rad.</li><li>$\alpha = -2/0.5 = -4$ rad/s²; $t = 40/4 = 10$ s.</li><li>Blok. Bütün potansiyel enerjisi ötelemeye gider; kürenin %29'u dönmeye gider.</li></ol></div></section>
+</section>
+<footer class="alt">Kişisel çalışma notu · Akdeniz Üniversitesi Kimya Bölümü Fizik 1 dersi için · Bölüm sırası ve sorular Bekir Karaoğlu, <i>Üniversiteler İçin Fizik</i> (Bölüm 1–9) esas alınarak hazırlandı · g = 10 m/s² · Hoca onayından geçmemiştir.</footer>
+</body></html>

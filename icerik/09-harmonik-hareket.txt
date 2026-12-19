@@ -1,0 +1,499 @@
+@unite Harmonik hareket
+@ozet Karaoğlu, Bölüm 9 · Yay–kütle sistemi ve basit harmonik hareket, faz ve başlangıç koşulları, enerji, basit ve fiziksel sarkaç, sönümlü ve zorlanmış salınım, rezonans.
+
+=== yay-kutle | Yay–kütle sistemi ve basit harmonik hareket | 16
+> Geri getirici kuvvetten hareket denklemine: x(t) = A cos(ωt + φ), periyot ve frekans.
+
+## Periyodik hareket
+
+Belli bir sürede kendini tekrarlayan harekete **periyodik hareket** denir: saat sarkacı, gitar teli, kalp atışı, kristaldeki atomlar. Bunların en basiti ve en önemlisi **basit harmonik hareket** (BHH): neredeyse her kararlı denge noktası etrafındaki küçük salınımlar BHH'dir.
+
+## Hareket denklemi
+
+Sürtünmesiz yatay zeminde, yay sabiti $k$ olan bir yaya bağlı $m$ kütlesini düşün. Denge konumu $x = 0$. Kütle $x$ kadar çekilirse Hooke yasası (Ünite 5) geri getirici bir kuvvet verir. İkinci yasa:
+
+$$ -kx = m\frac{d^2x}{dt^2} \quad\Rightarrow\quad \frac{d^2x}{dt^2} = -\omega^2 x, \qquad \omega = \sqrt{\frac{k}{m}} $$
+
+@not Basit harmonik hareketin tanımı
+İvmesi, denge konumundan yer değiştirmeyle **doğru orantılı** ve **ters yönlü** olan hareket basit harmonik harekettir: $a = -\omega^2 x$.
+@son
+
+Bu denklemin çözümü, iki kez türevi kendisinin $-\omega^2$ katı olan fonksiyondur; kosinüs ve sinüs bunu sağlar:
+
+$$ x(t) = A\cos(\omega t + \phi) $$
+
+| Sembol | Ad | Anlamı |
+|---|---|---|
+| $A$ | genlik | denge konumundan en büyük uzaklık |
+| $\omega$ | açısal frekans | rad/s; sistemin kendisi belirler: $\sqrt{k/m}$ |
+| $\phi$ | faz sabiti | $t = 0$'daki durumu belirler |
+| $\omega t + \phi$ | faz | hareketin hangi aşamada olduğunu gösterir |
+
+## Periyot ve frekans
+
+Kosinüs $2\pi$'de bir kendini tekrarladığı için $\omega T = 2\pi$:
+
+$$ T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{m}{k}}, \qquad f = \frac{1}{T} = \frac{1}{2\pi}\sqrt{\frac{k}{m}} $$
+
+@dikkat Periyot genliğe bağlı değildir
+BHH'nin en önemli özelliği: periyot yalnızca $m$ ve $k$'ye bağlıdır, **genliğe bağlı değildir**. Kütleyi 1 cm ya da 10 cm çekip bıraksan da aynı sürede bir salınım yapar. Kütle büyükse yavaş, yay sertse hızlı salınır.
+@son
+
+@ornek Yaya bağlı kütle
+0.50 kg'lık bir kütle, $k = 200$ N/m olan bir yaya bağlı. Kütle dengeden 5.0 cm çekilip bırakılıyor. $\omega$, $f$, $T$ ve hareket denklemini bul.
+@cozum
+$$ \omega = \sqrt{\frac{200}{0.50}} = 20\ \text{rad/s}, \qquad f = \frac{20}{2\pi} = 3.18\ \text{Hz}, \qquad T = \frac{1}{f} = 0.314\ \text{s} $$
+Kütle $t = 0$'da en uçta ($x = A$) ve durgun: $\phi = 0$.
+$$ x(t) = (0.050\ \text{m})\cos(20t) $$
+@son
+
+## Düşey yay
+
+Yay düşey asılıysa kütle, yayı $mg/k$ kadar uzatmış yeni bir denge konumuna yerleşir. Bu yeni denge konumundan ölçülen yer değiştirme için hareket denklemi **aynıdır**; yerçekimi yalnızca denge noktasını kaydırır, periyodu değiştirmez.
+
+@soru Yaya bağlı kütle dört katına çıkarılırsa periyot ne olur? || $T \propto \sqrt m$: iki katına çıkar.
+@soru 2 Hz frekansla salınan bir sistemin periyodu ve açısal frekansı nedir? || $T = 0.5$ s, $\omega = 2\pi(2) = 12.6$ rad/s.
+@soru Bir yaya 0.2 kg asılınca yay 5 cm uzuyor. Bu sistem kaç saniyelik periyotla salınır? || $k = 0.2(10)/0.05 = 40$ N/m; $T = 2\pi\sqrt{0.2/40} = 0.44$ s. (Kısa yol: $T = 2\pi\sqrt{\Delta L/g}$.)
+
+=== hiz-ivme-faz | Hız, ivme, faz ve başlangıç koşulları | 18
+> Konum, hız ve ivme arasındaki faz farkları; en büyük hız ve ivme; A ve φ'yi başlangıç koşullarından bulmak.
+
+## Hız ve ivme
+
+Konum fonksiyonunun türevleri:
+
+$$ x = A\cos(\omega t + \phi) $$
+$$ v = \frac{dx}{dt} = -\omega A\sin(\omega t + \phi) $$
+$$ a = \frac{dv}{dt} = -\omega^2 A\cos(\omega t + \phi) = -\omega^2 x $$
+
+En büyük değerler:
+
+$$ v_{\text{maks}} = \omega A, \qquad a_{\text{maks}} = \omega^2 A $$
+
+@cizim bhh-xva | $\phi = 0$ için konum, hız ve ivme. Hız, konumdan çeyrek periyot ($\pi/2$) öndedir; ivme konumla tam ters fazdadır ($\pi$). Uç noktalarda ($x = \pm A$) hız sıfır, ivme en büyük; denge noktasında ($x = 0$) hız en büyük, ivme sıfır.
+
+Grafikten okunacaklar:
+- **Uç noktalarda** ($x = \pm A$) cisim anlık olarak durur; geri getirici kuvvet ve ivme en büyüktür.
+- **Denge noktasında** ($x = 0$) kuvvet ve ivme sıfırdır ama hız en büyüktür.
+- İvme her zaman denge konumuna doğrudur.
+- BHH sabit ivmeli hareket **değildir**; Ünite 2'nin dört denklemi burada kullanılamaz.
+
+## Başlangıç koşulları
+
+$A$ ve $\phi$, $t = 0$'daki konum $x_0$ ve hız $v_0$'dan bulunur:
+
+$$ x_0 = A\cos\phi, \qquad v_0 = -\omega A\sin\phi $$
+
+$$ A = \sqrt{x_0^2 + \left(\frac{v_0}{\omega}\right)^2}, \qquad \tan\phi = -\frac{v_0}{\omega x_0} $$
+
+Sık çıkan durumlar:
+- Uçtan durgun bırakılırsa: $x_0 = A$, $v_0 = 0$, $\phi = 0$.
+- Dengeden pozitif yönde itilirse: $x_0 = 0$, $v_0 > 0$, $\phi = -\pi/2$, yani $x = A\sin\omega t$.
+
+@ornek Başlangıç koşullarından denklem
+Önceki örnekteki sistemde ($\omega = 20$ rad/s) kütle $t = 0$'da $x_0 = 3.0$ cm'de ve $-0.80$ m/s ile (dengeye doğru) gidiyor. Genliği, faz sabitini ve en büyük hızı bul.
+@cozum
+$$ A = \sqrt{0.030^2 + \left(\frac{-0.80}{20}\right)^2} = \sqrt{0.0009 + 0.0016} = 0.050\ \text{m} $$
+$$ \tan\phi = -\frac{-0.80}{20(0.030)} = 1.33 \ \Rightarrow\ \phi = 53.1° = 0.927\ \text{rad} $$
+($\cos\phi > 0$ ve $\sin\phi > 0$ olmalı, 1. bölge; doğru.) Kontrol: $x_0 = 0.050\cos53.1° = 0.030$ m ✓, $v_0 = -20(0.050)\sin53.1° = -0.80$ m/s ✓.
+
+$v_{\text{maks}} = \omega A = 20(0.050) = 1.0$ m/s.
+@son
+
+@dikkat Hesap makinesi radyan modunda
+$x(t) = A\cos(\omega t + \phi)$ hesabında $\omega t$ radyandır. Hesap makinesini radyan moduna almayı unutma; $\phi$'yi de radyan olarak gir.
+@son
+
+@soru $x = 0.10\cos(5t + \pi/3)$ m hareketinin genliği, periyodu ve en büyük ivmesi nedir? || $A = 0.10$ m, $T = 2\pi/5 = 1.26$ s, $a_{\text{maks}} = 25(0.10) = 2.5$ m/s².
+@soru BHH yapan bir cismin hızı hangi konumda en büyüktür? || Denge konumunda ($x = 0$).
+@soru Bir cisim $x = A/2$ konumundayken ivmesi en büyük ivmenin kaçta kaçıdır? || $a = -\omega^2 x$ olduğundan yarısıdır.
+
+=== enerji | Basit harmonik harekette enerji | 14
+> Kinetik ve potansiyel enerji arasındaki sürekli dönüşüm, toplam enerjinin genliğe bağlılığı ve konuma göre hız.
+
+## Enerjinin dönüşümü
+
+Sürtünmesiz yay–kütle sisteminde mekanik enerji korunur. Kinetik ve potansiyel enerji:
+
+$$ K = \tfrac12 mv^2 = \tfrac12 kA^2\sin^2(\omega t + \phi), \qquad U = \tfrac12 kx^2 = \tfrac12 kA^2\cos^2(\omega t + \phi) $$
+
+($m\omega^2 = k$ kullanıldı.) $\sin^2 + \cos^2 = 1$ olduğundan toplam:
+
+$$ E = K + U = \tfrac12 kA^2 $$
+
+**Toplam enerji genliğin karesiyle orantılıdır** ve hareket boyunca sabittir.
+
+@cizim bhh-enerji | Bir periyot boyunca $U$ (mavi) ve $K$ (yeşil). İkisi sürekli birbirine dönüşür; toplamları sabittir. Her biri bir periyotta iki kez en büyük değerine ulaşır, yani enerjinin salınım frekansı $2f$'dir.
+
+Uç noktalarda bütün enerji potansiyeldir; denge noktasında bütün enerji kinetiktir:
+
+$$ \tfrac12 kA^2 = \tfrac12 m v_{\text{maks}}^2 \ \Rightarrow\ v_{\text{maks}} = A\sqrt{\frac km} = \omega A $$
+
+## Konuma göre hız
+
+Enerji korunumu herhangi bir konumdaki hızı, zamanı bilmeden verir:
+
+$$ \tfrac12 mv^2 + \tfrac12 kx^2 = \tfrac12 kA^2 \ \Rightarrow\ v = \pm\,\omega\sqrt{A^2 - x^2} $$
+
+Ünite 5'teki enerji diyagramı (Şekil 5.3) bu hareketi gösterir: parabol şeklindeki $U(x)$ çukurunda $E$ çizgisi, dönüş noktalarını $\pm A$ olarak belirler.
+
+@ornek Enerji
+$k = 200$ N/m, $m = 0.50$ kg, $A = 5.0$ cm olan sistemde toplam enerjiyi, $x = 3.0$ cm'deki hızı ve bu noktadaki kinetik ve potansiyel enerjiyi bul.
+@cozum
+$$ E = \tfrac12(200)(0.050)^2 = 0.25\ \text{J} $$
+$$ v = 20\sqrt{0.050^2 - 0.030^2} = 20(0.040) = 0.80\ \text{m/s} $$
+$U = \tfrac12(200)(0.030)^2 = 0.09$ J, $K = \tfrac12(0.50)(0.80)^2 = 0.16$ J. Toplam $0.25$ J. ✓
+
+(Önceki bölümdeki başlangıç koşulları ile aynı sonuç: $x_0 = 3$ cm'de hız $0.80$ m/s.)
+@son
+
+@soru Genlik iki katına çıkarsa toplam enerji ve en büyük hız ne olur? || Enerji $A^2$ ile: 4 katı. En büyük hız $A$ ile: 2 katı. Periyot değişmez.
+@soru Hangi konumda kinetik ve potansiyel enerji eşittir? || $\tfrac12 kx^2 = \tfrac12\cdot\tfrac12 kA^2 \Rightarrow x = \pm A/\sqrt2 \approx \pm0.71A$.
+
+=== sarkaclar | Sarkaçlar ve düzgün dairesel hareketle ilişki | 18
+> Basit sarkaç ve küçük açı yaklaşımı, fiziksel sarkaç, burulma sarkacı ve BHH'nin dairesel hareketin izdüşümü olması.
+
+## Basit sarkaç
+
+$L$ uzunluğunda kütlesiz bir ipin ucuna asılı noktasal $m$ kütlesi düşün. İp düşeyle $\theta$ açısı yaptığında, yörüngeye teğet geri getirici kuvvet ağırlığın teğet bileşenidir:
+
+$$ F_t = -mg\sin\theta $$
+
+@cizim sarkac | Basit sarkaç. Gerilme $T$ ipin doğrultusunda; ağırlığın ipe dik bileşeni $mg\sin\theta$ kütleyi dengeye geri çeker. Yay uzunluğu $s = L\theta$.
+
+Yay boyunca konum $s = L\theta$, ikinci yasa $mL\,d^2\theta/dt^2 = -mg\sin\theta$. Bu BHH değildir, çünkü kuvvet $\theta$ ile değil $\sin\theta$ ile orantılı. Ama **küçük açılarda** $\sin\theta \approx \theta$ (radyan; 10°'de hata %0.5):
+
+$$ \frac{d^2\theta}{dt^2} = -\frac gL\,\theta \quad\Rightarrow\quad \omega = \sqrt{\frac gL}, \qquad T = 2\pi\sqrt{\frac Lg} $$
+
+Basit sarkacın periyodu **kütleye bağlı değildir** (Ünite 1'deki boyut analizi örneği) ve küçük açılarda **genliğe de bağlı değildir**. Bu yüzden sarkaçlı saatler yüzyıllarca kullanıldı ve sarkaç $g$'yi ölçmenin hassas bir yoludur.
+
+@ornek Sarkaçla g ölçmek
+Uzunluğu 1.00 m olan bir sarkaç 20 salınımı 40.1 s'de tamamlıyor. $g$ nedir?
+@cozum
+$T = 40.1/20 = 2.005$ s.
+$$ g = \frac{4\pi^2 L}{T^2} = \frac{4\pi^2(1.00)}{(2.005)^2} = 9.82\ \text{m/s}^2 $$
+Tek salınım yerine 20 salınım ölçmek, kronometrenin başlatma–durdurma hatasını 20'ye böler.
+@son
+
+## Fiziksel sarkaç
+
+Kütlesi bir noktada toplanmamış, bir eksen etrafında salınan gerçek bir cisme **fiziksel sarkaç** denir. Askı noktasından kütle merkezine uzaklık $d$, askı noktasına göre eylemsizlik momenti $I$ ise ağırlığın torku $-mgd\sin\theta$ ve $\sum\tau = I\alpha$ (Ünite 7) küçük açılarda:
+
+$$ \omega = \sqrt{\frac{mgd}{I}}, \qquad T = 2\pi\sqrt{\frac{I}{mgd}} $$
+
+Noktasal kütle için $I = mL^2$, $d = L$ konunca basit sarkaç formülü çıkar.
+
+@ornek Sallanan çubuk
+1.0 m uzunluğunda düzgün bir çubuk bir ucundan asılıp salınıyor. Periyodu nedir?
+@cozum
+$I = \tfrac13 mL^2$, $d = L/2$:
+$$ T = 2\pi\sqrt{\frac{\tfrac13 mL^2}{mg\,L/2}} = 2\pi\sqrt{\frac{2L}{3g}} = 2\pi\sqrt{\frac{2(1.0)}{3(10)}} = 1.62\ \text{s} $$
+Aynı uzunlukta basit sarkacın periyodu 1.99 s'dir; çubuğun kütlesinin bir kısmı askı noktasına yakın olduğundan daha hızlı salınır.
+@son
+
+## Burulma sarkacı
+
+Bir telin ucuna asılı disk döndürülüp bırakılırsa tel burulur ve $\tau = -\kappa\theta$ geri getirici torku uygular ($\kappa$: burulma sabiti). Hareket BHH'dir, üstelik küçük açı koşulu da gerekmez:
+
+$$ T = 2\pi\sqrt{\frac{I}{\kappa}} $$
+
+Mekanik kol saatlerindeki denge tekerleği bu ilkeyle çalışır.
+
+## Düzgün dairesel hareketle ilişki
+
+$A$ yarıçaplı çemberde sabit $\omega$ açısal hızıyla dönen bir P noktasını düşün. P'nin $x$ eksenindeki izdüşümü:
+
+$$ x = A\cos(\omega t + \phi) $$
+
+@cizim donme-izdusum | Çember üzerinde düzgün dönen P noktasının $x$ eksenindeki izdüşümü (kırmızı), $-A$ ile $+A$ arasında basit harmonik hareket yapar. BHH'deki açısal frekans $\omega$, buradaki dönmenin açısal hızıdır; faz $\omega t + \phi$ ise P'nin açısıdır.
+
+Bu bağlantı BHH formüllerine görsel bir anlam verir: $\omega$'nın neden "açısal" frekans olduğunu, fazın neden bir açı olduğunu ve izdüşümün hızının neden en büyük $\omega A$ (dönen noktanın sürati) olduğunu açıklar.
+
+@soru Ay'da ($g = 1.6$ m/s²) 1 m'lik bir sarkacın periyodu nedir? || $T = 2\pi\sqrt{1/1.6} = 5.0$ s.
+@soru Bir sarkacın periyodunu iki katına çıkarmak için uzunluğu ne yapılmalı? || $T \propto \sqrt L$: uzunluk 4 katına çıkarılmalı.
+@soru Asansör yukarı doğru ivmelenirken sarkaçlı saat hızlanır mı, yavaşlar mı? || Etkin yerçekimi $g + a$ olur; periyot kısalır, saat hızlı çalışır.
+
+=== sonumlu-zorlanmis | Sönümlü ve zorlanmış salınım | 14
+> Sürtünmeyle sönen salınımlar, kritik sönüm, dış kuvvetle sürülen salınım ve rezonans.
+
+## Sönümlü salınım
+
+Gerçek salınımlar sürtünme ya da hava direnci yüzünden zamanla söner. Hıza orantılı bir direnç kuvveti $-bv$ ($b$: sönüm katsayısı) eklenirse hareket denklemi:
+
+$$ m\frac{d^2x}{dt^2} = -kx - b\frac{dx}{dt} $$
+
+Sönüm küçükse çözüm, genliği üstel olarak azalan bir salınımdır:
+
+$$ x(t) = A\,e^{-bt/2m}\cos(\omega' t + \phi), \qquad \omega' = \sqrt{\omega_0^2 - \left(\frac{b}{2m}\right)^2} $$
+
+$\omega_0 = \sqrt{k/m}$ sönümsüz (doğal) frekanstır. Sönüm salınımı biraz yavaşlatır ($\omega' < \omega_0$).
+
+@cizim sonumlu | Sönümün üç durumu (hepsi aynı yerden durgun bırakıldı). Az sönümlüde salınım devam eder ama genlik zarf eğrisiyle (kesikli) azalır. Kritik sönümde sistem salınmadan, en kısa sürede dengeye döner. Aşırı sönümlüde de salınım yoktur ama dengeye dönüş yavaştır.
+
+| Durum | Koşul | Davranış |
+|---|---|---|
+| Az sönümlü | $b < 2m\omega_0$ | genliği azalan salınım |
+| Kritik sönümlü | $b = 2m\omega_0$ | salınmadan en hızlı dönüş |
+| Aşırı sönümlü | $b > 2m\omega_0$ | salınmadan yavaş dönüş |
+
+Otomobil amortisörleri kritik sönüme yakın tasarlanır: tümsekten sonra araba zıplayıp durmaz, ama yavaş da toparlanmaz.
+
+## Zorlanmış salınım ve rezonans
+
+Sönümlü bir sisteme periyodik bir dış kuvvet $F_0\cos\omega t$ uygulanırsa, sistem bir süre sonra **dış kuvvetin frekansıyla** salınmaya başlar. Kararlı durumdaki genlik:
+
+$$ A = \frac{F_0/m}{\sqrt{\left(\omega^2 - \omega_0^2\right)^2 + \left(\dfrac{b\omega}{m}\right)^2}} $$
+
+Sürücü frekans doğal frekansa yaklaştığında ($\omega \approx \omega_0$) genlik çok büyür. Buna **rezonans** denir.
+
+@cizim rezonans | Zorlanmış salınımda genliğin sürücü frekansa bağlılığı (üç farklı sönüm için). Sönüm küçüldükçe rezonans tepesi yükselir ve sivrileşir; sönüm sıfır olsaydı genlik sonsuza giderdi.
+
+Rezonans örnekleri:
+- Salıncağı doğru anlarda itmek, küçük itişlerle büyük genlik sağlar.
+- Bir şarkıcının sesiyle kadeh kırması.
+- Radyonun istasyon seçmesi (elektriksel rezonans).
+- Köprülerin ve binaların rüzgâr, deprem ya da adım ritmiyle tehlikeli salınımlara girmesi; mühendisler yapıların doğal frekanslarını bu yüzden hesaplar ve sönüm ekler.
+
+@soru Sönüm katsayısı artarsa salınım frekansı nasıl değişir? || $\omega' = \sqrt{\omega_0^2 - (b/2m)^2}$ azalır; salınım yavaşlar. Kritik sönümde sıfır olur (salınım yok).
+@soru $m = 2$ kg, $k = 50$ N/m olan bir sistemde kritik sönüm için $b$ ne olmalı? || $\omega_0 = 5$ rad/s; $b = 2m\omega_0 = 20$ kg/s.
+@soru Zorlanmış salınımda sistem hangi frekansla salınır? || Kararlı durumda dış kuvvetin frekansıyla ($\omega$), kendi doğal frekansıyla değil.
+
+=== kitap-test | Kitap testi (Bölüm 9) | 15
+> Karaoğlu, Bölüm 9 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler.
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. Kitap $\omega$'nın birimini "Hz" diye de yazar; doğrusu rad/s'dir.
+
+@soru **1.** BHH için hangisi yanlış? || **(d) İvme sabittir.** $a = -\omega^2x$, konumla değişir.
+@soru **2.** $\omega$ neye eşittir? || **(b) $2\pi/T$** ($= 2\pi f$).
+@soru **3.** $t = 0$'da denge konumundan geçiyorsa hareket denklemi? || **(b) $A\sin\omega t$.** $x(0) = 0$.
+@soru **4.** Genlik 2 katına çıkarsa toplam enerji? || **(c) $4E$.** $E = \tfrac12kA^2$.
+@soru **5.** BHH için hangisi yanlış? (a) Konum maksimumken hız sıfır (b) Hız maksimumken konum sıfır (c) Hız maksimumken ivme sıfır (d) Konum maksimumken ivme sıfır || **(d).** Uç noktada ivme maksimumdur.
+@soru **6.** Kütle–yay periyodu için hangisi yanlış? || **(c) Genliğe bağlıdır.** $T = 2\pi\sqrt{m/k}$.
+@soru **7.** Sarkacın uzunluğu 4 katına çıkarsa periyot? || **(a) 2 kat.**
+@soru **8.** Enerji için hangisi yanlış? || **(d) Konum sıfırsa kinetik enerji sıfırdır.** Denge konumunda kinetik enerji maksimumdur.
+@soru **9.** Yay sabiti 2 katına çıkıp kütle 2 kat azalıyor. Periyot? || **2 kat azalır**: $T' = 2\pi\sqrt{(m/2)/(2k)} = T/2$. Seçeneklerde "2" (a) var ama soru "artar" diyor; periyot aslında yarıya iner.
+@soru **10.** Basit sarkacın periyodu neye bağlıdır? || **(c) Uzunluk** (ve $g$).
+@soru **11.** Sarkaçlı saat geri kalıyor. Nasıl düzeltirsin? || **(b) Boyunu kısaltırım.** Geri kalıyorsa periyot uzundur; $T \propto \sqrt L$.
+@soru **12.** Salınırken kütlenin yarısı kopuyor. Hareket? || **(c) Değişmez.** Periyot kütleden bağımsızdır.
+@soru **13.** Periyot 2 katına çıkıyor. Hangisi doğru? || **(b) Açısal frekans 2 kat azalır.** Genlik periyottan bağımsızdır.
+@soru **14.** Genlik 2 katına çıkınca hangisi yanlış? || **(d) Periyot 4 katına çıkar.** Periyot değişmez; $v_{\max}$ ve $a_{\max}$ 2 kat, enerji 4 kat olur.
+@soru **15.** Maksimum hızı artırmak için? (a) Genliği (b) Açısal frekansı (c) Enerjiyi artırırım (d) Faz açısını artırırım || **(a), (b) ve (c) hepsi işe yarar**: $v_{\max} = A\omega$ ve $E = \tfrac12mv_{\max}^2$. Yalnız (d) etkisizdir. Tek cevap istenirse en doğrudan olanı (a).
+@soru **16.** Sarkaçlı saat Ay'a götürülürse? || **(a) Geri kalır.** $g$ küçük, periyot uzun.
+@soru **17.** Sönüm nereden kaynaklanır? || **(b) Sürtünme kuvvetinden** (hava direnci dahil).
+@soru **18.** Fiziksel sarkacın periyodu hangisiyle orantılı değildir? || **(d) Genlik.** $T = 2\pi\sqrt{I/mgd}$ (küçük açılarda).
+@soru **19.** Başlangıç zamanı $t = 0$ değişirse ne değişir? || **(d) Faz açısı.**
+@soru **20.** Dışarıdan periyodik kuvvetle beslenen salınıcı için? || **(c) Dış frekans doğal frekansa yaklaştıkça rezonansa yaklaşır.**
+
+=== kitap-problemler | Kitap problemleri (Bölüm 9) çözümleri | 40
+> Karaoğlu, Bölüm 9 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.
+
+## 9.1 Basit harmonik hareket
+
+Kitap bazı cevaplarda $\pi^2 \approx 10$ alır; aşağıda bu durumlar belirtildi.
+
+@ornek Problem 9.1
+$m = 2$ kg, $x = 3\cos4\pi t$. (a) $A$, $\omega$, $T$ (b) $k$ (c) $t = 1/24$ s'de $x$ (d) $x = -3$ ve $x = 1.5$ m'ye ne zaman? [Kitap: 2 m, $4\pi$, 0.5 s; 320 N/m; 2.6 m; 1/4 ve 1/12 s]
+@cozum
+(a) $A = 3$ m (kitapta "2 m" diye basılmış; (c) şıkkı da 3 m ile tutarlı), $\omega = 4\pi$ rad/s, $T = 0.5$ s.
+
+(b) $k = m\omega^2 = 32\pi^2 = 316$ N/m ($\pi^2 \approx 10$ ile 320).
+
+(c) $x = 3\cos(\pi/6) = 2.6$ m.
+
+(d) $\cos4\pi t = -1 \Rightarrow t = 1/4$ s; $\cos4\pi t = 0.5 \Rightarrow 4\pi t = \pi/3 \Rightarrow t = 1/12$ s.
+@son
+
+@ornek Problem 9.2
+0.5 kg, 10 s'de 25 salınım; 40 cm çekilip bırakılıyor. [Kitap: 0.4 s; $5\pi$; 125 N/m; $x = 0.4\cos5\pi t$]
+@cozum
+$T = 0.4$ s, $\omega = 5\pi$ rad/s, $k = 0.5(25\pi^2) = 123$ N/m (≈125). Uçtan bırakıldığı için kosinüs: $x = 0.4\cos5\pi t$.
+@son
+
+@ornek Problem 9.3
+$k = 75$ N/m, $m = 3$ kg, $A = 50$ cm. (a) $v_{\max}$, $a_{\max}$ (b) $x = 20$ cm'de $v$, $a$? [Kitap: 2.5 m/s, 12.5 m/s²; 1.5 m/s, −0.5 m/s²]
+@cozum
+$\omega = \sqrt{75/3} = 5$ rad/s. (a) $v_{\max} = A\omega = 2.5$ m/s, $a_{\max} = A\omega^2 = 12.5$ m/s².
+
+(b) $v = \omega\sqrt{A^2 - x^2} = 5\sqrt{0.25 - 0.04} = 2.3$ m/s; $a = -\omega^2x = -5$ m/s².
+
+**Kitabın (b) cevapları verilerle uyuşmuyor**; doğru değerler 2.3 m/s ve −5 m/s²'dir.
+@son
+
+@ornek Problem 9.4
+$\omega = 2$ rad/s; $x = 1$ m'de $v = 4.8$ m/s. $A$ ve $v_{\max}$? [Kitap: 2.6 m; 5.2 m/s]
+@cozum
+$A^2 = x^2 + (v/\omega)^2 = 1 + 5.76 \Rightarrow A = 2.6$ m. $v_{\max} = A\omega = 5.2$ m/s.
+@son
+
+@ornek Problem 9.5 · Grafikten denklem
+$m = 2$ kg; grafikte $A = 0.8$ m, $x(0) = 0$ ve artıyor, sıfırlar 0, 4, 8 s'de. [Kitap: $\pi/4$; 1.25 N/m; $x = 0.8\sin(\pi t/4)$]
+@cozum
+$T = 8$ s, $\omega = \pi/4$ rad/s, $k = m\omega^2 = 2\pi^2/16 = 1.23$ N/m. $x = 0.8\sin(\pi t/4)$.
+@son
+
+@ornek Problem 9.6 · Grafikten faz
+$A = 5$ cm, $T = 2$ s; $t = 0$'da $x = 4$ cm ve artıyor. [Kitap: $x = 0.05\cos(\pi t - 37°)$]
+@cozum
+$\omega = \pi$ rad/s; $\cos\phi = 0.8 \Rightarrow \phi = \pm37°$. Hız pozitif olmalı: $v(0) = -A\omega\sin\phi > 0 \Rightarrow \phi = -37°$.
+@son
+
+@ornek Problem 9.7
+$k = 72$ N/m, $m = 2$ kg, $E = 900$ J. (a) $A$ (b) $K = 500$ J iken uzama? [Kitap: 5 m; 3.3 m]
+@cozum
+$A = \sqrt{2E/k} = 5$ m. $U = 400$ J: $x = \sqrt{800/72} = 3.3$ m.
+@son
+
+@ornek Problem 9.8 · Otomobil süspansiyonu
+1200 kg'da 3 Hz; 5 kişi × 70 kg biniyor. [Kitap: 2.6 Hz]
+@cozum
+$f \propto 1/\sqrt m$: $f' = 3\sqrt{1200/1550} = 2.64$ Hz.
+@son
+
+@ornek Problem 9.9
+(a) Hangi $x/A$'da $K = 2U$? (b) $x = A/5$'te $K/U$? [Kitap: $1/\sqrt3$; 4]
+@cozum
+(a) $U = E/3 \Rightarrow x^2/A^2 = 1/3 \Rightarrow x/A = 1/\sqrt3$.
+
+(b) $K/U = (A^2 - x^2)/x^2 = (25 - 1)/1 = 24$. **Kitabın cevabı (4), $x = A/\sqrt5$ için doğrudur**; $x = A/5$ ile doğrusu 24'tür.
+@son
+
+@ornek Problem 9.10
+$\omega = 3$ rad/s, $A = 5$ m; $x = 4$ m'den geçerken $t = 0$. [Kitap: $x = 5\cos(3t + 37°)$]
+@cozum
+$\cos\phi = 0.8 \Rightarrow \phi = \pm37°$. Kitap $+37°$ almış: bu, cismin o anda **denge konumuna doğru** (negatif yönde) gittiğini gösterir. Dışarı doğru gidiyorsa $\phi = -37°$ olur.
+@son
+
+@ornek Problem 9.11
+$x = 4\cos(\pi t - \pi/3)$. (a) $x(0)$ (b) ilk maksimum? [Kitap: 2 m; 0.33 s]
+@cozum
+$x(0) = 4\cos(-\pi/3) = 2$ m. Maksimum: $\pi t - \pi/3 = 0 \Rightarrow t = 1/3$ s.
+@son
+
+@ornek Problem 9.12 · Mermi ve yaylı blok
+50 g, 200 m/s; 950 g bloğa saplanıyor; $k = 64$ N/m. [Kitap: 8 rad/s; 1.25 m]
+@cozum
+$V = 0.05(200)/1 = 10$ m/s. $\omega = \sqrt{64/1} = 8$ rad/s. Denge konumundan $V$ ile başladığı için $A = V/\omega = 1.25$ m.
+@son
+
+@ornek Problem 9.13 · Tablada kütle
+$k = 50$ N/m, $m = 1$ kg. Kütle tabladan ayrılmasın. [Kitap: $A < 0.2$ m]
+@cozum
+En üstte ivme aşağı $\omega^2A$'dır; $g$'yi aşarsa kütle ayrılır: $\omega^2A \leq g \Rightarrow A \leq 10/50 = 0.2$ m.
+@son
+
+@ornek Problem 9.14 · Üst üste salınan bloklar
+$k = 60$ N/m, $m_2 = 2$ kg altta, $m_1 = 1$ kg üstte, $\mu = 0.5$. [Kitap: $A < 0.25$ m]
+@cozum
+Sürtünme üst bloğa en çok $\mu g = 5$ m/s² ivme verebilir. $\omega^2 = 60/3 = 20$; $\omega^2A \leq 5 \Rightarrow A \leq 0.25$ m.
+@son
+
+## 9.2 Sarkaç hareketi
+
+@ornek Problem 9.15 · Ekvator ve kutup
+Ekvatorda $g = 9.78$, kutupta $9.83$ m/s². Ekvatorda $T = 1$ s olan saat kutupta günde ne kadar sapar? [Kitap: 87 s geri kalır]
+@cozum
+$T \propto 1/\sqrt g$: kutupta periyot kısalır, $T'/T = \sqrt{9.78/9.83} = 0.99745$. Saat **hızlı çalışır, ileri gider**. Günlük fark: $86400 \times 0.00255 = 220$ s.
+
+**Kitabın cevabı (87 s, geri kalır) hem yön hem büyüklük olarak tutarsız.** Mantığı bil: $g$ büyürse sarkaç hızlanır.
+@son
+
+@ornek Problem 9.16
+$L = 2.5$ m, 5°'den bırakılıyor. (a) Dengeye kaç saniyede (b) 2.5°'ye kaç saniyede? [Kitap: $T/4 = \pi = 3.14$ s; $\pi/6$ s]
+@cozum
+$\omega = \sqrt{g/L} = 2$ rad/s, $T = \pi = 3.14$ s.
+
+(a) Dengeye $T/4 = \pi/4 = 0.79$ s. **Kitapta "$T/4 = \pi$" yazılmış; $\pi$ periyodun kendisidir.**
+
+(b) $\cos(2t) = 0.5 \Rightarrow 2t = \pi/3 \Rightarrow t = \pi/6 = 0.52$ s.
+@son
+
+@ornek Problem 9.17 · Çubuk sarkaç
+$L = 1.20$ m, bir ucundan $L/4$'teki O ekseni. Periyot? [Kitap: 5.5 s]
+@cozum
+$d = L/4 = 0.3$ m. $I_O = \tfrac{1}{12}mL^2 + md^2 = m(0.12 + 0.09) = 0.21m$.
+$$ T = 2\pi\sqrt{\frac{I_O}{mgd}} = 2\pi\sqrt{\frac{0.21}{3}} = 1.66\ \text{s} $$
+**Kitabın 5.5 s cevabı verilen uzunlukla çıkmıyor.**
+@son
+
+@ornek Problem 9.18 · Çiviye asılı çember
+Kütle $M$, yarıçap $R$. $T = 2\pi\sqrt{2R/g}$ olduğunu göster.
+@cozum
+Çivi çember üzerinde: $d = R$. Paralel eksen: $I_O = MR^2 + MR^2 = 2MR^2$.
+$$ T = 2\pi\sqrt{\frac{2MR^2}{MgR}} = 2\pi\sqrt{\frac{2R}{g}} $$
+Uzunluğu $2R$ olan basit sarkaçla aynı periyot.
+@son
+
+@ornek Problem 9.19 · Periyottan eylemsizlik momenti
+$m = 1$ kg, KM'den 20 cm'deki eksende $T = 2$ s. $I_{KM}$? [Kitap: 0.84 kg·m²]
+@cozum
+$I_O = \dfrac{T^2mgd}{4\pi^2} = \dfrac{4(1)(10)(0.2)}{39.5} = 0.20$ kg·m². $I_{KM} = I_O - md^2 = 0.20 - 0.04 = 0.16$ kg·m².
+
+**Kitaptaki 0.84 kg·m² bu verilerle çıkmıyor.**
+@son
+
+@ornek Problem 9.20 · İpe asılı küre
+$L = 1$ m ip, $R = 20$ cm dolu küre. Periyot? [Kitap: 2.2 s]
+@cozum
+Asma noktasından küre merkezine $d = L + R = 1.2$ m. $I_O = \tfrac25MR^2 + Md^2 = M(0.016 + 1.44) = 1.456M$.
+$$ T = 2\pi\sqrt{\frac{1.456}{10(1.2)}} = 2.2\ \text{s} $$
+Basit sarkaç yaklaşımıyla ($2\pi\sqrt{1.2/10} = 2.18$ s) fark çok küçüktür.
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 18
+> Harmonik hareketin bütün bağıntıları ve sınavda sık çıkan problem tipleri.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| BHH koşulu | $a = -\omega^2 x$ |
+| Konum | $x = A\cos(\omega t + \phi)$ |
+| Hız, ivme | $v = -\omega A\sin(\omega t + \phi)$, $a = -\omega^2 x$ |
+| En büyük değerler | $v_{\text{maks}} = \omega A$, $a_{\text{maks}} = \omega^2 A$ |
+| Periyot, frekans | $T = 2\pi/\omega$, $f = 1/T$ |
+| Yay–kütle | $\omega = \sqrt{k/m}$, $T = 2\pi\sqrt{m/k}$ |
+| Başlangıç koşulları | $A = \sqrt{x_0^2 + (v_0/\omega)^2}$, $\tan\phi = -v_0/(\omega x_0)$ |
+| Enerji | $E = \tfrac12 kA^2$, $v = \pm\omega\sqrt{A^2 - x^2}$ |
+| Basit sarkaç | $T = 2\pi\sqrt{L/g}$ (küçük açı) |
+| Fiziksel sarkaç | $T = 2\pi\sqrt{I/mgd}$ |
+| Burulma sarkacı | $T = 2\pi\sqrt{I/\kappa}$ |
+| Sönümlü | $\omega' = \sqrt{\omega_0^2 - (b/2m)^2}$, kritik: $b = 2m\omega_0$ |
+
+## Sık yapılan hatalar
+
+- $\omega$ (rad/s) ile $f$ (Hz) karıştırmak: $\omega = 2\pi f$.
+- Hesap makinesini derece modunda bırakmak.
+- BHH'de sabit ivme denklemlerini kullanmak.
+- Basit sarkaç formülünü büyük açılarda ya da fiziksel sarkaçta kullanmak.
+- Periyodun genliğe bağlı olduğunu sanmak.
+
+## Sınav tipi sorular
+
+@ornek Dengeden geçen cisim
+Bir cisim BHH yapıyor; $t = 0$'da denge konumundan pozitif yönde 0.60 m/s ile geçiyor; periyot 0.50 s. Hareket denklemini yaz.
+@cozum
+$\omega = 2\pi/0.50 = 4\pi = 12.6$ rad/s. $x_0 = 0$, $v_0 > 0$ olduğundan $\phi = -\pi/2$:
+$$ A = \frac{v_0}{\omega} = \frac{0.60}{12.6} = 0.048\ \text{m} $$
+$$ x(t) = 0.048\cos(4\pi t - \pi/2) = 0.048\sin(4\pi t)\ \text{m} $$
+@son
+
+@ornek İki yay
+Aynı $k$ sabitli iki yay, $m$ kütlesine (a) seri, (b) paralel bağlanıyor. Tek yaylı sisteme göre periyotlar nasıl değişir?
+@cozum
+(a) Seri bağlamada aynı kuvvet iki yayı da uzatır, toplam uzama iki katıdır: $k_{\text{eş}} = k/2$. $T = 2\pi\sqrt{2m/k}$, yani $\sqrt2$ kat büyür.
+
+(b) Paralel bağlamada uzama aynı, kuvvetler toplanır: $k_{\text{eş}} = 2k$. $T = 2\pi\sqrt{m/2k}$, yani $\sqrt2$ kat küçülür.
+@son
+
+@ornek Hızın yarıya indiği yer
+BHH yapan bir cismin hızı hangi konumda en büyük hızının yarısıdır?
+@cozum
+$$ \omega\sqrt{A^2 - x^2} = \tfrac12\omega A \ \Rightarrow\ A^2 - x^2 = \tfrac14 A^2 \ \Rightarrow\ x = \pm\frac{\sqrt3}{2}A \approx \pm0.87A $$
+O noktada enerjinin dörtte biri kinetik, dörtte üçü potansiyeldir.
+@son
+
+@soru $x = 0.2\cos(10t)$ m hareketinde $t = 0.1$ s'deki konum nedir? || $10(0.1) = 1$ rad: $x = 0.2\cos(1) = 0.2(0.540) = 0.108$ m. (Derece modunda $\cos1° \approx 1$ bulup hata yapılır.)
+@soru 2.0 kg'lık bir kütle 0.30 m genlikle salınıyor, toplam enerji 9.0 J. Yay sabiti ve en büyük hız nedir? || $k = 2E/A^2 = 18/0.09 = 200$ N/m; $v_{\text{maks}} = \sqrt{2E/m} = 3.0$ m/s.
+@soru Saniyeleri vuran bir sarkacın (her yarım salınım 1 s, $T = 2$ s) uzunluğu nedir? || $L = gT^2/4\pi^2 = 10(4)/39.5 = 1.01$ m.

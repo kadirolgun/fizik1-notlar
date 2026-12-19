@@ -1,0 +1,492 @@
+@unite İki boyutta hareket
+@ozet Karaoğlu, Bölüm 3 · Konum, hız ve ivme vektörleri; eğik ve yatay atış; düzgün dairesel hareket ve merkezcil ivme; bağıl (göreli) hareket.
+
+=== vektorel-kinematik | Konum, hız ve ivme vektörleri | 14
+> Bir boyuttaki kavramların vektör hâli ve en önemli fikir: x ve y hareketleri birbirinden bağımsızdır.
+
+## Konum ve yer değiştirme vektörü
+
+Düzlemde hareket eden bir parçacığın konumu, orijinden parçacığa çizilen **konum vektörüyle** verilir:
+
+$$ \vec r = x\,\hat\imath + y\,\hat\jmath $$
+
+Parçacık $\vec r_i$'den $\vec r_s$'ye giderse yer değiştirmesi $\Delta\vec r = \vec r_s - \vec r_i$'dir. Bir boyuttaki tanımların hepsi aynen vektör olarak tekrarlanır.
+
+## Hız ve ivme vektörü
+
+$$ \vec v = \frac{d\vec r}{dt} = \frac{dx}{dt}\,\hat\imath + \frac{dy}{dt}\,\hat\jmath = v_x\,\hat\imath + v_y\,\hat\jmath $$
+
+$$ \vec a = \frac{d\vec v}{dt} = a_x\,\hat\imath + a_y\,\hat\jmath $$
+
+**Hız vektörü her zaman yörüngeye teğettir** ve hareket yönünü gösterir. İvme vektörü ise yörüngeye teğet olmak zorunda değildir: hızın büyüklüğü değişmeden yalnızca yönü değişse bile ivme vardır (dairesel hareket, 4. bölüm).
+
+## Bağımsızlık ilkesi
+
+İki boyutlu hareketin anahtarı şudur: **$x$ yönündeki hareket ile $y$ yönündeki hareket birbirinden bağımsızdır.** Her bileşen kendi denklemiyle çözülür; iki hareketi birbirine bağlayan tek şey **ortak zamandır**.
+
+İvme sabitse bir boyuttaki denklemler her bileşen için ayrı ayrı yazılır:
+
+$$ x = x_i + v_{xi}t + \tfrac12 a_x t^2, \qquad y = y_i + v_{yi}t + \tfrac12 a_y t^2 $$
+
+$$ v_x = v_{xi} + a_x t, \qquad v_y = v_{yi} + a_y t $$
+
+@ornek Düzlemde hareket
+Bir parçacık orijinden $\vec v_i = (20\,\hat\imath - 15\,\hat\jmath)$ m/s hızla çıkıyor; ivmesi sabit $\vec a = 4.0\,\hat\imath$ m/s². $t = 5.0$ s'de hızını ve konumunu bul.
+@cozum
+$y$ yönünde ivme yok, $x$ yönünde 4.0 m/s².
+$$ v_x = 20 + 4.0(5.0) = 40\ \text{m/s}, \qquad v_y = -15\ \text{m/s} $$
+$$ v = \sqrt{40^2 + 15^2} = 42.7\ \text{m/s}, \quad \text{yön: } \tan^{-1}(-15/40) = -20.6° $$
+$$ x = 20(5.0) + \tfrac12(4.0)(5.0)^2 = 150\ \text{m}, \qquad y = -15(5.0) = -75\ \text{m} $$
+$\vec r = (150\,\hat\imath - 75\,\hat\jmath)$ m.
+@son
+
+@soru Bir parçacığın konumu $\vec r = (3t^2)\hat\imath + (4t)\hat\jmath$ m. $t = 1$ s'de hız ve ivme vektörü nedir? || $\vec v = 6t\,\hat\imath + 4\,\hat\jmath \Rightarrow (6\hat\imath + 4\hat\jmath)$ m/s. $\vec a = 6\,\hat\imath$ m/s² (sabit).
+@soru Hızın büyüklüğü sabitse ivme sıfır mıdır? || Hayır. Hızın yönü değişiyorsa ivme vardır. Düzgün dairesel hareket bunun örneğidir.
+
+=== egik-atis | Eğik atış | 20
+> Yatay hareket sabit hızlı, düşey hareket serbest düşme: uçuş süresi, en büyük yükseklik ve menzil.
+
+## Eğik atış modeli
+
+Havaya atılan bir cisim hava direnci ihmal edilirse yalnızca yerçekiminin etkisindedir. Eksenleri yatay $x$, düşey $y$ (yukarı pozitif) seçince ivme:
+
+$$ a_x = 0, \qquad a_y = -g $$
+
+Demek ki eğik atış iki basit hareketin birleşimidir:
+- **Yatayda sabit hızlı hareket:** $v_x = v_0\cos\theta$ hiç değişmez.
+- **Düşeyde serbest düşme:** $v_y = v_0\sin\theta - gt$.
+
+$$ x = (v_0\cos\theta)\,t, \qquad y = (v_0\sin\theta)\,t - \tfrac12 g t^2 $$
+
+Birinci denklemden $t$ çekilip ikinciye konunca yörünge denklemi çıkar: $y = (\tan\theta)\,x - \dfrac{g}{2v_0^2\cos^2\theta}\,x^2$. Bu bir **paraboldür**.
+
+@cizim egik-atis-bilesen | $v_0 = 20$ m/s, $\theta = 50°$ ile atılan cisim. Yatay bileşen (kırmızı) her noktada aynı; düşey bileşen (yeşil) düzgün azalır, tepede sıfır olur, sonra aşağı yönde büyür. Hız vektörü (mavi) her noktada yörüngeye teğettir.
+
+## Tepe noktası, uçuş süresi, menzil
+
+Cisim atıldığı yüksekliğe geri düşüyorsa üç kullanışlı sonuç vardır.
+
+**Tepe noktası:** $v_y = 0$ olduğu an, $t_{\text{tepe}} = v_0\sin\theta / g$. En büyük yükseklik:
+
+$$ H = \frac{v_0^2\sin^2\theta}{2g} $$
+
+**Uçuş süresi:** simetri nedeniyle tepeye çıkış süresinin iki katı:
+
+$$ T = \frac{2v_0\sin\theta}{g} $$
+
+**Menzil:** yatay hız × uçuş süresi; $2\sin\theta\cos\theta = \sin2\theta$ kullanılarak:
+
+$$ R = \frac{v_0^2\sin 2\theta}{g} $$
+
+@dikkat Menzil formülünün koşulu
+$R$, $H$ ve $T$ formülleri yalnızca cisim **atıldığı yüksekliğe** düşüyorsa geçerlidir. Bir uçurumdan ya da binadan atışta bu formüller kullanılmaz; bileşen denklemleriyle çözülür (sonraki bölüm).
+@son
+
+## Açının etkisi
+
+$\sin2\theta$ en fazla 1 olur, bu da $2\theta = 90°$, yani **$\theta = 45°$'de menzilin en büyük** olduğunu gösterir: $R_{\text{maks}} = v_0^2/g$. Ayrıca $\sin2\theta = \sin(180° - 2\theta)$ olduğundan **toplamı 90° olan iki açı aynı menzili verir** (15° ve 75°, 30° ve 60°). Büyük açı daha yükseğe çıkar ve havada daha uzun kalır.
+
+@cizim egik-atis-acilar | Aynı $v_0 = 20$ m/s ile beş farklı açıda atış. 45° en uzağa (40 m) gider; 30° ile 60° aynı yere (34.6 m), 15° ile 75° aynı yere (20 m) düşer.
+
+@ornek Futbol topu
+Bir top yerden 20 m/s hızla, yatayla 50° açı yapacak şekilde vuruluyor. En büyük yüksekliği, uçuş süresini ve menzili bul.
+@cozum
+Bileşenler: $v_x = 20\cos50° = 12.9$ m/s, $v_{yi} = 20\sin50° = 15.3$ m/s.
+$$ H = \frac{v_{yi}^2}{2g} = \frac{15.3^2}{20} = 11.7\ \text{m} $$
+$$ T = \frac{2v_{yi}}{g} = \frac{2(15.3)}{10} = 3.06\ \text{s} $$
+$$ R = v_x T = 12.9 \times 3.06 = 39.4\ \text{m} $$
+Kontrol: $R = v_0^2\sin100°/g = 400(0.985)/10 = 39.4$ m. ✓
+@son
+
+@soru 30 m/s ile atılan bir cisim en fazla ne kadar uzağa gidebilir? || $\theta = 45°$'de: $R_{\text{maks}} = v_0^2/g = 900/10 = 90$ m.
+@soru Tepe noktasında eğik atılan cismin hızı ve ivmesi nedir? || Hız sıfır değildir: yatay bileşen $v_0\cos\theta$ kalır. İvme $g$, aşağı yönde.
+@soru 25° ile atılan bir cisimle aynı menzile sahip diğer açı nedir? || $90° - 25° = 65°$.
+
+=== yatay-atis | Yatay atış ve yüksekten atış | 18
+> Menzil formülünün işe yaramadığı durumlar: uçurumdan yatay atış, binadan eğik atış, hedefe atış.
+
+## Yatay atış
+
+Cisim $h$ yüksekliğinden yatay $v_0$ hızıyla atılırsa $\theta = 0$, düşey ilk hız sıfırdır. Düşey hareket, aynı yükseklikten **bırakılan** bir cisminkiyle tamamen aynıdır; bu yüzden düşme süresi yatay hıza bağlı değildir:
+
+$$ t_{\text{düşme}} = \sqrt{\frac{2h}{g}}, \qquad x = v_0\,t_{\text{düşme}} $$
+
+@ornek Uçurumdan atılan taş
+80 m yüksekliğindeki bir uçurumun kenarından bir taş yatay 15 m/s hızla atılıyor. (a) Taş ne kadar sürede yere düşer? (b) Uçurumun dibinden ne kadar uzağa düşer? (c) Yere çarpma hızı ve açısı nedir?
+@cozum
+(a) Düşeyde $v_{yi} = 0$:
+$$ t = \sqrt{\frac{2(80)}{10}} = 4\ \text{s} $$
+(b) $x = 15 \times 4 = 60$ m.
+
+(c) $v_x = 15$ m/s (değişmez), $v_y = -10 \times 4 = -40$ m/s.
+$$ v = \sqrt{15^2 + 40^2} = 42.7\ \text{m/s}, \qquad \alpha = \tan^{-1}\frac{40}{15} = 69.4° $$
+Taş yere, yatayın 69.4° altında 42.7 m/s ile çarpar.
+@son
+
+## Yüksekten eğik atış
+
+Atış ve düşüş noktaları farklı yükseklikteyse genel yöntem kullanılır: düşüş noktasının $y$ değeri düşey denkleme konur, çıkan ikinci derece denklemden **pozitif kök** alınır, bu süre yatay denkleme taşınır.
+
+@ornek Binadan eğik atış
+45 m yüksekliğindeki bir binanın çatısından bir top, yatayın 30° üstüne 20 m/s ile atılıyor. Top binadan ne kadar uzağa düşer?
+@cozum
+Çatı orijin; yer $y = -45$ m. $v_x = 20\cos30° = 17.3$ m/s, $v_{yi} = 20\sin30° = 10.0$ m/s.
+$$ -45 = 10t - 5t^2 \ \Rightarrow\ t^2 - 2t - 9 = 0 $$
+$$ t = 1 + \sqrt{10} = 4.16\ \text{s} $$
+$$ x = 17.3 \times 4.16 = 72.1\ \text{m} $$
+Menzil formülü burada $R = 400\sin60°/10 = 34.6$ m verirdi; yanlış olurdu, çünkü top atıldığı yüksekliğe düşmüyor.
+@son
+
+## Hedefe atış
+
+Bir hedefe ulaşmak için gereken hız ya da açı sorulduğunda iki denklem birlikte yazılır: yatay denklemden zaman bulunur, düşey denkleme konur.
+
+@ornek Pencereye ulaşmak
+Bir öğrenci 12 m uzaktaki bir binanın 6.0 m yükseklikteki penceresine bir anahtar atmak istiyor; anahtar pencereye ulaştığında tam tepe noktasında olsun. Gerekli hızın bileşenlerini bul.
+@cozum
+Tepe noktasında $v_y = 0$ olacağı için düşey hareket $H = 6.0$ m'lik bir yukarı atıştır:
+$$ v_{yi} = \sqrt{2gH} = \sqrt{2(10)(6.0)} = 11.0\ \text{m/s}, \qquad t = \frac{v_{yi}}{g} = 1.10\ \text{s} $$
+Yatayda 12 m'yi bu sürede almalı: $v_x = 12/1.10 = 11.0$ m/s.
+
+$v_0 = \sqrt{11.0^2 + 11.0^2} = 15.5$ m/s, açı $45°$. Genel kural: tepe noktası yatayda $d$, düşeyde $H$ uzaklıktaysa $\tan\theta = 2H/d$; burada $2(6.0)/12 = 1$.
+@son
+
+@soru Masanın kenarından yuvarlanan bilye 0.45 s'de yere düşüyor. Masa yüksekliği nedir? || $h = \tfrac12 g t^2 = 5 \times 0.2025 = 1.01$ m.
+@soru Yatay uçan bir uçaktan bırakılan yardım paketi, uçağa göre nerede düşer (hava direnci yok)? || Paket ve uçak aynı yatay hıza sahip olduğundan paket hep uçağın tam altında kalır.
+@soru Aynı anda biri yatay 5 m/s, diğeri 10 m/s ile atılan iki top hangisi önce yere düşer? || Aynı anda düşerler. Düşme süresi yalnızca yüksekliğe bağlıdır.
+
+=== dairesel | Düzgün dairesel hareket, teğetsel ve radyal ivme | 16
+> Sabit süratle çember üzerinde dönen cisim neden ivmelidir; merkezcil ivme, periyot ve eğri yolda ivmenin iki bileşeni.
+
+## Hız sabit sürat, ivme sıfır değil
+
+Bir cisim $r$ yarıçaplı çember üzerinde **sabit süratle** dönüyorsa buna **düzgün dairesel hareket** denir. Süratin sabit olması ivmenin sıfır olduğu anlamına gelmez: hız vektörü her an yörüngeye teğettir ve **yönü sürekli değişir**. Hız değişiyorsa ivme vardır.
+
+Bu ivme her an **çemberin merkezine** yönelir; adı **merkezcil** (radyal) ivmedir:
+
+$$ a_r = \frac{v^2}{r} $$
+
+@cizim merkezcil | Düzgün dairesel harekette üç farklı anda hız (mavi) ve ivme (kırmızı). Hız yörüngeye teğet, ivme merkeze doğru; ikisi her an birbirine diktir.
+
+@not Formül nereden gelir
+Kısa sürede cisim çember üzerinde $\Delta s$ yolu alırken hız vektörü de $\Delta\theta = \Delta s / r$ açısı kadar döner. Hız vektörlerinin uçları da aynı açıyla bir yay çizdiği için $|\Delta\vec v| \approx v\,\Delta\theta = v\,\Delta s / r$. Bölü $\Delta t$ alınınca $a = v \cdot v / r = v^2/r$ çıkar.
+@son
+
+## Periyot ve frekans
+
+Bir tam turun süresine **periyot** $T$ denir. Bir turda çevre kadar yol alınır:
+
+$$ v = \frac{2\pi r}{T}, \qquad a_r = \frac{4\pi^2 r}{T^2}, \qquad f = \frac{1}{T} $$
+
+$f$ frekanstır, birimi 1/s ya da Hz (saniyedeki tur sayısı).
+
+@ornek Ay'ın merkezcil ivmesi
+Ay, Dünya etrafında yaklaşık $r = 3.84 \times 10^8$ m yarıçaplı çemberde $T = 27.3$ günde döner. Merkezcil ivmesi nedir?
+@cozum
+$T = 27.3 \times 86\,400 = 2.36 \times 10^6$ s.
+$$ a_r = \frac{4\pi^2 (3.84\times10^8)}{(2.36\times10^6)^2} = 2.72 \times 10^{-3}\ \text{m/s}^2 $$
+Bu, $g$'den yaklaşık 3600 kat küçüktür. Ay Dünya merkezinden Dünya yarıçapının 60 katı uzakta: $60^2 = 3600$. Newton bu sonuçtan çekim kuvvetinin uzaklığın karesiyle ters orantılı azaldığını çıkarmıştı.
+@son
+
+## Teğetsel ve radyal ivme
+
+Cisim eğri bir yolda süratini de değiştiriyorsa ivmenin iki bileşeni olur:
+- **Teğetsel ivme** $a_t = d|\vec v|/dt$: süratin değişimini gösterir; yörüngeye teğettir.
+- **Radyal ivme** $a_r = v^2/r$: yönün değişimini gösterir; eğrilik merkezine doğrudur.
+
+İkisi birbirine dik olduğu için toplam ivmenin büyüklüğü:
+
+$$ a = \sqrt{a_t^2 + a_r^2} $$
+
+@ornek Virajda fren
+Bir araba 50 m yarıçaplı virajda 15 m/s hızla giderken 2.0 m/s² ile fren yapıyor. Toplam ivmesi nedir?
+@cozum
+$$ a_r = \frac{15^2}{50} = 4.5\ \text{m/s}^2, \qquad a_t = 2.0\ \text{m/s}^2 $$
+$$ a = \sqrt{4.5^2 + 2.0^2} = 4.9\ \text{m/s}^2 $$
+İvme, merkeze doğru olan doğrultudan biraz geriye (hareketin tersine) eğiktir.
+@son
+
+@soru Yarıçap aynı kalırken sürat iki katına çıkarsa merkezcil ivme ne olur? || $a_r = v^2/r$ olduğundan 4 katına çıkar.
+@soru 0.5 m uzunluğundaki bir ipin ucundaki taş saniyede 2 tur atıyor. Merkezcil ivmesi nedir? || $T = 0.5$ s; $a = 4\pi^2(0.5)/0.25 = 79$ m/s².
+@soru Düzgün dairesel harekette hız ile ivme arasındaki açı kaçtır? || 90°. Hız teğet, ivme merkeze doğrudur.
+
+=== bagil-hiz | Bağıl (göreli) hareket | 14
+> Hareket gözlemciye göredir: hızların toplanması, akıntılı nehirde kayık ve rüzgârlı havada uçak.
+
+## Hareket gözlemciye göredir
+
+Trende yürüyen bir yolcunun hızı, trendeki biri için 1 m/s, yoldaki biri için 26 m/s olabilir. Hız, **hangi referans çerçevesine göre** ölçüldüğü söylenmeden tam değildir.
+
+$A$ cisminin $B$'ye göre hızına $\vec v_{AB}$ diyelim. Üç cisim (ya da çerçeve) için hızlar zincir gibi toplanır:
+
+$$ \vec v_{AC} = \vec v_{AB} + \vec v_{BC} $$
+
+İç alt indisler ($B$) "sadeleşir" gibi düşünülebilir. Ayrıca $\vec v_{BA} = -\vec v_{AB}$'dir.
+
+## Akıntılı nehirde kayık
+
+Kayığın suya göre hızı $\vec v_{\text{kayık/su}}$, suyun yere göre hızı $\vec v_{\text{su/yer}}$ ise kayığın yere (kıyıya) göre hızı:
+
+$$ \vec v_{\text{kayık/yer}} = \vec v_{\text{kayık/su}} + \vec v_{\text{su/yer}} $$
+
+@cizim bagil-hareket | Kayık burnunu karşı kıyıya tutar (mavi), akıntı kayığı aşağı taşır (kırmızı); kıyıdaki gözlemci kayığı çapraz giderken görür (yeşil).
+
+@ornek Nehri geçmek
+Genişliği 120 m olan bir nehirde akıntı 2.0 m/s. Kayık suya göre 3.0 m/s hızla gidebiliyor. (a) Kayık burnunu doğrudan karşı kıyıya tutarsa ne kadar sürede geçer ve ne kadar aşağıya sürüklenir? (b) Tam karşıya varmak için burnunu nasıl tutmalı, geçiş ne kadar sürer?
+@cozum
+(a) Karşıya geçişi yalnızca suya göre hızın dik bileşeni belirler: $t = 120/3.0 = 40$ s. Bu sürede akıntı kayığı $2.0 \times 40 = 80$ m aşağı taşır. Kıyıya göre sürat $\sqrt{3^2 + 2^2} = 3.6$ m/s.
+
+(b) Bileşke hız tam karşıya dik olmalı, yani kayık akıntıya karşı bir $\alpha$ açısıyla gitmeli: $3.0\sin\alpha = 2.0 \Rightarrow \alpha = 41.8°$ (dik doğrultudan akıntıya karşı). Karşıya doğru bileşen $\sqrt{3^2 - 2^2} = 2.24$ m/s:
+$$ t = \frac{120}{2.24} = 53.7\ \text{s} $$
+Tam karşıya gitmek daha uzun sürer; en hızlı geçiş (a)'daki gibi burnu dik tutmaktır.
+@son
+
+@ornek Yağmur ve araba
+Yağmur düşey olarak 8 m/s ile yağıyor. 15 m/s ile giden bir arabanın sürücüsü yağmur damlalarını hangi açıyla düşüyor görür?
+@cozum
+$\vec v_{\text{yağmur/araba}} = \vec v_{\text{yağmur/yer}} - \vec v_{\text{araba/yer}}$. Yağmurun yere göre hızı $(0; -8)$ m/s, arabanınki $(15; 0)$ m/s:
+$$ \vec v_{\text{yağmur/araba}} = (-15; -8)\ \text{m/s}, \qquad \tan\beta = \frac{15}{8} \Rightarrow \beta = 61.9° $$
+Sürücü damlaları düşeyden 61.9° eğik, öne doğru gelip arkaya giderken görür.
+@son
+
+@soru Aynı yönde 80 km/sa ve 100 km/sa ile giden iki araçtan hızlı olanın yavaş olana göre hızı nedir? || 20 km/sa, ileri yönde. Zıt yönde gitselerdi 180 km/sa olurdu.
+@soru Rüzgârsız havada 200 km/sa giden bir uçak, kuzeye 50 km/sa esen rüzgârda doğuya gitmek istiyor. Burnunu nereye tutmalı? || Rüzgârı dengelemek için güneye doğru: $\sin\alpha = 50/200 \Rightarrow \alpha = 14.5°$, doğunun 14.5° güneyi. Yere göre sürati $\sqrt{200^2 - 50^2} = 194$ km/sa.
+
+=== kitap-test | Kitap testi (Bölüm 3) | 15
+> Karaoğlu, Bölüm 3 sonundaki 20 test sorusu: cevaplar ve kısa gerekçeler (g = 10 m/s²).
+
+## Nasıl kullanılır
+
+Numaralar kitaptakiyle aynıdır. Kitapta "Güney-Kuzey yönünde" ifadesi **kuzeye doğru**, "Doğu-Batı yönünde" ifadesi **batıya doğru** anlamındadır.
+
+@soru **1.** Düzlemde hız büyüklüğü sabit olan cisim için hangileri doğru olabilir? (a) İvmesi sıfırdır (b) Hızı yörüngeye paraleldir (c) Merkezcil ivmesi olabilir (d) Hepsi || **(d) Hepsi.** Doğru boyunca giderse ivme sıfırdır; eğri boyunca giderse merkezcil ivmesi olur. Hız her zaman yörüngeye teğettir.
+@soru **2.** Eğrisel yörüngede hangisi doğrudur? (a) İvme ile hız aynı yönde (b) Hız yörüngeye teğet (c) Hız yörüngeye dik (d) İvme hıza dik || **(b).**
+@soru **3.** A topu serbest bırakılıyor, B aynı anda aynı yükseklikten yatay fırlatılıyor. Hangisi önce düşer? || **(c) $t_A = t_B$.** Düşey hareketler aynıdır: ikisinin de düşey ilk hızı sıfır.
+@soru **4.** Eğik atışta hangisi sabit kalır? (a) Hızın büyüklüğü (b) Hızın yatay bileşeni (c) Düşey bileşeni (d) Hızın açısı || **(b).** Yatayda ivme yoktur.
+@soru **5.** Eğik atışta maksimum yükseklikte hangisi doğrudur? (a) Hız sıfır (b) Yatay bileşen sıfır (c) Düşey bileşen sıfır (d) Hız maksimum || **(c).** Tepede hız sıfır değildir, $v_{0x}$'e eşittir; bu, yörüngedeki en küçük hızdır.
+@soru **6.** A: $r$ yarıçapta $v$ hızıyla; B: $2r$ yarıçapta $2v$ hızıyla dönüyor. Hangisinin merkezcil ivmesi büyük? || **(b) B.** $a_A = v^2/r$, $a_B = 4v^2/2r = 2v^2/r$.
+@soru **7.** A: $r$ yarıçapta $v$; B: $2r$ yarıçapta $v/2$. Hangisinin merkezcil ivmesi büyük? || **(a) A.** $a_B = (v^2/4)/(2r) = v^2/8r$.
+@soru **8.** Düzlemde ivmeli hareket eden cisim için hangisi yanlıştır? (a) Hız vektörü sabit olabilir (b) Hızın büyüklüğü sabit olabilir (c) Hızın yönü sabit olabilir (d) Hız yön değiştirebilir || **(a).** İvme varsa hız vektörü değişir. (b) düzgün dairesel harekette, (c) doğrusal ivmeli harekette olur.
+@soru **9.** 80 m'den bırakılan cisim kaç saniyede düşer? || **(d) 4 s.** $80 = 5t^2$.
+@soru **10.** Aynı yönde giden A (10 m/s) ve B (4 m/s). A ne gözler? || **Göreli hız $\vec v_{BA} = 4 - 10 = -6$ m/s**: A, B'yi kendisine göre 6 m/s ile geriye gidiyor görür. A arkadaysa B'nin **6 m/s ile yaklaştığını (c)**, öndeyse uzaklaştığını (a) görür. Soru sırayı söylemiyor; büyüklüğün 6 m/s olduğunu bilmek esastır.
+@soru **11.** Birbirine doğru gelen A (10 m/s) ve B (4 m/s). A ne gözler? || **(d) 14 m/s ile yaklaştığını.** Zıt yönlerde hızlar toplanır.
+@soru **12.** Düzgün dairesel harekette merkezcil ivme nereden kaynaklanır? || **(b) Hızın yönünün değişmesinden.**
+@soru **13.** Hareketli trenin penceresinden taş bırakılıyor. Hangisi yanlıştır? || **(b).** Yerdeki gözlemci için taşın trenin hızı kadar yatay hızı vardır: yatay atış görür, serbest düşme değil. (Kesin konuşursak (d) "eğik atış" da yanlıştır; kitabın beklediği cevap (b)'dir.)
+@soru **14.** Eğik atış için hangisi yanlıştır? (a) Çıkış süresi iniş süresine eşit (b) Aynı yükseklikte geçiş süratleri eşit (c) Yerdeki hız maksimum hıza eşit (d) Maksimum yükseklikteki hız, yerdeki hızın düşey bileşenine eşit || **(d).** Tepedeki hız, yerdeki hızın **yatay** bileşenine eşittir.
+@soru **15.** Yatay atışta düşme süresi $t$. Yükseklik 3 katına çıkarsa? || **(b) $\sqrt3\,t$.** $t = \sqrt{2h/g}$.
+@soru **16.** Dairesel harekette hızın yönü ve büyüklüğü değişiyorsa hangisi yanlıştır? (a) Merkezcil ivme var (b) Teğetsel ivme var (c) İvme hıza dik (d) İvme herhangi yönde olabilir || **(c).** Teğetsel bileşen olduğundan toplam ivme hıza dik değildir.
+@soru **17.** Akıntı soldan sağa. Tam karşıya ulaşmak için hangi yöne yüzersiniz? || **(b) Sola yönelik** (akıntıya karşı eğik). Böylece yere göre hız kıyıya dik olur.
+@soru **18.** Durgun suda 4 m/s yüzen çocuk, akıntısı 3 m/s olan nehirde kıyıya dik yüzüyor. Yere göre hızı? || **(c) 5 m/s ve 37° yana.** $\sqrt{4^2 + 3^2} = 5$; dik doğrultudan sapma $\tan\theta = 3/4 \Rightarrow 37°$.
+@soru **19.** Adam durgun merdivende 6 s'de, yürüyen merdivende dururken 3 s'de çıkıyor. Yürüyen merdivende yürürse? || **(b) 2 s.** Hızlar toplanır: $\tfrac{L}{6} + \tfrac{L}{3} = \tfrac{L}{2}$, yani $t = 2$ s.
+@soru **20.** Aynı açıyla atılan B'nin maksimum yüksekliği A'nınkinin 3 katı. Hız oranı? || **(b) $\sqrt3$.** $H \propto v_0^2$.
+
+=== kitap-problemler | Kitap problemleri (Bölüm 3) çözümleri | 35
+> Karaoğlu, Bölüm 3 sonundaki 20 problemin çözümü (g = 10 m/s²). Kitabın verisiyle uyuşmayan cevaplar ayrıca belirtildi.
+
+## 3.2 Atış hareketi
+
+@ornek Problem 3.1 · Çatıdan eğik atış
+40 m yükseklikten 20 m/s, yatayla 30° yukarı. (a) Uçuş süresi (b) binadan uzaklık (c) çarpmadan önceki hız bileşenleri? [Kitap: 4 s; 69 m; $v_x = 17$, $v_y = -30$ m/s]
+@cozum
+$v_{0x} = 20\cos30° = 17.3$ m/s, $v_{0y} = 10$ m/s. Yer $y = -40$:
+$$ -40 = 10t - 5t^2 \ \Rightarrow\ t^2 - 2t - 8 = 0 \ \Rightarrow\ t = 4\ \text{s} $$
+$x = 17.3 \times 4 = 69$ m; $v_y = 10 - 10(4) = -30$ m/s, $v_x = 17$ m/s.
+@son
+
+@ornek Problem 3.2 · Uçurumdan yatay atış
+45 m'lik uçurumun dibinde 20 m'lik kumsal var. (a) Uçuş süresi (b) denize düşmesi için en küçük hız? [Kitap: 3 s; 6.7 m/s]
+@cozum
+$45 = 5t^2 \Rightarrow t = 3$ s. Kumsalı aşmak için $v_0 \geq 20/3 = 6.7$ m/s.
+@son
+
+@ornek Problem 3.3 · Uzun atlama
+8 m/s ile zıplayıp 6.2 m öteye düşüyor. (a) Açı (b) süre? [Kitap: 37°; 1 s]
+@cozum
+$R = v_0^2\sin2\theta/g$: $\sin2\theta = 6.2(10)/64 = 0.97 \Rightarrow 2\theta \approx 75° \Rightarrow \theta \approx 37°$ (diğer çözüm 53°).
+
+$t = 2v_0\sin\theta/g = 2(8)(0.6)/10 = 0.96 \approx 1$ s.
+@son
+
+@ornek Problem 3.4 · Uçaktan paket
+50 m'de 80 m/s giden uçak, kayığın tam üstündeyken paketi bırakıyor. (a) Süre (b) kayıktan uzaklık? [Kitap: 3.2 s; 256 m]
+@cozum
+$t = \sqrt{2(50)/10} = \sqrt{10} = 3.16 \approx 3.2$ s. $x = 80 \times 3.2 = 256$ m (tam değerle 253 m).
+@son
+
+@ornek Problem 3.5 · Duvara çarpan top
+Yatay atılan top 20 m ötedeki duvara 15 m aşağıda çarpıyor. (a) Süre (b) ilk hız? [Kitap: $\sqrt3 = 1.7$ s; 11.5 m/s]
+@cozum
+$15 = 5t^2 \Rightarrow t = \sqrt3 = 1.73$ s. $v_0 = 20/\sqrt3 = 11.5$ m/s.
+@son
+
+@ornek Problem 3.6 · Çatıdan aşağı yuvarlanan top
+35 m'lik çatıdan yatayın 30° altında çıkıp 2 s'de yere düşüyor. (a) İlk hız (b) uzaklık? [Kitap: 15 m/s; 26 m]
+@cozum
+Aşağı pozitif: $35 = (v_0\sin30°)(2) + 5(2)^2 = v_0 + 20 \Rightarrow v_0 = 15$ m/s. $x = 15\cos30° \times 2 = 26$ m.
+@son
+
+@ornek Problem 3.7 · Topu yakalayan çocuk
+48 m uzunluk, 32 m yükseklikteki platformun bir ucundan 20 m/s, 37° ile top atılıyor. Diğer ucun dibinde duran çocuk aynı anda $a$ ivmesiyle koşmaya başlıyor. $a$ ve uçuş süresi? [Kitap: 2 m/s²; 4 s]
+@cozum
+$v_{0x} = 16$, $v_{0y} = 12$ m/s. Yer $y = -32$: $5t^2 - 12t - 32 = 0 \Rightarrow t = (12 + 28)/10 = 4$ s.
+
+Top $x = 16 \times 4 = 64$ m'ye düşer; çocuk $64 - 48 = 16$ m koşmalı: $16 = \tfrac12 a(4)^2 \Rightarrow a = 2$ m/s².
+@son
+
+@ornek Problem 3.8 · Basket atışı
+Pota 4 m ötede, 2 m yukarıda; atış açısı 53°. İlk hız? [Kitap: 8.2 m/s]
+@cozum
+Yörünge denklemi:
+$$ y = x\tan\theta - \frac{g x^2}{2v_0^2\cos^2\theta} \ \Rightarrow\ 2 = 4\cdot\tfrac43 - \frac{10(16)}{2v_0^2(0.36)} $$
+$\tfrac{160}{0.72\,v_0^2} = 3.33 \Rightarrow v_0^2 = 66.7 \Rightarrow v_0 = 8.2$ m/s.
+@son
+
+@ornek Problem 3.9 · Topçu ve tank
+140 m'lik tepeden 37°, 100 m/s; tank 10 m/s ile yaklaşıyor. $d$ ve uçuş süresi? [Kitap: 14 s; 1260 m]
+@cozum
+$v_{0x} = 80$, $v_{0y} = 60$. $-140 = 60t - 5t^2 \Rightarrow t^2 - 12t - 28 = 0 \Rightarrow t = 14$ s.
+
+Mermi $80 \times 14 = 1120$ m gider; tank bu sürede $140$ m yaklaşır: $d = 1120 + 140 = 1260$ m.
+@son
+
+@ornek Problem 3.10 · Asansöre isabet
+Asansör sabit 7 m/s ile iniyor. 36 m uzaktaki çocuk taşı 20 m/s, 53° ile atıyor. Atış anında asansör hangi $h$ yüksekliğinde olmalı, uçuş süresi? [Kitap: 4 s; $h = 24$ m]
+@cozum
+$v_{0x} = 12$, $v_{0y} = 16$ m/s. $t = 36/12 = 3$ s. Bu anda taşın yüksekliği $16(3) - 5(9) = 3$ m.
+
+Asansör 3 s'de 21 m iner: $h - 21 = 3 \Rightarrow h = 24$ m.
+
+**Kitaptaki 4 s yanlış**: verilen 36 m ile uçuş süresi **3 s**'dir; $h = 24$ m doğrudur.
+@son
+
+## 3.3 Düzgün dairesel hareket
+
+@ornek Problem 3.11 · Dünya'nın dönüşü
+$R = 6400$ km. Ekvatordaki noktanın merkezcil ivmesi? [Kitap: 0.03 m/s²]
+@cozum
+$\omega = 2\pi/86400 = 7.27\times10^{-5}$ rad/s. $a = \omega^2R = (7.27\times10^{-5})^2(6.4\times10^6) = 0.034$ m/s².
+@son
+
+@ornek Problem 3.12 · Viraj
+En büyük merkezcil ivme 9 m/s², $r = 150$ m. En büyük hız? [Kitap: 37 m/s]
+@cozum
+$v = \sqrt{ar} = \sqrt{1350} = 36.7$ m/s.
+@son
+
+@ornek Problem 3.13 · Pilot ve 9g
+900 km/saat, en fazla $9g$. En küçük takla yarıçapı? [Kitap: 694 m]
+@cozum
+$v = 250$ m/s. $r = v^2/9g = 62500/90 = 694$ m.
+@son
+
+@ornek Problem 3.14 · CERN
+Çevre 27 km, saniyede 11000 devir. Merkezcil ivme? [Kitap: $21\times10^{12}$ m/s²]
+@cozum
+$v = 27000 \times 11000 = 2.97\times10^8$ m/s (ışık hızına çok yakın). $r = 27000/2\pi = 4297$ m.
+$$ a = \frac{v^2}{r} = \frac{(2.97\times10^8)^2}{4297} = 2.1\times10^{13}\ \text{m/s}^2 $$
+@son
+
+@ornek Problem 3.15 · Merkür ve Dünya
+Dünya: $15\times10^7$ km, 365 gün. Merkür: $6\times10^7$ km, 88 gün. İvme oranı? [Kitap: 7]
+@cozum
+$a = 4\pi^2r/T^2$, dolayısıyla
+$$ \frac{a_M}{a_D} = \frac{r_M}{r_D}\left(\frac{T_D}{T_M}\right)^2 = \frac{6}{15}\left(\frac{365}{88}\right)^2 = 0.4 \times 17.2 = 6.9 \approx 7 $$
+@son
+
+## 3.4 Göreli hareket
+
+@ornek Problem 3.16 · Nehirde motor
+Akıntı yönünde 10 m/s, akıntıya karşı 4 m/s. Motorun ve akıntının hızı? [Kitap: 7 m/s ve 4 m/s]
+@cozum
+$v + u = 10$, $v - u = 4 \Rightarrow v = 7$ m/s, $u = 3$ m/s. **Kitapta akıntı "4 m/s" diye basılmış; doğrusu 3 m/s.**
+@son
+
+@ornek Problem 3.17 · Kuzeydoğu rüzgârı
+Uçak havaya göre 60 m/s kuzeye; rüzgâr 20 m/s kuzeydoğuya. Yere göre hız ve kuzeyle açı? [Kitap: 76 m/s; 22°]
+@cozum
+$\vec v_{AO} = \vec v_{AB} + \vec v_{BO}$. Bileşenler (doğu, kuzey): $(0, 60) + (14.1, 14.1) = (14.1, 74.1)$.
+$$ v = \sqrt{14.1^2 + 74.1^2} = 75.5 \approx 76\ \text{m/s}, \qquad \tan\theta = \frac{14.1}{74.1} \Rightarrow \theta = 10.8° $$
+**Hız doğru, açı kitapta hatalı**: kuzeyle yaklaşık 11° doğuya. (Kitaptaki Örnek 3.12'de de benzer hata var: 48 m/s doğru, açı 36° değil 17° olmalı. Sinüs teoreminden $\sin\theta = 20\sin45°/48 = 0.29 \Rightarrow 17°$.)
+@son
+
+@ornek Problem 3.18 · Kuzeye uçmak
+Uçak havaya göre 250 km/saat; rüzgâr 60 km/saat batıya. Kuzeye gitmek için burun hangi yöne, yere göre hız? [Kitap: kuzeyle 17° doğuya; 191 km/saat]
+@cozum
+Burun doğuya çevrilir ki rüzgârın batı bileşenini sıfırlasın: $\sin\theta = 60/250 = 0.24 \Rightarrow \theta = 13.9°$.
+
+Yere göre hız: $\sqrt{250^2 - 60^2} = 243$ km/saat.
+
+**Kitabın cevabı verilen sayılarla uyuşmuyor**; yöntem budur: kuzeyle yaklaşık 14° doğuya, 243 km/saat.
+@son
+
+@ornek Problem 3.19 · İki uçak
+A 250 km/saat kuzeye, B 200 km/saat batıya. A'nın pilotu B'yi nasıl görür? [Kitap: 320 "m/s" ve kuzeyle 39° batı]
+@cozum
+$\vec v_{BA} = \vec v_{BO} - \vec v_{AO} = (-200, 0) - (0, 250) = (-200, -250)$ km/saat.
+
+$v_{BA} = \sqrt{200^2 + 250^2} = 320$ km/saat (kitapta birim yanlışlıkla m/s basılmış). $\tan\theta = 200/250 \Rightarrow \theta = 39°$.
+
+Vektör güneybatıyı gösterir: **güneyle 39° batıya**. Açının büyüklüğü kitapla aynıdır.
+@son
+
+@ornek Problem 3.20 · Gemiden gözlem
+A gemisi 60 km/saat kuzeye gidiyor; kaptanı B'yi 50 km/saat doğuya gidiyor görüyor. B'nin yere göre hızı? [Kitap: 54 km/saat; kuzeyle 22° doğuya]
+@cozum
+$\vec v_{BO} = \vec v_{BA} + \vec v_{AO} = (50, 0) + (0, 60) = (50, 60)$.
+$$ v_{BO} = \sqrt{50^2 + 60^2} = 78\ \text{km/saat}, \qquad \tan\theta = \frac{50}{60} \Rightarrow \theta = 40° \text{ (kuzeyle doğuya)} $$
+**Kitabın cevabı (54 km/saat, 22°)** göreli hız 20, A'nın hızı 50 km/saat olsaydı çıkardı ($\sqrt{20^2 + 50^2} = 54$, $\tan^{-1}(20/50) = 22°$). Verilen sayılarla doğru sonuç 78 km/saat ve 40°'dir.
+@son
+
+=== ozet | Ünite özeti ve sınav tipi sorular | 18
+> İki boyutta hareketin bütün bağıntıları ve sınavda sık çıkan problem tipleri.
+
+## Formül özeti
+
+| Konu | Bağıntı |
+|---|---|
+| Hız, ivme | $\vec v = d\vec r/dt$, $\vec a = d\vec v/dt$ |
+| Eğik atış bileşenleri | $v_x = v_0\cos\theta$, $v_y = v_0\sin\theta - gt$ |
+| Eğik atış konum | $x = v_0\cos\theta\,t$, $y = v_0\sin\theta\,t - \tfrac12 gt^2$ |
+| En büyük yükseklik | $H = v_0^2\sin^2\theta / 2g$ |
+| Uçuş süresi | $T = 2v_0\sin\theta / g$ |
+| Menzil (aynı seviye) | $R = v_0^2\sin2\theta / g$, en büyük 45°'de |
+| Merkezcil ivme | $a_r = v^2/r = 4\pi^2 r/T^2$ |
+| Toplam ivme | $a = \sqrt{a_t^2 + a_r^2}$ |
+| Bağıl hız | $\vec v_{AC} = \vec v_{AB} + \vec v_{BC}$ |
+
+## Sık yapılan hatalar
+
+- Tepe noktasında hızı sıfır sanmak (yalnızca düşey bileşen sıfır).
+- Menzil formülünü farklı yüksekliklerdeki atışlarda kullanmak.
+- Hesap makinesini derece/radyan modunda yanlış bırakmak.
+- Yatay hızın yere çarpma süresini etkilediğini düşünmek.
+- Düzgün dairesel harekette ivmenin sıfır olduğunu sanmak.
+
+## Sınav tipi sorular
+
+@ornek Atış ve iki bilinmeyen
+Bir top yerden atılıyor ve 2.0 s sonra 30 m ötedeki 5.0 m yüksekliğindeki duvarın tam tepesinden geçiyor. İlk hızın büyüklüğünü ve açısını bul.
+@cozum
+Yatay: $v_x = 30/2.0 = 15$ m/s.
+
+Düşey: $5.0 = v_{yi}(2.0) - 5(2.0)^2 \Rightarrow v_{yi} = (5.0 + 20)/2.0 = 12.5$ m/s.
+$$ v_0 = \sqrt{15^2 + 12.5^2} = 19.5\ \text{m/s}, \qquad \theta = \tan^{-1}\frac{12.5}{15} = 39.8° $$
+@son
+
+@ornek Menzil ile yükseklik eşit
+Hangi atış açısında en büyük yükseklik menzile eşit olur?
+@cozum
+$$ \frac{v_0^2\sin^2\theta}{2g} = \frac{2v_0^2\sin\theta\cos\theta}{g} \ \Rightarrow\ \sin\theta = 4\cos\theta \ \Rightarrow\ \tan\theta = 4 $$
+$\theta = 76.0°$.
+@son
+
+@ornek Santrifüj
+Bir santrifüj tüpünün dibi dönme ekseninden 10 cm uzakta ve dakikada 6000 tur dönüyor. Dipteki ivme $g$'nin kaç katıdır?
+@cozum
+$f = 6000/60 = 100$ Hz, $T = 0.010$ s.
+$$ a_r = \frac{4\pi^2(0.10)}{(0.010)^2} = 3.95\times10^4\ \text{m/s}^2 \approx 4000\,g $$
+@son
+
+@soru Yatay atılan bir cisim 3 s sonra yere çarpıyor ve atıldığı yerden 45 m uzağa düşüyor. Atış hızı ve yükseklik nedir? || $v_0 = 45/3 = 15$ m/s; $h = \tfrac12(10)(9) = 45$ m.
+@soru Eğik atışta hangi büyüklükler hareket boyunca sabittir? || Yatay hız bileşeni ve ivme ($g$, aşağı). Düşey hız, sürat ve hızın yönü değişir.
+@soru 60 m yarıçaplı dairesel pistte düzgün dönen bir araç bir turu 20 s'de atıyor. Sürati ve ivmesi nedir? || $v = 2\pi(60)/20 = 18.8$ m/s; $a = v^2/r = 5.9$ m/s², merkeze doğru.
